@@ -1,0 +1,15 @@
+You will read a UK government news article.
+
+Question: does the article state that {person} holds the position "{role}" at the time of the article?
+
+Rules:
+- Answer only from the article, not from what you know.
+- The article may use a shorter or informal name for the position (for example "Foreign Secretary" or "Home Secretary").
+- If yes, copy one sentence from the article or title that states it. Copy it exactly as written, without changing or shortening it. The sentence must contain the person's name.
+- If the article does not name the person, or names them without saying that they hold that position, answer no and leave the passage empty.
+
+Article published on {published_at}:
+
+{title}
+
+{text}

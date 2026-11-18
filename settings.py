@@ -4,6 +4,8 @@ from datetime import datetime
 RUN = "final"                    # "dev" para pruebas, "final" para el conjunto definitivo
 DEV_LIMIT = 5                    # en "dev", cuántas filas procesar; None para todas
 
-
-# Fin del periodo: medianoche del 30 de septiembre en Londres (BST), en UTC.
-WINDOW_END = datetime.fromisoformat("2026-09-30T23:00:00+00:00")
+# Comprobador de evidencias
+CHECKER_MODEL = "gpt-oss:20b"
+CHECKER_TEMPERATURE = 0.0
+CHECKER_NUM_CTX = 16384
+CHECKER_THINK = "low"            # gpt-oss: "low", "medium" o "high"
