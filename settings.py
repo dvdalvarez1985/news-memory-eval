@@ -9,3 +9,11 @@ CHECKER_MODEL = "gpt-oss:20b"
 CHECKER_TEMPERATURE = 0.0
 CHECKER_NUM_CTX = 16384
 CHECKER_THINK = "low"            # gpt-oss: "low", "medium" o "high"
+
+READER_MODEL = "gemma4:12b"
+READER_TEMPERATURE = 0.0
+READER_NUM_CTX = 8000
+READER_THINK = False           # gemma4: "low", "medium" o "high"; gpt-oss: "low", "medium" o "high"
+
+# Fin del periodo: medianoche del 30 de septiembre en Londres (BST), en UTC.
+WINDOW_END = datetime.fromisoformat("2026-09-30T23:00:00+00:00")
