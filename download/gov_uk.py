@@ -16,14 +16,12 @@ import time
 import urllib.error
 from datetime import date
 
-from http_client import fetch_json
-from html_text import get_text
-from date_ranges import get_months
-from storage import save_json, read_jsonl, append_jsonl
+from download.http_client import fetch_json
+from download.html_text import get_text
+from download.date_ranges import get_months
+from download.storage import save_json, read_jsonl, append_jsonl
 
-ROOT_DIR = Path(__file__).resolve().parent.parent
-BASE = ROOT_DIR / "download"
-DATA_DIR = ROOT_DIR / "data"
+from paths import DATA_DIR
 
 
 def link_titles(item: dict[str, Any], key: str) -> list[str]:
@@ -120,4 +118,4 @@ if __name__ == "__main__":
             for data in jsonl_list:
                 f.write(json.dumps(extract_uk_gov_data(data), ensure_ascii=False) + "\n")
 
-        print(f"{current_name}: {len(jsonl_list)} piezas, {len(failed)} fallos")
+        print(f"{current_name}: {len(jsonl_list)} publicaciones, {len(failed)} fallos")

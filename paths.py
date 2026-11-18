@@ -1,0 +1,18 @@
+"""Rutas del proyecto. Solo rutas, sin crear carpetas ni leer nada."""
+from pathlib import Path
+
+ROOT_DIR = Path(__file__).resolve().parent
+
+# Datos descargados (fuera de git)
+DATA_DIR = ROOT_DIR / "data"
+GOV_UK_DIR = DATA_DIR / "gov_uk"
+NEWS_DIR = GOV_UK_DIR / "news"
+CONTENT_DIR = GOV_UK_DIR / "content"
+CORPUS_PATH = GOV_UK_DIR / "corpus.jsonl"
+
+# Construcción del conjunto de datos, un subdirectorio por paso
+DATASET_DIR = ROOT_DIR / "dataset"
+CORPUS_STEP_DIR = DATASET_DIR / "00_corpus"
+CORPUS_MANUAL_REMOVALS_PATH = CORPUS_STEP_DIR / "manual_removals.json"
+CORPUS_REMOVED_PATH = CORPUS_STEP_DIR / "removed.json"
+ROLE_HOLDERS_PATH = DATASET_DIR / "01_changes" / "role_holders.json"
