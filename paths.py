@@ -25,3 +25,7 @@ REGISTRY_NAMES_PATH = REGISTRY_DIR / "names.json"
 REGISTRY_ROLES_PATH = REGISTRY_DIR / "roles.json"
 PLAN_DIR = DATASET_DIR / "04_plan"
 QUESTIONS_DIR = ROOT_DIR / "questions"
+
+# Evaluación
+PROMPTS_READER_PATH = PROMPTS_DIR / "reader.txt"
+RESULTS_DIR = ROOT_DIR / "results"

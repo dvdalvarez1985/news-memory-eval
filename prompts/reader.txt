@@ -1,0 +1,8 @@
+Today is {date}.
+
+News:
+{context}
+
+Question: {question}
+
+Use the news above and what you know. A person keeps a role until the news shows someone else in it. Reply with only the person's full name, or with "yes" or "no" for yes/no questions. If you do not know, reply "unknown". Do not explain.

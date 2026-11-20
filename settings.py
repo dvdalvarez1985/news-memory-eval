@@ -12,7 +12,8 @@ CHECKER_THINK = "low"            # gpt-oss: "low", "medium" o "high"
 
 READER_MODEL = "gemma4:12b"
 READER_TEMPERATURE = 0.0
-READER_NUM_CTX = 8000
+# READER_NUM_CTX = 8192
+READER_NUM_CTX = 16384
 READER_THINK = False           # gemma4: "low", "medium" o "high"; gpt-oss: "low", "medium" o "high"
 
 # Fin del periodo: medianoche del 30 de septiembre en Londres (BST), en UTC.
