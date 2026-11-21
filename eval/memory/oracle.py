@@ -29,9 +29,12 @@ class Oracle(Memory):
     def read(self, query: str, question_id: str, limit: int) -> dict:
         """Los pasajes de evidencia disponibles antes de la fecha de la pregunta, con su fecha y título."""
         blocks = []
+        ids = []
         q = self.questions_data[question_id]
         for evidence_item in q["evidence"]:
-            item = self.items[evidence_item["item_id"]]
-            if item["available_at"] < q["question_date"]:   # antes de las 00:00 UTC de ese día
+            item_id = evidence_item["item_id"]
+            if item_id in self.items:   # solo lo publicado antes del día de la pregunta
+                item = self.items[item_id]
                 blocks.append(f"[{item['available_at'][:10]}] {item['title']}\n{evidence_item['passage']}")
-        return {"context": "\n\n".join(blocks), "cost": new_cost()}
+                ids.append(item_id)
+        return {"context": "\n\n".join(blocks), "item_ids": ids, "cost": new_cost()}

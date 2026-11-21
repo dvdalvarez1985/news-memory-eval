@@ -7,4 +7,4 @@ class NoMemory(Memory):
         return new_cost()
 
     def read(self, query: str, question_id: str, limit: int) -> dict:
-        return {"context": "No news available.", "cost": new_cost()}
+        return {"context": "No news available.", "item_ids": [], "cost": new_cost()}

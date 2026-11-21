@@ -15,8 +15,9 @@ from build.plan import LAST_DAY
 
 from eval.memory.no_memory import NoMemory
 from eval.memory.oracle import Oracle
+from eval.memory.recent import RecentMemory
 
-STRATEGIES = {NoMemory.name: NoMemory, Oracle.name: Oracle}
+STRATEGIES = {NoMemory.name: NoMemory, Oracle.name: Oracle, RecentMemory.name: RecentMemory}
 
 ANSWER_FORMAT = {
     "novelty": 'Reply with only "yes" or "no".',
@@ -63,6 +64,7 @@ def main():
     if condition not in list(STRATEGIES):
         sys.exit(f"Condición desconocida: {condition}. Usa una de {list(STRATEGIES)}.")
 
+    # se instancia la clase de la estrategia
     memory = STRATEGIES[condition]()
 
     template = PROMPTS_READER_PATH.read_text(encoding="utf-8")
@@ -104,6 +106,7 @@ def main():
                     "previous_values": question["previous_values"],
                     "llm_response": reader_response["content"],
                     "memory_cost": response["cost"],
+                    "item_ids": response["item_ids"],
                     "prompt_tokens": reader_response["prompt_tokens"],
                     "completion_tokens": reader_response["completion_tokens"],
                     "latency": round(reader_response["latency"], 3),
