@@ -15,6 +15,7 @@ READER_TEMPERATURE = 0.0
 # READER_NUM_CTX = 8192
 READER_NUM_CTX = 16384
 READER_THINK = False           # gemma4: "low", "medium" o "high"; gpt-oss: "low", "medium" o "high"
+MEMORY_LIMIT = 6000
 
 # Fin del periodo: medianoche del 30 de septiembre en Londres (BST), en UTC.
 WINDOW_END = datetime.fromisoformat("2026-09-30T23:00:00+00:00")

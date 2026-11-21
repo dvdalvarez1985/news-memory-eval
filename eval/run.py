@@ -8,13 +8,15 @@ from datetime import date, timedelta
 
 from build.questions import long_date
 from corpus_reader import load
-from eval.oracle import oracle_context
 from harness.llm import Client
 from paths import PROMPTS_READER_PATH, QUESTIONS_DIR, RESULTS_DIR
-from settings import READER_MODEL, READER_NUM_CTX, READER_TEMPERATURE, RUN, READER_THINK
+from settings import READER_MODEL, READER_NUM_CTX, READER_TEMPERATURE, RUN, READER_THINK, MEMORY_LIMIT
 from build.plan import LAST_DAY
 
-CONDITIONS = ["no_memory", "oracle"]
+from eval.memory.no_memory import NoMemory
+from eval.memory.oracle import Oracle
+
+STRATEGIES = {NoMemory.name: NoMemory, Oracle.name: Oracle}
 
 ANSWER_FORMAT = {
     "novelty": 'Reply with only "yes" or "no".',
@@ -56,17 +58,12 @@ def days(corpus: list[dict], questions: list[dict]) -> list[tuple]:
     return result
 
 
-def news_for(condition: str, question: dict, items: dict) -> str:
-    """El bloque de noticias que recibe el lector en esta condición."""
-    if condition == "oracle":
-        return oracle_context(question, items)
-    return "No news available."
-
-
 def main():
     condition = sys.argv[1]
-    if condition not in CONDITIONS:
-        sys.exit(f"Condición desconocida: {condition}. Usa una de {CONDITIONS}.")
+    if condition not in list(STRATEGIES):
+        sys.exit(f"Condición desconocida: {condition}. Usa una de {list(STRATEGIES)}.")
+
+    memory = STRATEGIES[condition]()
 
     template = PROMPTS_READER_PATH.read_text(encoding="utf-8")
     with (QUESTIONS_DIR / f"{RUN}.jsonl").open(encoding="utf-8") as f:
@@ -74,10 +71,6 @@ def main():
 
     # conjuto de datos completo
     corpus = load()
-    
-    items = {}
-    for item in load():
-        items[item["id"]] = item
 
     reader = Client(model=READER_MODEL, window_size=READER_NUM_CTX, temperature=READER_TEMPERATURE, think=READER_THINK)
     # Llamada de calentamiento: carga el modelo antes de medir la primera pregunta.
@@ -92,14 +85,15 @@ def main():
         for day, day_news, day_questions in days(corpus, questions):
             # 1. Se hacen las preguntas del día
             for question in day_questions:
+                response = memory.read(question["question"], question["question_id"], MEMORY_LIMIT)
                 # creo el prompt con la fecha, el contexto y la pregunta
                 prompt = template.format(
                     date=long_date(question["question_date"]),
-                    context=news_for(condition, question, items),
+                    context=response["context"],
                     question=question["question"],
                     answer_format=ANSWER_FORMAT[question["question_type"]]
                 )
-                reply = reader.chat([{"role": "user", "content": prompt}])
+                reader_response = reader.chat([{"role": "user", "content": prompt}])
                 row = {
                     "question_id": question["question_id"],
                     "condition": condition,
@@ -108,21 +102,23 @@ def main():
                     "answer": question["answer"],
                     "answer_variants": question["answer_variants"],
                     "previous_values": question["previous_values"],
-                    "llm_response": reply["content"],
-                    "prompt_tokens": reply["prompt_tokens"],
-                    "completion_tokens": reply["completion_tokens"],
-                    "latency": round(reply["latency"], 3),
-                    "truncated": reply["truncated"],
+                    "llm_response": reader_response["content"],
+                    "memory_cost": response["cost"],
+                    "prompt_tokens": reader_response["prompt_tokens"],
+                    "completion_tokens": reader_response["completion_tokens"],
+                    "latency": round(reader_response["latency"], 3),
+                    "truncated": reader_response["truncated"],
                     "prompt": prompt,
                 }
 
                 out.write(json.dumps(row, ensure_ascii=False) + "\n")
                 out.flush()   # si se interrumpe, lo ya respondido queda escrito - después tengo que implementar reanudar si se interrumpe antes de finalizar.
                 answered += 1
-                print(f"{answered}/{len(questions)} {day} {question['question_id']} {reply['content']!r}")
+                print(f"{answered}/{len(questions)} {day} {question['question_id']} {reader_response['content']!r}")
                 
             # 2. Al finalizar el día se tienen todas las noticias y se deben pasar a la memoria
-            print(json.dumps({"day": day, "items": len(day_news)}))
+            cost = memory.write(day_news)
+            print(json.dumps({"day": day, "items": len(day_news), "cost": cost}))
 
     print(f"Escrito {out_path}")
 
