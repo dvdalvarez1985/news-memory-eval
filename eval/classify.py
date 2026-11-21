@@ -26,22 +26,22 @@ def mentions(text: str, names: list[str]) -> bool:
     return False
 
 
-def classify(question_type: str, answer: str, answer_variants: list[str], previous_values: list[str], llm_reply: str) -> str:
+def classify(question_type: str, answer: str, answer_variants: list[str], previous_values: list[str], llm_response: str) -> str:
     """correct, stale, wrong, abstained o unclassifiable."""
-    if words(llm_reply).strip() == "unknown":
+    if words(llm_response).strip() == "unknown":
         return "abstained"
     if question_type == "novelty":
         # Solo vale «yes» o «no» sin nada más (se ignoran mayúsculas y puntuación).
         # Una respuesta con explicación puede contradecirse, así que va a revisión.
-        reply = words(llm_reply).strip()
-        if reply == "yes" or reply == "no":
-            return "correct" if reply == answer else "wrong"
+        response = words(llm_response).strip()
+        if response == "yes" or response == "no":
+            return "correct" if response == answer else "wrong"
         return "unclassifiable"
     # en la pregunta se indica el valor actual y los anteriores,
     # y la respuesta puede ser cualquiera de ellos. No es la mejor forma de evaluar,
     # pero es lo que hay.
-    current = mentions(llm_reply, [answer] + answer_variants)
-    previous = mentions(llm_reply, previous_values)
+    current = mentions(llm_response, [answer] + answer_variants)
+    previous = mentions(llm_response, previous_values)
     if current and previous:
         return "unclassifiable"
     if current:

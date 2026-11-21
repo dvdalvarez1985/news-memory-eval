@@ -22,10 +22,10 @@ def main():
 
     print("Preguntas incorrectas:")
     for result in results:
-        label = classify( result["question_type"], result["answer"], result["answer_variants"], result["previous_values"], result["llm_reply"])
+        label = classify( result["question_type"], result["answer"], result["answer_variants"], result["previous_values"], result["llm_response"])
         if label != "correct":
             wrong += 1
-            print(f"esperada: {result['answer']}   respuesta: {result['llm_reply']!r}")
+            print(f"esperada: {result['answer']}   respuesta: {result['llm_response']!r}")
 
     print("Resultados:")
     print(f"{condition}: {len(results)} respuestas, {wrong} incorrectas, correctas: {len(results) - wrong} \n")
