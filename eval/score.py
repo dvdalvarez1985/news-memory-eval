@@ -5,7 +5,7 @@ import json
 import sys
 
 from eval.classify import classify
-from paths import QUESTIONS_DIR, RESULTS_DIR
+from paths import RESULTS_DIR
 from settings import RUN
 
 
@@ -25,7 +25,7 @@ def main():
         label = classify( result["question_type"], result["answer"], result["answer_variants"], result["previous_values"], result["llm_reply"])
         if label != "correct":
             wrong += 1
-            print(f"  esperada: {results['answer']}   respuesta: {result['llm_reply']!r}")
+            print(f"esperada: {result['answer']}   respuesta: {result['llm_reply']!r}")
 
     print("Resultados:")
     print(f"{condition}: {len(results)} respuestas, {wrong} incorrectas, correctas: {len(results) - wrong} \n")

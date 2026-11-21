@@ -14,6 +14,11 @@ from settings import READER_MODEL, READER_NUM_CTX, READER_TEMPERATURE, RUN, READ
 
 CONDITIONS = ["no_memory", "oracle"]
 
+ANSWER_FORMAT = {
+    "novelty": 'Reply with only "yes" or "no".',
+    "current_state": "Reply with only the person's full name.",
+    "chronology": "Reply with only the person's full name.",
+}
 
 def news_for(condition: str, question: dict, items: dict) -> str:
     """El bloque de noticias que recibe el lector en esta condición."""
@@ -48,6 +53,7 @@ def main():
                 date=long_date(question["question_date"]),
                 context=news_for(condition, question, items),
                 question=question["question"],
+                answer_format=ANSWER_FORMAT[question["question_type"]]
             )
             reply = reader.chat([{"role": "user", "content": prompt}])
             row = {
