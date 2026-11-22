@@ -5,38 +5,13 @@ recientes que caben en el límite, ordenadas de la más antigua a la más nueva.
 No mira la pregunta ni llama a ningún modelo, así que escribir y leer no
 cuestan llamadas.
 """
-from eval.memory.memory import Memory, new_cost
-
-
-def approx_tokens(text: str) -> int:
-    """Tokens aproximados, a unos 4 caracteres por token en inglés."""
-    return len(text) // 4 + 1
+from eval.memory.memory import Memory, new_cost, fit
 
 
 def format_item(item: dict) -> str:
     """Una publicación con el formato del oráculo (fecha y título), pero con el texto entero."""
     return f"[{item['available_at'][:10]}] {item['title']}\n{item['text']}"
 
-
-def fit(candidates, limit: int) -> list[tuple[str, str]]:
-    """Toma candidatos (id, texto) en el orden dado mientras quepan en limit tokens.
-
-    Para en el primero que no cabe. Si el primero ya no cabe solo, lo entrega
-    recortado, para no dejar al lector sin nada. Devuelve los elegidos en el
-    mismo orden en que llegaron.
-    """
-    chosen = []
-    used = 0
-    for item_id, text in candidates:
-        size = approx_tokens(text)
-        if used + size > limit:
-            if not chosen:
-                # si no hay nada se incluye el item recortado
-                chosen.append((item_id, text[:limit * 4]))
-            break
-        chosen.append((item_id, text))
-        used += size
-    return chosen
 
 class RecentMemory(Memory):
     name = "recent"

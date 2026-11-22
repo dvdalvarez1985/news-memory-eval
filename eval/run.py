@@ -16,8 +16,10 @@ from build.plan import LAST_DAY
 from eval.memory.no_memory import NoMemory
 from eval.memory.oracle import Oracle
 from eval.memory.recent import RecentMemory
+from eval.memory.rag import RagMemory
 
-STRATEGIES = {NoMemory.name: NoMemory, Oracle.name: Oracle, RecentMemory.name: RecentMemory}
+STRATEGIES = {NoMemory.name: NoMemory, Oracle.name: Oracle,
+              RecentMemory.name: RecentMemory, RagMemory.name: RagMemory}
 
 ANSWER_FORMAT = {
     "novelty": 'Reply with only "yes" or "no".',
