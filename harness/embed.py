@@ -6,11 +6,13 @@ from ollama import Client as Ollama
 
 
 class Embedder:
-    def __init__(self, model: str, window_size: int, api_url: str = "http://localhost:11434",
-                 timeout: float = 600):
+    def __init__(self, model: str, window_size: int, num_gpu: int | None = None,
+                 api_url: str = "http://localhost:11434", timeout: float = 600):
         self._api = Ollama(host=api_url, timeout=timeout)
         self._model = model
-        self._window_size = window_size
+        self._options = {"num_ctx": window_size}
+        if num_gpu is not None:
+            self._options["num_gpu"] = num_gpu   # 0 = en CPU
 
     def embed(self, texts: list[str]) -> dict:
         """Vectores normalizados de texts (una fila por texto) y métricas de la llamada.
@@ -27,7 +29,7 @@ class Embedder:
         # meaning. These vectors will be used to search for relevant
         # information in the dataset.
         r = self._api.embed(model=self._model, input=texts, truncate=False,
-                            options={"num_ctx": self._window_size})
+                            options=self._options)
         
         load_duration = (r.load_duration or 0) / 1e9
 

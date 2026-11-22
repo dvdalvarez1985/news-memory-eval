@@ -17,7 +17,7 @@ import numpy as np
 
 from eval.memory.memory import Memory, new_cost, fit
 from harness.embed import Embedder
-from settings import CHUNK_CHARS, EMBED_MODEL, EMBED_NUM_CTX
+from settings import CHUNK_CHARS, EMBED_MODEL, EMBED_NUM_CTX, EMBED_NUM_GPU
 
 
 # https://huggingface.co/nomic-ai/nomic-embed-text-v1.5
@@ -69,7 +69,7 @@ class RagMemory(Memory):
     name = "rag"
 
     def __init__(self):
-        self.embedder = Embedder(EMBED_MODEL, EMBED_NUM_CTX)
+        self.embedder = Embedder(model=EMBED_MODEL, window_size=EMBED_NUM_CTX, num_gpu=EMBED_NUM_GPU)
         # Cada elemento es una tupla (fragmento, vector), como en el tutorial. El
         # fragmento es un dict con el texto del fragmento y el id, la fecha y
         # el título de la noticia de la que sale.

@@ -83,9 +83,11 @@ def main():
     out_dir = RESULTS_DIR / RUN
     out_dir.mkdir(parents=True, exist_ok=True)
     out_path = out_dir / f"{condition}.jsonl"
+    # coste de write, una línea por día
+    writes_path = out_dir / f"{condition}-writes.jsonl"
 
     answered = 0
-    with out_path.open("w", encoding="utf-8") as out:
+    with out_path.open("w", encoding="utf-8") as out, writes_path.open("w", encoding="utf-8") as writes:
         for day, day_news, day_questions in days(corpus, questions):
             # 1. Se hacen las preguntas del día
             for question in day_questions:
@@ -119,13 +121,15 @@ def main():
                 out.write(json.dumps(row, ensure_ascii=False) + "\n")
                 out.flush()   # si se interrumpe, lo ya respondido queda escrito - después tengo que implementar reanudar si se interrumpe antes de finalizar.
                 answered += 1
-                print(f"{answered}/{len(questions)} {day} {question['question_id']} {reader_response['content']!r}")
+                print(f"{answered}/{len(questions)} {day} {question['question_id']} llm_response: {reader_response['content']!r} answer: {question["answer"]}")
                 
             # 2. Al finalizar el día se tienen todas las noticias y se deben pasar a la memoria
             cost = memory.write(day_news)
-            print(json.dumps({"day": day, "items": len(day_news), "cost": cost}))
+            line = json.dumps({"day": day, "items": len(day_news), "cost": cost})
+            writes.write(line + "\n")
+            writes.flush()   # como en out: si se interrumpe, lo ya escrito queda guardado
 
-    print(f"Escrito {out_path}")
+    print(f"Escrito {out_path} y {writes_path}")
 
 
 if __name__ == "__main__":
