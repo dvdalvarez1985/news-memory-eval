@@ -8,10 +8,11 @@ from settings import RUN
 class Oracle(Memory):
     name = "oracle"
 
-    def __init__(self):
+    def __init__(self, run: str):
         self.items = {}
         self.questions_data = {}
-        with (QUESTIONS_DIR / f"{RUN}.jsonl").open(encoding="utf-8") as f:
+        _run = run if run else RUN
+        with (QUESTIONS_DIR / f"{_run}.jsonl").open(encoding="utf-8") as f:
             questions = [json.loads(line) for line in f]# en orden de llegada
             for q in questions:
                 self.questions_data[q["question_id"]] = {

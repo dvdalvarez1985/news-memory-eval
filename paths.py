@@ -28,4 +28,9 @@ QUESTIONS_DIR = ROOT_DIR / "questions"
 
 # Evaluación
 PROMPTS_READER_PATH = PROMPTS_DIR / "reader.txt"
+PROMPTS_READER_LME_PATH = PROMPTS_DIR / "reader_lme.txt"
 RESULTS_DIR = ROOT_DIR / "results"
+
+# LongMemEval-S
+LME_DIR = DATA_DIR / "longmemeval"
+LME_PATH = LME_DIR / "longmemeval_s_cleaned.json"

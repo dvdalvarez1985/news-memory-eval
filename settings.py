@@ -2,6 +2,7 @@
 from datetime import datetime
 
 RUN = "final"                    # "dev" para pruebas, "final" para el conjunto definitivo
+RUN_LME = "final_lme"
 DEV_LIMIT = 5                    # en "dev", cuántas filas procesar; None para todas
 
 # Comprobador de evidencias

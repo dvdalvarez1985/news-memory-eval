@@ -1,0 +1,8 @@
+Today is {date}.
+
+Chat history:
+{context}
+
+Question: {question}
+
+Use the chat history above. If a value changed over time, the most recent message gives its current value. Reply with a short answer. If you do not know, reply "unknown". Do not explain.
