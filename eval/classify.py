@@ -13,7 +13,7 @@ def mentions(text: str, names: list[str]) -> bool:
     """True si el texto contiene alguno de los nombres como palabras completas.
 
     Un nombre de una sola palabra (un apellido) solo cuenta si es toda la
-    respuesta, para que «Shaco Pollard» no valga por Luke Pollard.
+    respuesta, para que Calvin Bailey no valga por Olivia Bailey.
     """
     reply = words(text)
     for name in names:
