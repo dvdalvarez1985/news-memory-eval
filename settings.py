@@ -21,8 +21,11 @@ MEMORY_LIMIT = 6000
 # Recuperación con embeddings
 EMBED_MODEL = "nomic-embed-text"
 EMBED_NUM_CTX = 2048               # contexto máximo del modelo en Ollama
+# Cuántos párrafos se agrupan en un fragmento. Un párrafo más largo va solo en su fragmento, entero
 CHUNK_CHARS = 1500                 # tamaño objetivo de un fragmento, unos 300-400 tokens
 EMBED_NUM_GPU = 0                  # nomic en CPU en todas las condiciones
+# A partir de qué tamaño se corta un párrafo
+MAX_PARAGRAPH = 4000
 
 # Fin del periodo: medianoche del 30 de septiembre en Londres (BST), en UTC.
 WINDOW_END = datetime.fromisoformat("2026-09-30T23:00:00+00:00")

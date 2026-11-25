@@ -2,7 +2,7 @@
 import time
 
 import numpy as np
-from ollama import Client as Ollama
+from ollama import Client as Ollama, ResponseError
 
 
 class Embedder:
@@ -21,15 +21,24 @@ class Embedder:
         de recortarlo sin avisar. latency no incluye la carga del modelo, como en
         harness.llm, porque con 8 GB de VRAM el lector y este modelo se alternan.
         """
-        t0 = time.perf_counter()
-
-        # https://huggingface.co/blog/ngxson/make-your-own-rag
-        # Embedding model: A pre-trained language model that converts input
-        # text into embeddings - vector representations that capture semantic
-        # meaning. These vectors will be used to search for relevant
-        # information in the dataset.
-        r = self._api.embed(model=self._model, input=texts, truncate=False,
-                            options=self._options)
+        for attempt in range(1, 4):
+            t0 = time.perf_counter()
+            try:
+                # https://huggingface.co/blog/ngxson/make-your-own-rag
+                # Embedding model: A pre-trained language model that converts input
+                # text into embeddings - vector representations that capture semantic
+                # meaning. These vectors will be used to search for relevant
+                # information in the dataset.
+                r = self._api.embed(model=self._model, input=texts, truncate=False,
+                                    options=self._options)
+                break
+            except ResponseError as e:
+                # Si el proceso del modelo se cae, Ollama responde 400 con "dial tcp".
+                # Un texto que no cabe también da 400, y ese no se reintenta.
+                if attempt == 3 or "dial tcp" not in str(e):
+                    raise
+                print(f"Embedding attempt {attempt} failed: {e}")
+                time.sleep(2 ** attempt)
         
         load_duration = (r.load_duration or 0) / 1e9
 

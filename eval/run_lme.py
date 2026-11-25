@@ -55,8 +55,18 @@ def main():
     out_dir.mkdir(parents=True, exist_ok=True)
     out_path = out_dir / f"{condition}.jsonl"
 
-    with out_path.open("w", encoding="utf-8") as out:
+    # Reanudar: cada pregunta tiene su propia memoria, así que las ya hechas no
+    # influyen en las demás. para empezar de cero hay que borrar el fichero
+    done = set()
+    if out_path.exists():
+        with out_path.open(encoding="utf-8") as f:
+            for line in f:
+                done.add(json.loads(line)["question_id"])
+
+    with out_path.open("a", encoding="utf-8") as out:
         for n, question in enumerate(questions, 1):
+            if question["question_id"] in done:
+                continue # parchecito para saltarme los ya hechos
             # una memoria nueva por pregunta. el oráculo lee las evidencias de f"{RUN_LME}.jsonl" por eso hay que pasarle el nombre
             memory = Oracle(RUN_LME) if condition == Oracle.name else STRATEGIES[condition]()
             # es importante llevar al mismo formato para reutilizar todo lo que se pueda

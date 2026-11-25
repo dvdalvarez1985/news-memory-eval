@@ -17,7 +17,7 @@ import numpy as np
 
 from eval.memory.memory import Memory, new_cost, fit
 from harness.embed import Embedder
-from settings import CHUNK_CHARS, EMBED_MODEL, EMBED_NUM_CTX, EMBED_NUM_GPU
+from settings import CHUNK_CHARS, EMBED_MODEL, EMBED_NUM_CTX, EMBED_NUM_GPU, MAX_PARAGRAPH
 
 
 # https://huggingface.co/nomic-ai/nomic-embed-text-v1.5
@@ -28,8 +28,10 @@ QUERY = "search_query: "
 def split_text(text: str, size: int) -> list[str]:
     """Agrupa párrafos seguidos hasta unos size caracteres.
 
-    Un párrafo más largo que size va solo en su fragmento, sin cortarlo (el más
-    largo del corpus tiene 3060 caracteres y cabe en la ventana del modelo).
+    size es un objetivo, no un máximo. Un párrafo más largo que size va solo en
+    su fragmento, entero. Si además pasa de MAX_PARAGRAPH caracteres (solo en
+    LongMemEval, con código o tablas en una línea), se corta en trozos de
+    MAX_PARAGRAPH para que quepa en la ventana del modelo de embeddings.
     """
     chunks = []
     current = ""
@@ -37,15 +39,20 @@ def split_text(text: str, size: int) -> list[str]:
         paragraph = paragraph.strip()
         if not paragraph:
             continue
-        if current and len(current) + 1 + len(paragraph) > size:
-            # ya no cabe el siguiente párrafo y se debe poner en el próximo bloque
-            chunks.append(current)
-            # lo pongo en el else de la siguiente condición
-            current = ""
-        if current:
-            current += "\n" + paragraph
-        else:
-            current = paragraph
+        pieces = []
+        while len(paragraph) > MAX_PARAGRAPH:
+            pieces.append(paragraph[:MAX_PARAGRAPH])
+            paragraph = paragraph[MAX_PARAGRAPH:]
+        pieces.append(paragraph)
+        for piece in pieces:
+            if current and len(current) + 1 + len(piece) > size:
+                # ya no cabe el siguiente trozo y va al próximo fragmento
+                chunks.append(current)
+                current = ""
+            if current:
+                current += "\n" + piece
+            else:
+                current = piece
     if current:
         # si no se ha guardado lo hago antes de devolver todos los cortes
         chunks.append(current)
