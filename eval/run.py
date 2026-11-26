@@ -4,6 +4,7 @@ python -m eval.run no_memory
 """
 import json
 import sys
+import pickle
 from datetime import date, timedelta
 
 from build.questions import long_date
@@ -67,7 +68,7 @@ def main():
         sys.exit(f"Condición desconocida: {condition}. Usa una de {list(STRATEGIES)}.")
 
     # se instancia la clase de la estrategia
-    memory = STRATEGIES[condition]()
+    memory = Oracle(RUN) if condition == Oracle.name else STRATEGIES[condition]()
 
     template = PROMPTS_READER_PATH.read_text(encoding="utf-8")
     with (QUESTIONS_DIR / f"{RUN}.jsonl").open(encoding="utf-8") as f:
@@ -84,13 +85,33 @@ def main():
     out_dir.mkdir(parents=True, exist_ok=True)
     out_path = out_dir / f"{condition}.jsonl"
     # coste de write, una línea por día
-    writes_path = out_dir / f"{condition}-writes.jsonl"
+    writes_path = out_dir / f"{condition}_writes.jsonl"
+    state_path = out_dir / f"{condition}_state.pkl"
 
-    answered = 0
-    with out_path.open("w", encoding="utf-8") as out, writes_path.open("w", encoding="utf-8") as writes:
+    # Reanudo el estado de la memoria al final del último día terminado
+    last_day = ""
+    write_costs = []
+    if state_path.exists():
+        with state_path.open("rb") as f:
+            last_day, state, write_costs = pickle.load(f)
+        memory.set_state(state)
+    done = set()
+    if out_path.exists():
+        with out_path.open(encoding="utf-8") as f:
+            for line in f:
+                done.add(json.loads(line)["question_id"])
+    answered = len(done)
+
+    with out_path.open("a", encoding="utf-8") as out:
         for day, day_news, day_questions in days(corpus, questions):
+            print("Current day: " + str(day))
+            if day <= last_day:
+                print("Day already procesed")
+                continue   # ya está en la memoria porque el estado cargado ya la incluye
             # 1. Se hacen las preguntas del día
             for question in day_questions:
+                if question["question_id"] in done:
+                    continue   # respondida antes del corte, con la misma memoria
                 response = memory.read(question["question"], question["question_id"], MEMORY_LIMIT)
                 # creo el prompt con la fecha, el contexto y la pregunta
                 prompt = template.format(
@@ -119,16 +140,35 @@ def main():
                 }
 
                 out.write(json.dumps(row, ensure_ascii=False) + "\n")
-                out.flush()   # si se interrumpe, lo ya respondido queda escrito - después tengo que implementar reanudar si se interrumpe antes de finalizar.
+                out.flush()   # si se interrumpe, lo ya respondido queda escrito
                 answered += 1
                 print(f"{answered}/{len(questions)} {day} {question['question_id']} llm_response: {reader_response['content']!r} answer: {question["answer"]}")
                 
             # 2. Al finalizar el día se tienen todas las noticias y se deben pasar a la memoria
             cost = memory.write(day_news)
-            line = json.dumps({"day": day, "items": len(day_news), "cost": cost})
-            writes.write(line + "\n")
-            writes.flush()   # como en out: si se interrumpe, lo ya escrito queda guardado
+            write_costs.append({"day": day, "items": len(day_news), "cost": cost})
 
+            # 3. Se guarda el estado.
+            print("Saving sate")
+            # Primero se guarda en .tmp, para que un corte no deje el fichero a medias
+            tmp = state_path.with_suffix(".tmp")
+            with tmp.open("wb") as f:
+                pickle.dump((day, memory.get_state(), write_costs), f)
+            # Parece que el antivirus u otro proceso lo puede abrir y me puede dar error.
+            for attempt in range(10):
+                try:
+                    tmp.replace(state_path)
+                    break
+                except PermissionError:
+                    if attempt == 9:
+                        raise
+                    time.sleep(0.5)
+
+    # Al final es que se guardan todos los costes de escritura en la memoria
+    with writes_path.open("w", encoding="utf-8") as writes:
+        for line in write_costs:
+            writes.write(json.dumps(line) + "\n")
+    
     print(f"Escrito {out_path} y {writes_path}")
 
 

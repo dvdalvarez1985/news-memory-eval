@@ -161,3 +161,11 @@ class RagMemory(Memory):
         cost["prompt_tokens"] = reply["prompt_tokens"]
         cost["latency"] = reply["latency"] + search_latency   # embeber la pregunta y buscar
         return {"context": "\n\n".join(texts), "item_ids": item_ids, "cost": cost}
+
+    def get_state(self):
+        # solo guardo los fragmentos y sus vectores
+        return self.VECTOR_DB
+
+    def set_state(self, state) -> None:
+        # solo cargo los fragmentos y sus vectores
+        self.VECTOR_DB = state

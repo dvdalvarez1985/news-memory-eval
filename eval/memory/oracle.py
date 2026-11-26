@@ -2,7 +2,6 @@ import json
 from eval.memory.memory import Memory, new_cost
 
 from paths import QUESTIONS_DIR
-from settings import RUN
 
 
 class Oracle(Memory):
@@ -11,8 +10,7 @@ class Oracle(Memory):
     def __init__(self, run: str):
         self.items = {}
         self.questions_data = {}
-        _run = run if run else RUN
-        with (QUESTIONS_DIR / f"{_run}.jsonl").open(encoding="utf-8") as f:
+        with (QUESTIONS_DIR / f"{run}.jsonl").open(encoding="utf-8") as f:
             questions = [json.loads(line) for line in f]# en orden de llegada
             for q in questions:
                 self.questions_data[q["question_id"]] = {

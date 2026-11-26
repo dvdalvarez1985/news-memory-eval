@@ -65,3 +65,11 @@ class Memory:
         question_id sólo lo usa el oráculo para encontrar los pasajes exactos que devuelve esta estrategia
         """
         raise NotImplementedError
+
+    def get_state(self):
+        """Se devuelve el estado para reanudar una ejecución cortada."""
+        return vars(self)
+
+    def set_state(self, state) -> None:
+        """Se guarda el estado para reanudar una ejecución cortada."""
+        vars(self).update(state)
