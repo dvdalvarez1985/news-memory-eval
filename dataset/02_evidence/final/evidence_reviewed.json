@@ -1,0 +1,1321 @@
+[
+  {
+    "role": "Secretary of State for Foreign, Commonwealth and Development Affairs",
+    "person": "The Rt Hon David Lammy MP",
+    "from": "2025-02-02",
+    "to": "2025-09-04",
+    "prev_to": "2025-02-02",
+    "status": "ok",
+    "candidates": 94,
+    "items_tried": 2,
+    "evidence": {
+      "item_id": "4e85da7c-59b8-4332-ac95-dd58792f4924",
+      "url": "https://www.gov.uk/government/news/new-uk-support-for-ukraine-drives-forward-100-year-partnership",
+      "published_at": "2025-02-05T00:00:00+00:00",
+      "available_at": "2025-02-05T00:00:00+00:00",
+      "passage": "Foreign Secretary, David Lammy said:"
+    }
+  },
+  {
+    "role": "Secretary of State for Foreign, Commonwealth and Development Affairs",
+    "person": "The Rt Hon Yvette Cooper MP",
+    "from": "2025-09-11",
+    "to": "2026-07-16",
+    "prev_to": "2025-09-04",
+    "status": "ok",
+    "candidates": 121,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "3a312fcc-3df6-450e-8177-e24e62d799f8",
+      "url": "https://www.gov.uk/government/news/new-funding-for-ukraine-as-foreign-secretary-visits-kyiv-making-clear-ukraines-security-is-the-uks-security",
+      "published_at": "2025-09-11T23:00:00+00:00",
+      "available_at": "2025-09-11T23:00:00+00:00",
+      "passage": "Foreign Secretary, Yvette Cooper said:"
+    }
+  },
+  {
+    "role": "Secretary of State for Foreign, Commonwealth and Development Affairs",
+    "person": "The Rt Hon Ed Miliband MP",
+    "from": "2026-07-21",
+    "to": "2026-09-24",
+    "prev_to": "2026-07-16",
+    "status": "ok",
+    "candidates": 23,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "db2c6036-9242-43c5-a0e7-6bbb9b591f38",
+      "url": "https://www.gov.uk/government/speeches/statement-from-ed-miliband-on-his-appointment-as-foreign-secretary",
+      "published_at": "2026-07-21T16:34:00+00:00",
+      "available_at": "2026-07-21T16:34:00+00:00",
+      "passage": "Statement from Ed Miliband on his appointment as Foreign Secretary"
+    }
+  },
+  {
+    "role": "Prime Minister",
+    "person": "The Rt Hon Sir Keir Starmer KCB KC MP",
+    "from": "2025-02-02",
+    "to": "2026-07-20",
+    "prev_to": "2025-02-02",
+    "status": "ok",
+    "candidates": 506,
+    "items_tried": 6,
+    "evidence": {
+      "item_id": "c00b4627-0509-4c16-be9a-536f0516f503",
+      "url": "https://www.gov.uk/government/news/government-rips-up-rules-to-fire-up-nuclear-power",
+      "published_at": "2025-02-06T00:00:00+00:00",
+      "available_at": "2025-02-06T00:00:00+00:00",
+      "passage": "Prime Minister Keir Starmer said:"
+    }
+  },
+  {
+    "role": "Prime Minister",
+    "person": "The Rt Hon Andy Burnham MP",
+    "from": "2026-07-20",
+    "to": "2026-09-29",
+    "prev_to": "2026-07-20",
+    "status": "ok",
+    "candidates": 91,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "a40eb55b-be21-4265-ac09-526eaad4cfb7",
+      "url": "https://www.gov.uk/government/news/new-pm-says-government-can-bring-back-hope-to-britain-and-launches-drive-to-end-rough-sleeping-at-the-earliest-opportunity",
+      "published_at": "2026-07-20T12:16:00+00:00",
+      "available_at": "2026-07-20T12:16:00+00:00",
+      "passage": "Prime Minister Andy Burnham said:"
+    }
+  },
+  {
+    "role": "Secretary of State for Education",
+    "person": "The Rt Hon Bridget Phillipson MP",
+    "from": "2025-02-03",
+    "to": "2026-07-08",
+    "prev_to": "2025-02-03",
+    "status": "ok",
+    "candidates": 100,
+    "items_tried": 2,
+    "evidence": {
+      "item_id": "ed0093fd-925a-4822-84cd-e192592b706d",
+      "url": "https://www.gov.uk/government/news/apprenticeship-reforms-set-to-turbocharge-economic-growth",
+      "published_at": "2025-02-14T11:23:46+00:00",
+      "available_at": "2025-02-14T11:23:46+00:00",
+      "passage": "The Education Secretary Bridget Phillipson will today be visiting Hinkley Point C and Bridgwater and Taunton College in Somerset to meet apprentices working on this critically important piece of national clean energy infrastructure."
+    }
+  },
+  {
+    "role": "Secretary of State for Education",
+    "person": "The Rt Hon Lucy Powell MP",
+    "from": "2026-09-01",
+    "to": "2026-09-26",
+    "prev_to": "2026-07-08",
+    "status": "ok",
+    "candidates": 6,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "34f6b242-4958-4210-a3ce-7e3c89b9c16a",
+      "url": "https://www.gov.uk/government/news/number-of-t-level-pupils-hits-record-high-as-maths-a-levels-rise",
+      "published_at": "2026-08-13T10:02:00+00:00",
+      "available_at": "2026-08-13T10:02:00+00:00",
+      "passage": "Education Secretary Lucy Powell said:"
+    }
+  },
+  {
+    "role": "Secretary of State for the Home Department",
+    "person": "The Rt Hon Yvette Cooper MP",
+    "from": "2025-02-04",
+    "to": "2025-08-24",
+    "prev_to": "2025-02-04",
+    "status": "ok",
+    "candidates": 34,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "19a35cf3-7f98-443a-8d2d-00a8ddff242d",
+      "url": "https://www.gov.uk/government/news/new-13m-police-centre-to-tackle-violence-against-women-and-girls",
+      "published_at": "2025-02-04T00:00:00+00:00",
+      "available_at": "2025-02-04T00:00:00+00:00",
+      "passage": "Home Secretary Yvette Cooper said:"
+    }
+  },
+  {
+    "role": "Secretary of State for the Home Department",
+    "person": "The Rt Hon Shabana Mahmood MP",
+    "from": "2025-09-08",
+    "to": "2026-09-28",
+    "prev_to": "2025-08-24",
+    "status": "ok",
+    "candidates": 44,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "3c50d1e5-dbc0-4890-b091-3ed0cc1ff646",
+      "url": "https://www.gov.uk/government/news/uk-could-cut-visas-for-countries-that-refuse-to-accept-returns",
+      "published_at": "2025-09-08T12:29:04+00:00",
+      "available_at": "2025-09-08T12:29:04+00:00",
+      "passage": "Home Secretary Shabana Mahmood reached an agreement with her counterparts from the United States, Canada, Australia, and New Zealand – collectively known as the Five Eyes – to help boost the return of individuals who have no legal basis to remain in any of the partner countries."
+    }
+  },
+  {
+    "role": "Secretary of State for Health and Social Care",
+    "person": "The Rt Hon Wes Streeting MP",
+    "from": "2025-02-04",
+    "to": "2026-05-13",
+    "prev_to": "2025-02-04",
+    "status": "ok",
+    "candidates": 114,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "3a93971f-0f92-47e5-8119-b845f6c28f23",
+      "url": "https://www.gov.uk/government/news/leading-figures-to-help-build-nhs-fit-for-the-future",
+      "published_at": "2025-02-04T00:00:00+00:00",
+      "available_at": "2025-02-04T00:00:00+00:00",
+      "passage": "Wes Streeting, Secretary of State for Health and Social Care, said:"
+    }
+  },
+  {
+    "role": "Secretary of State for Health and Social Care",
+    "person": "The Rt Hon James Murray MP",
+    "from": "2026-05-19",
+    "to": "2026-07-15",
+    "prev_to": "2026-05-13",
+    "status": "ok",
+    "candidates": 12,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "faca4e31-a31f-493a-8017-e5dfa13ee8fa",
+      "url": "https://www.gov.uk/government/news/maternity-advisor-to-champion-safer-care-for-mothers-and-babies",
+      "published_at": "2026-05-19T07:38:00+00:00",
+      "available_at": "2026-05-19T07:38:00+00:00",
+      "passage": "Health and Social Care Secretary James Murray said:"
+    }
+  },
+  {
+    "role": "Secretary of State for Health and Social Care",
+    "person": "The Rt Hon Yvette Cooper MP",
+    "from": "2026-07-22",
+    "to": "2026-09-30",
+    "prev_to": "2026-07-15",
+    "status": "ok",
+    "candidates": 7,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "ccfcd536-4176-4963-8c5b-27459b5b6981",
+      "url": "https://www.gov.uk/government/news/45million-to-improve-berkshire-maternity-and-neonatal-services",
+      "published_at": "2026-07-22T17:21:00+00:00",
+      "available_at": "2026-07-22T17:21:00+00:00",
+      "passage": "Yvette Cooper was appointed as the Secretary of State for Health and Social Care on 20 July 2026"
+    }
+  },
+  {
+    "role": "Secretary of State for Environment, Food and Rural Affairs",
+    "person": "The Rt Hon Steve Reed OBE MP",
+    "from": "2025-02-04",
+    "to": "2025-07-21",
+    "prev_to": "2025-02-04",
+    "status": "ok",
+    "candidates": 35,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "d0403cdd-91ef-4289-87b5-b66f59b8a1fe",
+      "url": "https://www.gov.uk/government/news/record-investment-to-protect-thousands-of-uk-homes-and-businesses",
+      "published_at": "2025-02-04T00:00:00+00:00",
+      "available_at": "2025-02-04T00:00:00+00:00",
+      "passage": "Secretary of State for Environment, Food and Rural Affairs Steve Reed said:"
+    }
+  },
+  {
+    "role": "Secretary of State for Environment, Food and Rural Affairs",
+    "person": "The Rt Hon Emma Reynolds MP",
+    "from": "2025-09-22",
+    "to": "2026-07-16",
+    "prev_to": "2025-07-21",
+    "status": "ok",
+    "candidates": 49,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "6d542480-86ab-4b77-9c6a-a1296a413e23",
+      "url": "https://www.gov.uk/government/news/water-saving-plans-to-reduce-bills-and-unblock-new-homes",
+      "published_at": "2025-09-22T23:00:09+00:00",
+      "available_at": "2025-09-22T23:00:09+00:00",
+      "passage": "Environment Secretary, Emma Reynolds, said:"
+    }
+  },
+  {
+    "role": "Secretary of State for Environment, Food and Rural Affairs",
+    "person": "The Rt Hon Dame Angela Eagle DBE MP",
+    "from": "2026-07-24",
+    "to": "2026-09-30",
+    "prev_to": "2026-07-16",
+    "status": "ok",
+    "candidates": 12,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "86c47b6e-8389-4ebd-a792-46ec031a64ab",
+      "url": "https://www.gov.uk/government/news/operation-unite-nationwide-crackdown-marks-new-phase-in-fight-against-waste-crime",
+      "published_at": "2026-07-24T08:00:00+00:00",
+      "available_at": "2026-07-24T08:00:00+00:00",
+      "passage": "Environment Secretary, Dame Angela Eagle, said:"
+    }
+  },
+  {
+    "role": "Secretary of State for Northern Ireland",
+    "person": "The Rt Hon Hilary Benn MP",
+    "from": "2025-02-04",
+    "to": "2026-06-22",
+    "prev_to": "2025-02-04",
+    "status": "ok",
+    "candidates": 58,
+    "items_tried": 2,
+    "evidence": {
+      "item_id": "a56f4926-6e7e-414b-b5a8-4ad7ec828e37",
+      "url": "https://www.gov.uk/government/news/secretary-of-state-for-northern-ireland-meets-tanaiste-in-dublin",
+      "published_at": "2025-02-26T21:44:22+00:00",
+      "available_at": "2025-02-26T21:44:22+00:00",
+      "passage": "The Secretary of State for Northern Ireland, Rt Hon Hilary Benn MP, and the Tánaiste, Minister for Foreign Affairs, Trade and Minister for Defence, Simon Harris TD, met this evening [Wednesday 26 February] at Iveagh House, Dublin."
+    }
+  },
+  {
+    "role": "Secretary of State for Northern Ireland",
+    "person": "The Rt Hon Sir Chris Bryant MP",
+    "from": "2026-07-21",
+    "to": "2026-09-24",
+    "prev_to": "2026-06-22",
+    "status": "ok",
+    "candidates": 11,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "f2f29605-0365-47ae-8111-3f8d410d0439",
+      "url": "https://www.gov.uk/government/news/secretary-of-state-for-northern-ireland-appointment-sir-chris-bryant-statement",
+      "published_at": "2026-07-21T16:41:08+00:00",
+      "available_at": "2026-07-21T16:41:08+00:00",
+      "passage": "I am really pleased to be the new Secretary of State for Northern Ireland."
+    }
+  },
+  {
+    "role": "Parliamentary Under-Secretary of State (Minister for the Armed Forces)",
+    "person": "Luke Pollard MP",
+    "from": "2025-02-06",
+    "to": "2025-09-03",
+    "prev_to": "2025-02-06",
+    "status": "ok",
+    "candidates": 10,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "7a8608d4-5327-47e0-94f2-769bab0e1dd4",
+      "url": "https://www.gov.uk/government/news/armed-forces-to-cut-red-tape-and-deliver-quicker-and-easier-recruitment-service",
+      "published_at": "2025-02-06T00:00:00+00:00",
+      "available_at": "2025-02-06T00:00:00+00:00",
+      "passage": "Armed Forces Minister Luke Pollard has today announced that a new, combined Armed Forces Recruitment Service (AFRS) will launch in 2027, replacing the individual schemes run by the Royal Navy, British Army, and Royal Air Force."
+    }
+  },
+  {
+    "role": "Parliamentary Under-Secretary of State (Minister for the Armed Forces)",
+    "person": "Alistair Carns DSO OBE MC MP",
+    "from": "2025-09-19",
+    "to": "2026-04-11",
+    "prev_to": "2025-09-03",
+    "status": "ok",
+    "candidates": 5,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "c0acfefc-1d42-462c-b11b-8df6b35d4acd",
+      "url": "https://www.gov.uk/government/news/uk-and-irish-governments-announce-legacy-framework-to-enable-truth-for-families-of-the-troubles",
+      "published_at": "2025-09-19T13:01:40+00:00",
+      "available_at": "2025-09-19T13:01:40+00:00",
+      "passage": "Minister for the Armed Forces, Al Carns MP said:"
+    }
+  },
+  {
+    "role": "Parliamentary Under-Secretary of State (Minister for the Armed Forces)",
+    "person": "Louise Sandher-Jones MP",
+    "from": "2026-06-22",
+    "to": "2026-06-22",
+    "prev_to": "2026-04-11",
+    "status": "ok",
+    "candidates": 1,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "1a035eaf-2aa9-4550-b5dc-7d6ae9416146",
+      "url": "https://www.gov.uk/government/news/uk-accelerates-long-range-strike-capability-for-ukraine",
+      "published_at": "2026-06-22T08:50:14+00:00",
+      "available_at": "2026-06-22T08:50:14+00:00",
+      "passage": "Minister for the Armed Forces Louise Sandher-Jones MP said:"
+    }
+  },
+  {
+    "role": "Secretary of State for Wales",
+    "person": "The Rt Hon Jo Stevens MP",
+    "from": "2025-02-06",
+    "to": "2026-06-24",
+    "prev_to": "2025-02-06",
+    "status": "ok",
+    "candidates": 23,
+    "items_tried": 2,
+    "evidence": {
+      "item_id": "91a7b00d-c24f-435a-9fab-ac9c30a5196e",
+      "url": "https://www.gov.uk/government/news/8-million-for-port-talbot-growth-and-regeneration-project",
+      "published_at": "2025-02-06T07:00:00+00:00",
+      "available_at": "2025-02-06T07:00:00+00:00",
+      "passage": "Welsh Secretary Jo Stevens said:"
+    },
+    "note": "Evidencia corregida a mano en la revisión. El comprobador rechazó esta publicación y aceptó una del 11 de febrero de 2025."
+  },
+  {
+    "role": "Secretary of State for Wales",
+    "person": "The Rt Hon Stephen Kinnock MP",
+    "from": "2026-07-21",
+    "to": "2026-07-21",
+    "prev_to": "2026-06-24",
+    "status": "ok",
+    "candidates": 1,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "ca13c60d-a793-436e-91ea-34808556fe0f",
+      "url": "https://www.gov.uk/government/news/stephen-kinnock-mp-begins-work-as-secretary-of-state-for-wales",
+      "published_at": "2026-07-21T11:19:36+00:00",
+      "available_at": "2026-07-21T11:19:36+00:00",
+      "passage": "Stephen Kinnock has taken up his role as Secretary of State for Wales following his appointment by Prime Minister Andy Burnham."
+    }
+  },
+  {
+    "role": "Secretary of State for Science, Innovation and Technology",
+    "person": "The Rt Hon Peter Kyle MP",
+    "from": "2025-02-10",
+    "to": "2025-09-04",
+    "prev_to": "2025-02-10",
+    "status": "ok",
+    "candidates": 38,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "f18c4b52-a56a-4622-b0d5-9ef6c85f770c",
+      "url": "https://www.gov.uk/government/news/ai-and-satellites-speed-up-planning-approvals-by-tracking-wild-habitats-across-england",
+      "published_at": "2025-02-10T00:00:00+00:00",
+      "available_at": "2025-02-10T00:00:00+00:00",
+      "passage": "Technology Secretary Peter Kyle said:"
+    }
+  },
+  {
+    "role": "Secretary of State for Science, Innovation and Technology",
+    "person": "The Rt Hon Liz Kendall MP",
+    "from": "2025-09-07",
+    "to": "2026-07-15",
+    "prev_to": "2025-09-04",
+    "status": "ok",
+    "candidates": 44,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "9dc126d5-6200-4891-8584-670e35cfca2a",
+      "url": "https://www.gov.uk/government/news/online-safety-laws-to-strengthen-to-protect-people-of-all-ages-from-devastating-self-harm-content",
+      "published_at": "2025-09-07T23:00:00+00:00",
+      "available_at": "2025-09-07T23:00:00+00:00",
+      "passage": "Technology Secretary Liz Kendall said:"
+    }
+  },
+  {
+    "role": "Lord Chancellor and Secretary of State for Justice",
+    "person": "The Rt Hon Shabana Mahmood MP",
+    "from": "2025-02-12",
+    "to": "2025-09-02",
+    "prev_to": "2025-02-12",
+    "status": "ok",
+    "candidates": 16,
+    "items_tried": 3,
+    "evidence": {
+      "item_id": "6d4843b0-b1ff-4ced-a55e-c13d6368dd58",
+      "url": "https://www.gov.uk/government/news/government-to-introduce-legislation-to-block-new-sentencing-guidelines",
+      "published_at": "2025-04-01T09:34:30+00:00",
+      "available_at": "2025-04-01T09:34:30+00:00",
+      "passage": "The Lord Chancellor, Shabana Mahmood said:"
+    }
+  },
+  {
+    "role": "Lord Chancellor and Secretary of State for Justice",
+    "person": "The Rt Hon David Lammy MP",
+    "from": "2025-10-03",
+    "to": "2026-03-26",
+    "prev_to": "2025-09-02",
+    "status": "ok",
+    "candidates": 5,
+    "items_tried": 3,
+    "evidence": {
+      "item_id": "70eb7759-413b-4b3b-9319-03c4dd6d5753",
+      "url": "https://www.gov.uk/government/news/deputy-prime-minister-to-announce-swift-and-fair-justice",
+      "published_at": "2025-12-02T08:43:55+00:00",
+      "available_at": "2025-12-02T08:43:55+00:00",
+      "passage": "The Deputy Prime Minister and Justice Secretary, David Lammy MP said:"
+    }
+  },
+  {
+    "role": "Lord Chancellor and Secretary of State for Justice",
+    "person": "The Rt Hon Alex Norris MP",
+    "from": "2026-08-26",
+    "to": "2026-09-28",
+    "prev_to": "2026-03-26",
+    "status": "ok",
+    "candidates": 5,
+    "items_tried": 2,
+    "evidence": {
+      "item_id": "f8709d0e-e4de-4de1-9183-872de8dc045e",
+      "url": "https://www.gov.uk/government/news/rape-serious-child-sex-and-grooming-offences-barred-from-sentencing-changes",
+      "published_at": "2026-08-04T10:10:00+00:00",
+      "available_at": "2026-08-04T10:10:00+00:00",
+      "passage": "Justice Secretary Alex Norris:"
+    },
+    "note": "Evidencia corregida a mano en la revisión. El comprobador rechazó esta publicación del intervalo previo y aceptó una del 26 de agosto de 2026."
+  },
+  {
+    "role": "Secretary of State for Defence",
+    "person": "The Rt Hon John Healey MP",
+    "from": "2025-02-12",
+    "to": "2026-06-09",
+    "prev_to": "2025-02-12",
+    "status": "ok",
+    "candidates": 120,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "bc3498b1-8b76-4b27-9c49-d5755889bdf4",
+      "url": "https://www.gov.uk/government/news/uk-leads-major-ukraine-summit-and-announces-150-million-firepower-package",
+      "published_at": "2025-02-12T00:00:00+00:00",
+      "available_at": "2025-02-12T00:00:00+00:00",
+      "passage": "Over 50 allies and partners, including Ukraine, the US, Japan and Australia, met for the 26th Ukraine Defence Contact Group, chaired by Defence Secretary John Healey, the first time for any European nation."
+    }
+  },
+  {
+    "role": "Secretary of State for Defence",
+    "person": "The Rt Hon Dan Jarvis MBE MP",
+    "from": "2026-06-12",
+    "to": "2026-07-16",
+    "prev_to": "2026-06-09",
+    "status": "ok",
+    "candidates": 12,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "f995abba-3657-4351-a183-c7f5e9cb34fd",
+      "url": "https://www.gov.uk/government/news/europes-largest-drone-testing-centre-opens-in-swindon-to-boost-defence-innovation",
+      "published_at": "2026-06-12T15:11:58+00:00",
+      "available_at": "2026-06-12T15:11:58+00:00",
+      "passage": "Defence Secretary Dan Jarvis MP opens Europe's biggest drone testing centre in Swindon"
+    }
+  },
+  {
+    "role": "Secretary of State for Defence",
+    "person": "The Rt Hon Wes Streeting MP",
+    "from": "2026-07-21",
+    "to": "2026-09-24",
+    "prev_to": "2026-07-16",
+    "status": "ok",
+    "candidates": 14,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "22d3e1da-7917-499b-92be-4b3fab98a0b1",
+      "url": "https://www.gov.uk/government/news/quadrilateral-joint-statement-on-canada-becoming-an-observer-to-gcap",
+      "published_at": "2026-07-21T13:24:29+00:00",
+      "available_at": "2026-07-21T13:24:29+00:00",
+      "passage": "UK Secretary of State for Defence Wes Streeting"
+    }
+  },
+  {
+    "role": "Deputy Prime Minister",
+    "person": "The Rt Hon Angela Rayner MP",
+    "from": "2025-02-12",
+    "to": "2025-08-26",
+    "prev_to": "2025-02-12",
+    "status": "ok",
+    "candidates": 13,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "eb6bbb3f-f2bb-400c-bf83-638144306945",
+      "url": "https://www.gov.uk/government/news/thousands-to-benefit-from-the-security-of-a-safe-home",
+      "published_at": "2025-02-12T00:02:00+00:00",
+      "available_at": "2025-02-12T00:02:00+00:00",
+      "passage": "Deputy Prime Minister and Housing Secretary Angela Rayner said:"
+    }
+  },
+  {
+    "role": "Deputy Prime Minister",
+    "person": "The Rt Hon David Lammy MP",
+    "from": "2025-09-18",
+    "to": "2026-07-01",
+    "prev_to": "2025-08-26",
+    "status": "ok",
+    "candidates": 36,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "714dfdd4-d256-4a4d-bdb5-aa12171ea36e",
+      "url": "https://www.gov.uk/government/news/hillsborough-law-to-ensure-truth-never-concealed-by-state-again",
+      "published_at": "2025-09-15T21:30:00+00:00",
+      "available_at": "2025-09-15T21:30:00+00:00",
+      "passage": "Deputy Prime Minister David Lammy said:"
+    }
+  },
+  {
+    "role": "Secretary of State for Energy Security and Net Zero",
+    "person": "The Rt Hon Ed Miliband MP",
+    "from": "2025-02-12",
+    "to": "2026-07-08",
+    "prev_to": "2025-02-12",
+    "status": "ok",
+    "candidates": 52,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "cd5b02d2-254b-41f5-beb4-9a51ef2f93c2",
+      "url": "https://www.gov.uk/government/news/uk-stands-up-for-working-people-by-boosting-economic-clean-energy-and-climate-links-with-india",
+      "published_at": "2025-02-12T09:23:54+00:00",
+      "available_at": "2025-02-12T09:23:54+00:00",
+      "passage": "During a visit to New Delhi, the Energy Secretary Ed Miliband backed British businesses at India Energy Week – a major international energy event."
+    }
+  },
+  {
+    "role": "Secretary of State for Energy Security and Net Zero",
+    "person": "The Rt Hon Miatta Fahnbulleh MP",
+    "from": "2026-07-30",
+    "to": "2026-07-30",
+    "prev_to": "2026-07-08",
+    "status": "ok",
+    "candidates": 1,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "ca40121a-9808-4f5c-a0e4-2f41160d7154",
+      "url": "https://www.gov.uk/government/news/millions-reminded-to-get-150-off-energy-bills-this-winter",
+      "published_at": "2026-07-30T23:01:03+00:00",
+      "available_at": "2026-07-30T23:01:03+00:00",
+      "passage": "Energy Secretary Miatta Fahnbulleh said:"
+    }
+  },
+  {
+    "role": "Secretary of State for Business and Trade",
+    "person": "The Rt Hon Jonathan Reynolds MP",
+    "from": "2025-02-13",
+    "to": "2025-07-17",
+    "prev_to": "2025-02-13",
+    "status": "ok",
+    "candidates": 9,
+    "items_tried": 2,
+    "evidence": {
+      "item_id": "5448d9d5-d3e2-4d6d-9e88-b8ef653fd53c",
+      "url": "https://www.gov.uk/government/news/business-secretary-fortifies-uk-steel-industry",
+      "published_at": "2025-02-16T00:01:00+00:00",
+      "available_at": "2025-02-16T00:01:00+00:00",
+      "passage": "Business Secretary Jonathan Reynolds, said:"
+    }
+  },
+  {
+    "role": "Secretary of State for Business and Trade",
+    "person": "The Rt Hon Peter Kyle MP",
+    "from": "2025-09-08",
+    "to": "2026-07-15",
+    "prev_to": "2025-07-17",
+    "status": "ok",
+    "candidates": 22,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "a9694f59-a9e4-469e-9588-1c2ff2346979",
+      "url": "https://www.gov.uk/government/news/uk-to-hold-first-trade-talks-with-china-in-7-years",
+      "published_at": "2025-09-08T23:00:00+00:00",
+      "available_at": "2025-09-08T23:00:00+00:00",
+      "passage": "The newly appointed Business and Trade Secretary Peter Kyle will use the first UK-China Joint Economic and Trade Commission (JETCO) since 2018 to press for British businesses to have greater access to the Chinese market, the second largest economy in the world."
+    }
+  },
+  {
+    "role": "Chancellor of the Exchequer",
+    "person": "The Rt Hon Rachel Reeves MP",
+    "from": "2025-02-17",
+    "to": "2026-07-15",
+    "prev_to": "2025-02-17",
+    "status": "ok",
+    "candidates": 88,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "424bada9-6ee9-4e36-abde-e59cdce335dd",
+      "url": "https://www.gov.uk/government/news/john-flint-to-step-down-as-national-wealth-fund-ceo-in-the-summer",
+      "published_at": "2025-02-17T00:00:00+00:00",
+      "available_at": "2025-02-17T00:00:00+00:00",
+      "passage": "Chancellor of the Exchequer Rachel Reeves said:"
+    }
+  },
+  {
+    "role": "Chancellor of the Exchequer",
+    "person": "The Rt Hon John Healey MP",
+    "from": "2026-07-22",
+    "to": "2026-09-28",
+    "prev_to": "2026-07-15",
+    "status": "ok",
+    "candidates": 9,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "780d8c5b-1e1b-4cf2-97a9-b31eb7d1295a",
+      "url": "https://www.gov.uk/government/speeches/chancellor-john-healey-delivers-speech-to-treasury-staff",
+      "published_at": "2026-07-22T16:16:37+00:00",
+      "available_at": "2026-07-22T16:16:37+00:00",
+      "passage": "Chancellor John Healey delivers speech to Treasury staff"
+    }
+  },
+  {
+    "role": "Solicitor General",
+    "person": "The Rt Hon Lucy Rigby KC MP",
+    "from": "2025-02-18",
+    "to": "2025-08-25",
+    "prev_to": "2025-02-18",
+    "status": "ok",
+    "candidates": 28,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "eb289c22-4362-46cb-b908-8df85637bc27",
+      "url": "https://www.gov.uk/government/news/man-who-conspired-to-commit-fgm-has-jail-sentence-increased",
+      "published_at": "2025-02-18T11:15:47+00:00",
+      "available_at": "2025-02-18T11:15:47+00:00",
+      "passage": "The Solicitor General Lucy Rigby KC MP said:"
+    }
+  },
+  {
+    "role": "Solicitor General",
+    "person": "The Rt Hon Ellie Reeves KC MP",
+    "from": "2025-10-15",
+    "to": "2026-07-15",
+    "prev_to": "2025-08-25",
+    "status": "ok",
+    "candidates": 27,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "bee72491-465e-49b0-8065-902175fd31fe",
+      "url": "https://www.gov.uk/government/news/man-who-groomed-14-year-old-girl-has-jail-sentence-increased",
+      "published_at": "2025-10-15T14:12:52+00:00",
+      "available_at": "2025-10-15T14:12:52+00:00",
+      "passage": "Solicitor General Ellie Reeves said:"
+    }
+  },
+  {
+    "role": "Minister of State (Minister for Food Security and Rural Affairs)",
+    "person": "Daniel Zeichner MP",
+    "from": "2025-02-25",
+    "to": "2025-09-01",
+    "prev_to": "2025-02-25",
+    "status": "ok",
+    "candidates": 24,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "38ded827-d527-425f-bdd3-404d4d94c394",
+      "url": "https://www.gov.uk/government/news/government-to-increase-higher-level-stewardship-payments-and-re-open-capital-grants-offer",
+      "published_at": "2025-02-25T11:00:01+00:00",
+      "available_at": "2025-02-25T11:00:01+00:00",
+      "passage": "Minister for Food Security and Rural Affairs Daniel Zeichner said:"
+    }
+  },
+  {
+    "role": "Minister of State (Minister for Food Security and Rural Affairs)",
+    "person": "The Rt Hon Dame Angela Eagle DBE MP",
+    "from": "2025-10-15",
+    "to": "2026-06-10",
+    "prev_to": "2025-09-01",
+    "status": "ok",
+    "candidates": 26,
+    "items_tried": 3,
+    "evidence": {
+      "item_id": "c5bb5a1b-a135-43a2-9b0d-1bdd17711aae",
+      "url": "https://www.gov.uk/government/news/trade-barrier-busters-deliver-nearly-100m-boost-for-british-food-and-drink",
+      "published_at": "2025-11-04T00:00:00+00:00",
+      "available_at": "2025-11-07T09:07:14+00:00",
+      "passage": "Minister for Food Security Dame Angela Eagle said:"
+    }
+  },
+  {
+    "role": "Minister of State (Minister for Prisons, Probation and Reducing Reoffending)",
+    "person": "Lord Timpson OBE",
+    "from": "2025-03-03",
+    "to": "2026-06-19",
+    "prev_to": "2025-03-03",
+    "status": "ok",
+    "candidates": 23,
+    "items_tried": 2,
+    "evidence": {
+      "item_id": "57483bb5-b8c6-43ab-8194-c0a86c2eee04",
+      "url": "https://www.gov.uk/government/news/foreign-criminals-to-be-deported-quicker",
+      "published_at": "2025-03-03T09:54:39+00:00",
+      "available_at": "2025-03-03T09:54:39+00:00",
+      "passage": "Minister for Prisons, Probation and Reducing Reoffending, James Timpson, said:"
+    },
+    "note": "Evidencia corregida a mano en la revisión. El comprobador rechazó esta publicación, que lo llama James Timpson, y aceptó una del 7 de marzo de 2025."
+  },
+  {
+    "role": "Minister of State (Minister for Prisons, Probation and Reducing Reoffending)",
+    "person": "Catherine McKinnell MP",
+    "from": "2026-09-14",
+    "to": "2026-09-14",
+    "prev_to": "2026-06-19",
+    "status": "ok",
+    "candidates": 2,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "2a79eb68-eb7f-4eda-877d-8dd120d3a678",
+      "url": "https://www.gov.uk/government/news/lancashire-prison-to-gain-240-extra-places",
+      "published_at": "2026-09-14T09:17:55+00:00",
+      "available_at": "2026-09-14T09:17:55+00:00",
+      "passage": "Catherine McKinnell, Minister for Prisons, Probation and Reducing Reoffending, who visited the site this week, said:"
+    }
+  },
+  {
+    "role": "Minister of State (Minister for Border Security and Asylum)",
+    "person": "The Rt Hon Dame Angela Eagle DBE MP",
+    "from": "2025-03-04",
+    "to": "2025-09-03",
+    "prev_to": "2025-03-04",
+    "status": "ok",
+    "candidates": 7,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "99dbd493-c7fc-4236-85ca-b4fae8462673",
+      "url": "https://www.gov.uk/government/news/uk-expands-campaign-to-stop-migrant-smugglers-and-their-lies",
+      "published_at": "2025-03-04T00:00:00+00:00",
+      "available_at": "2025-03-04T00:00:00+00:00",
+      "passage": "Minister for Border Security and Asylum, Dame Angela Eagle, said:"
+    }
+  },
+  {
+    "role": "Minister of State (Minister for Border Security and Asylum)",
+    "person": "The Rt Hon Alex Norris MP",
+    "from": "2025-12-04",
+    "to": "2026-07-08",
+    "prev_to": "2025-09-03",
+    "status": "ok",
+    "candidates": 5,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "3f07d05d-f34b-4ad2-9106-4ce22d9b42d9",
+      "url": "https://www.gov.uk/government/news/british-travellers-told-to-expect-checks-under-eus-entry-exit-system",
+      "published_at": "2025-10-11T23:00:00+00:00",
+      "available_at": "2025-10-11T23:00:00+00:00",
+      "passage": "Minister for Border Security and Asylum, Alex Norris, said:"
+    }
+  },
+  {
+    "role": "Minister of State (Minister for Border Security and Asylum)",
+    "person": "The Rt Hon Anna Turley MP",
+    "from": "2026-09-29",
+    "to": "2026-09-29",
+    "prev_to": "2026-07-08",
+    "status": "ok",
+    "candidates": 1,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "43746c00-1c9c-4cf5-b230-54b05d5e46dd",
+      "url": "https://www.gov.uk/government/news/nearly-50-arrests-in-people-smuggling-crackdown-at-irish-border",
+      "published_at": "2026-09-29T11:08:02+00:00",
+      "available_at": "2026-09-29T11:08:02+00:00",
+      "passage": "Minister for Border Security and Asylum, Anna Turley said:"
+    }
+  },
+  {
+    "role": "Parliamentary Under-Secretary of State (Minister for Safeguarding and Violence Against Women and Girls)",
+    "person": "Jess Phillips MP",
+    "from": "2025-03-06",
+    "to": "2026-04-01",
+    "prev_to": "2025-03-06",
+    "status": "ok",
+    "candidates": 15,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "9f0c7120-096d-4add-932c-8ebc5c13a95a",
+      "url": "https://www.gov.uk/government/news/government-pledges-to-protect-more-women-from-violence",
+      "published_at": "2025-03-06T00:00:00+00:00",
+      "available_at": "2025-03-06T00:00:00+00:00",
+      "passage": "Minister for Safeguarding and Violence Against Women and Girls, Jess Phillips said:"
+    }
+  },
+  {
+    "role": "Parliamentary Under-Secretary of State (Minister for Safeguarding and Violence Against Women and Girls)",
+    "person": "Natalie Fleet MP",
+    "from": "2026-06-24",
+    "to": "2026-07-13",
+    "prev_to": "2026-04-01",
+    "status": "ok",
+    "candidates": 5,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "423b57e0-b927-4114-ae84-779c7712387f",
+      "url": "https://www.gov.uk/government/news/foreign-secretary-launches-new-international-coalition-to-end-violence-against-women-and-girls",
+      "published_at": "2026-05-20T07:22:00+00:00",
+      "available_at": "2026-05-27T20:19:31+00:00",
+      "passage": "Minister for Safeguarding and Violence against Women and Girls Natalie Fleet said:"
+    }
+  },
+  {
+    "role": "Exchequer Secretary to the Treasury (Minister for Growth)",
+    "person": "The Rt Hon James Murray MP",
+    "from": "2025-03-11",
+    "to": "2025-07-24",
+    "prev_to": "2025-03-11",
+    "status": "ok",
+    "candidates": 7,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "4c139523-d327-4584-ba13-de512b977b92",
+      "url": "https://www.gov.uk/government/news/boost-for-side-hustlers-as-300000-people-to-be-taken-out-of-tax-returns-government-announces",
+      "published_at": "2025-03-11T00:00:00+00:00",
+      "available_at": "2025-03-11T15:06:35+00:00",
+      "passage": "Exchequer Secretary to the Treasury, James Murray said:"
+    }
+  },
+  {
+    "role": "Exchequer Secretary to the Treasury (Minister for Growth)",
+    "person": "Daniel Tomlinson MP",
+    "from": "2025-09-17",
+    "to": "2026-07-02",
+    "prev_to": "2025-07-24",
+    "status": "ok",
+    "candidates": 8,
+    "items_tried": 5,
+    "evidence": {
+      "item_id": "ec926f8b-5093-4562-905c-b9919e5dba7e",
+      "url": "https://www.gov.uk/government/news/hmrc-announces-finalists-in-competition-to-help-close-the-tax-gap",
+      "published_at": "2025-12-10T00:00:00+00:00",
+      "available_at": "2025-12-10T00:00:00+00:00",
+      "passage": "Dan Tomlinson, Exchequer Secretary to the Treasury, said:"
+    },
+    "note": "Evidencia corregida a mano en la revisión. El comprobador rechazó esta publicación, que lo llama Dan Tomlinson, y aceptó una de junio de 2026."
+  },
+  {
+    "role": "Parliamentary Under-Secretary of State (Minister for Energy Consumers)",
+    "person": "The Rt Hon Miatta Fahnbulleh MP",
+    "from": "2025-03-11",
+    "to": "2025-08-12",
+    "prev_to": "2025-03-11",
+    "status": "ok",
+    "candidates": 7,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "deaadbc6-a6da-4cda-8e0e-ec1eef984552",
+      "url": "https://www.gov.uk/government/news/up-to-170000-homes-to-get-energy-saving-upgrades",
+      "published_at": "2025-03-11T10:06:45+00:00",
+      "available_at": "2025-03-11T10:06:45+00:00",
+      "passage": "Minister for Energy Consumers, Miatta Fahnbulleh, said:"
+    }
+  },
+  {
+    "role": "Parliamentary Under-Secretary of State (Minister for Energy Consumers)",
+    "person": "Martin McCluskey MP",
+    "from": "2025-11-18",
+    "to": "2026-06-26",
+    "prev_to": "2025-08-12",
+    "status": "ok",
+    "candidates": 9,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "b82fa8b7-8acc-4f3d-bd2b-926784b0a3fe",
+      "url": "https://www.gov.uk/government/news/discounts-for-families-to-keep-warm-in-winter-and-cool-in-summer",
+      "published_at": "2025-11-18T00:01:05+00:00",
+      "available_at": "2025-11-18T00:01:05+00:00",
+      "passage": "Minister for Energy Consumers Martin McCluskey said:"
+    }
+  },
+  {
+    "role": "Financial Secretary to the Treasury ",
+    "person": "Lord Livermore",
+    "from": "2025-03-12",
+    "to": "2026-05-26",
+    "prev_to": "2025-03-12",
+    "status": "ok",
+    "candidates": 3,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "ef477c96-5795-4557-9c73-543c7900ef60",
+      "url": "https://www.gov.uk/government/news/new-powers-for-the-crown-estate-to-invest-in-britains-future",
+      "published_at": "2025-03-12T09:47:40+00:00",
+      "available_at": "2025-03-12T09:47:40+00:00",
+      "passage": "Financial Secretary to the Treasury, Lord Livermore, said:"
+    }
+  },
+  {
+    "role": "Financial Secretary to the Treasury ",
+    "person": "The Rt Hon James Murray MP",
+    "from": "2026-08-24",
+    "to": "2026-08-27",
+    "prev_to": "2026-05-26",
+    "status": "ok",
+    "candidates": 3,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "f0f063a1-1378-4aed-baca-7d83a631da31",
+      "url": "https://www.gov.uk/government/news/summer-holiday-savings-start-now-with-free-buses-for-kids",
+      "published_at": "2026-07-31T23:01:03+00:00",
+      "available_at": "2026-07-31T23:01:03+00:00",
+      "passage": "James Murray, Financial Secretary to the Treasury and Paymaster General, said:"
+    }
+  },
+  {
+    "role": "Parliamentary Under-Secretary of State (Minister for Children and Families)",
+    "person": "Janet Daby MP",
+    "from": "2025-03-20",
+    "to": "2025-07-09",
+    "prev_to": "2025-03-20",
+    "status": "ok",
+    "candidates": 2,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "b2252f12-3f3a-4dce-b969-4d37a7ebfc6b",
+      "url": "https://www.gov.uk/government/news/councils-backed-with-over-500m-to-restore-family-services",
+      "published_at": "2025-03-20T00:01:00+00:00",
+      "available_at": "2025-03-20T00:01:00+00:00",
+      "passage": "Minister for Children and Families, Janet Daby said:"
+    }
+  },
+  {
+    "role": "Parliamentary Under-Secretary of State (Minister for Children and Families)",
+    "person": "Josh MacAlister OBE MP",
+    "from": "2025-11-05",
+    "to": "2026-08-24",
+    "prev_to": "2025-07-09",
+    "status": "ok",
+    "candidates": 11,
+    "items_tried": 2,
+    "evidence": {
+      "item_id": "bea4daf3-0cfe-4274-b1e6-a47bd61a9d32",
+      "url": "https://www.gov.uk/government/news/dame-annie-hudson-to-lead-review-of-social-work-england",
+      "published_at": "2025-11-05T00:00:00+00:00",
+      "available_at": "2025-11-05T00:00:00+00:00",
+      "passage": "Children and Families Minister Josh MacAlister said:"
+    },
+    "note": "Evidencia corregida a mano en la revisión. El comprobador rechazó esta publicación y aceptó una de diciembre de 2025."
+  },
+  {
+    "role": "Chief Secretary to the Treasury",
+    "person": "The Rt Hon Darren Jones MP",
+    "from": "2025-03-20",
+    "to": "2025-07-17",
+    "prev_to": "2025-03-20",
+    "status": "ok",
+    "candidates": 6,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "03978f7d-68c5-407f-9931-d2d844791dbe",
+      "url": "https://www.gov.uk/government/news/chief-secretary-announces-government-finance-systems-overhaul",
+      "published_at": "2025-03-20T14:55:15+00:00",
+      "available_at": "2025-03-20T14:55:15+00:00",
+      "passage": "Chief Secretary to the Treasury Darren Jones said:"
+    }
+  },
+  {
+    "role": "Chief Secretary to the Treasury",
+    "person": "The Rt Hon James Murray MP",
+    "from": "2025-12-16",
+    "to": "2026-03-31",
+    "prev_to": "2025-07-17",
+    "status": "ok",
+    "candidates": 6,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "d921be57-f78a-45e3-9e21-310884d43440",
+      "url": "https://www.gov.uk/government/news/local-communities-set-to-benefit-as-new-office-for-the-impact-economy-to-partner-with-philanthropists-social-investors-and-businesses",
+      "published_at": "2025-11-11T17:02:47+00:00",
+      "available_at": "2025-11-11T17:02:47+00:00",
+      "passage": "Chief Secretary to the Treasury James Murray said:"
+    }
+  },
+  {
+    "role": "Chief Secretary to the Treasury",
+    "person": "The Rt Hon Lucy Rigby KC MP",
+    "from": "2026-07-13",
+    "to": "2026-07-13",
+    "prev_to": "2026-03-31",
+    "status": "ok",
+    "candidates": 1,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "d8dca4b5-b91d-4081-acc9-a1e4b4b17179",
+      "url": "https://www.gov.uk/government/news/government-major-projects-demonstrate-strong-foundations-for-delivery",
+      "published_at": "2026-07-13T07:30:03+00:00",
+      "available_at": "2026-07-13T07:30:03+00:00",
+      "passage": "Lucy Rigby MP, Chief Secretary to the Treasury, said:"
+    }
+  },
+  {
+    "role": "Chief Secretary to the Treasury",
+    "person": "The Rt Hon Emma Reynolds MP",
+    "from": "2026-09-10",
+    "to": "2026-09-10",
+    "prev_to": "2026-07-13",
+    "status": "ok",
+    "candidates": 1,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "84a14de3-5656-4b6f-9ee9-528a3912d3ac",
+      "url": "https://www.gov.uk/government/news/new-members-appointed-to-nista-expert-advisory-council",
+      "published_at": "2026-09-10T09:00:05+00:00",
+      "available_at": "2026-09-10T09:00:05+00:00",
+      "passage": "Chief Secretary to the Treasury Emma Reynolds said:"
+    }
+  },
+  {
+    "role": "Parliamentary Under-Secretary of State (Indo-Pacific)",
+    "person": "Catherine West MP",
+    "from": "2025-03-25",
+    "to": "2025-09-04",
+    "prev_to": "2025-03-25",
+    "status": "ok",
+    "candidates": 4,
+    "items_tried": 2,
+    "evidence": {
+      "item_id": "96811569-d542-433c-bff4-3cac6d6e949a",
+      "url": "https://www.gov.uk/government/news/uk-assistance-reaches-15000-people-after-myanmar-earthquake-with-further-10m-pledged",
+      "published_at": "2025-04-03T23:00:00+00:00",
+      "available_at": "2025-04-03T23:00:00+00:00",
+      "passage": "UK Minister for the Indo-Pacific, Catherine West, this afternoon (4 April) visited the offices of the Disasters Emergency Committee (DEC) in London, to hear about the realities of delivering aid to the most vulnerable across Myanmar."
+    }
+  },
+  {
+    "role": "Parliamentary Under-Secretary of State (Indo-Pacific)",
+    "person": "Seema Malhotra MP",
+    "from": "2025-11-21",
+    "to": "2026-03-30",
+    "prev_to": "2025-09-04",
+    "status": "ok",
+    "candidates": 9,
+    "items_tried": 4,
+    "evidence": {
+      "item_id": "99b6dd17-c8d0-4829-8f3e-cfe870f6c5f3",
+      "url": "https://www.gov.uk/government/news/uk-expands-visa-fraud-campaign-in-india-to-tackle-illegal-migration-at-its-source",
+      "published_at": "2025-11-21T09:20:08+00:00",
+      "available_at": "2025-11-21T09:20:08+00:00",
+      "passage": "The campaign, launched by Indo-Pacific Minister Seema Malhotra on a visit to India this week, follows a successful pilot already underway in the Punjab region in northern India."
+    },
+    "note": "Evidencia corregida a mano en la revisión. El comprobador rechazó esta publicación y aceptó una de diciembre de 2025."
+  },
+  {
+    "role": "Minister of State (Minister for Investment)",
+    "person": "Baroness Gustafsson of Chesterton CBE",
+    "from": "2025-04-01",
+    "to": "2025-07-21",
+    "prev_to": "2025-04-01",
+    "status": "ok",
+    "candidates": 5,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "32c2bc17-1d49-4bcf-9098-a39380417a88",
+      "url": "https://www.gov.uk/government/news/government-unlocks-10-billion-private-investment-into-the-uk",
+      "published_at": "2025-04-01T23:00:00+00:00",
+      "available_at": "2025-04-01T23:00:00+00:00",
+      "passage": "Minister for Investment Baroness Poppy Gustafsson has signed the new MoU with the Oversea-Chinese Banking Corporation Limited's (OCBC) Head of Global Corporate Banking Elaine Lam."
+    }
+  },
+  {
+    "role": "Minister of State (Minister for Investment)",
+    "person": "Lord Stockwood",
+    "from": "2025-09-25",
+    "to": "2026-06-10",
+    "prev_to": "2025-07-21",
+    "status": "ok",
+    "candidates": 2,
+    "items_tried": 2,
+    "evidence": {
+      "item_id": "43462c3d-5e87-4eaa-a830-55769ecb0a2c",
+      "url": "https://www.gov.uk/government/news/mitsubishi-estates-800-million-investment-to-create-4000-jobs-in-major-boost-for-uks-creative-industries",
+      "published_at": "2025-09-25T16:17:37+00:00",
+      "available_at": "2025-09-25T16:17:37+00:00",
+      "passage": "Minister for Investment Jason Stockwood said:"
+    },
+    "note": "Evidencia corregida a mano. El comprobador rechazó esta publicación, que lo llama Jason Stockwood, y aceptó la del 2026-06-10."
+  },
+  {
+    "role": "Parliamentary Under-Secretary of State (Minister for Early Education)",
+    "person": "Stephen Morgan MP",
+    "from": "2025-05-06",
+    "to": "2025-07-31",
+    "prev_to": "2025-05-06",
+    "status": "ok",
+    "candidates": 3,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "5b264feb-371b-487b-8832-a784a82b803f",
+      "url": "https://www.gov.uk/government/news/government-tackles-postcode-lottery-of-school-technology",
+      "published_at": "2025-07-16T13:04:11+00:00",
+      "available_at": "2025-07-16T13:04:11+00:00",
+      "passage": "Minister for Early Education, Stephen Morgan, said:"
+    },
+    "note": "Evidencia corregida a mano en la revisión. La evidencia aceptada por el comprobador (6 de mayo de 2025) solo decía «Education Minister», que no identifica el cargo. Se sustituye por la primera publicación que lo dice de forma explícita."
+  },
+  {
+    "role": "Parliamentary Under-Secretary of State (Minister for Early Education)",
+    "person": "Olivia Bailey MP",
+    "from": "2026-02-13",
+    "to": "2026-03-04",
+    "prev_to": "2025-07-31",
+    "status": "ok",
+    "candidates": 5,
+    "items_tried": 4,
+    "evidence": {
+      "item_id": "76739988-6f8a-4294-861e-f45f1f5ee58a",
+      "url": "https://www.gov.uk/government/news/uk-government-ministers-to-meet-with-northern-ireland-schools-ahead-of-east-west-council",
+      "published_at": "2026-01-22T00:01:03+00:00",
+      "available_at": "2026-01-22T00:01:03+00:00",
+      "passage": "and Minister for Early Education Olivia Bailey from the UK Government"
+    },
+    "note": "Evidencia corregida a mano en la revisión. El comprobador rechazó esta publicación del intervalo previo y aceptó una del 13 de febrero de 2026."
+  },
+  {
+    "role": "Attorney General",
+    "person": "The Rt Hon Lord Hermer KC",
+    "from": "2025-05-08",
+    "to": "2026-07-02",
+    "prev_to": "2025-05-08",
+    "status": "ok",
+    "candidates": 20,
+    "items_tried": 2,
+    "evidence": {
+      "item_id": "9800aae2-5479-43d7-93af-e04b6cc05637",
+      "url": "https://www.gov.uk/government/news/controlling-boyfriends-suspended-sentence-overturned",
+      "published_at": "2025-05-27T14:46:41+00:00",
+      "available_at": "2025-05-27T14:46:41+00:00",
+      "passage": "by the Attorney General, Lord Hermer KC, under the Unduly Lenient Sentence scheme."
+    }
+  },
+  {
+    "role": "Attorney General",
+    "person": "The Rt Hon Ellie Reeves KC MP",
+    "from": "2026-07-23",
+    "to": "2026-09-29",
+    "prev_to": "2026-07-02",
+    "status": "ok",
+    "candidates": 9,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "b610b78c-9bb0-42b4-b5b2-882cc7251e31",
+      "url": "https://www.gov.uk/government/news/sentence-increased-for-man-who-brutally-murdered-former-partner-in-her-own-home",
+      "published_at": "2026-07-23T15:31:28+00:00",
+      "available_at": "2026-07-23T15:31:28+00:00",
+      "passage": "the Attorney General, Ellie Reeves KC MP, referred his case to the Court of Appeal under the Unduly Lenient Sentence scheme."
+    }
+  },
+  {
+    "role": "Minister of State (Minister for School Standards)",
+    "person": "Catherine McKinnell MP",
+    "from": "2025-05-08",
+    "to": "2025-06-27",
+    "prev_to": "2025-05-08",
+    "status": "ok",
+    "candidates": 4,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "9160af4e-b1f0-4594-8c36-459f7aa74d2c",
+      "url": "https://www.gov.uk/government/news/red-tape-slashed-to-get-more-teachers-into-classrooms",
+      "published_at": "2025-05-08T23:01:00+00:00",
+      "available_at": "2025-05-08T23:01:00+00:00",
+      "passage": "Schools Minister, Catherine McKinnell said:"
+    }
+  },
+  {
+    "role": "Minister of State (Minister for School Standards)",
+    "person": "Georgia Gould OBE MP",
+    "from": "2025-12-02",
+    "to": "2026-09-25",
+    "prev_to": "2025-06-27",
+    "status": "ok",
+    "candidates": 4,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "bbd33691-911c-41d6-a871-dc1172604849",
+      "url": "https://www.gov.uk/government/news/children-with-send-to-benefit-from-earlier-intervention-as-government-backs-research-into-tools-to-identify-special-educational-needs-sooner",
+      "published_at": "2025-11-20T00:01:03+00:00",
+      "available_at": "2025-11-20T00:01:03+00:00",
+      "passage": "Schools Minister Georgia Gould said:"
+    }
+  },
+  {
+    "role": "Secretary of State for Housing, Communities and Local Government",
+    "person": "The Rt Hon Steve Reed OBE MP",
+    "from": "2025-09-12",
+    "to": "2026-07-16",
+    "prev_to": "2025-09-12",
+    "status": "ok",
+    "candidates": 30,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "9037093a-7e2b-4cdb-829d-e403b05ad57d",
+      "url": "https://www.gov.uk/government/news/housing-secretary-issues-call-to-arms-to-build-baby-build",
+      "published_at": "2025-09-12T11:01:03+00:00",
+      "available_at": "2025-09-12T11:01:03+00:00",
+      "passage": "A 'call to arms' has been issued to key developers and housebuilders, as new Housing Secretary, Steve Reed, vows to build, baby, build"
+    }
+  },
+  {
+    "role": "Secretary of State for Housing, Communities and Local Government",
+    "person": "The Rt Hon Angela Rayner MP",
+    "from": "2026-09-07",
+    "to": "2026-09-30",
+    "prev_to": "2026-07-16",
+    "status": "ok",
+    "candidates": 6,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "be2685fa-1c58-42e0-8389-2541a118b3d2",
+      "url": "https://www.gov.uk/government/news/emergency-alert-to-be-sent-to-england-and-wales-as-government-steps-up-wildfire-response-with-funding-military-support-and-bbq-ban",
+      "published_at": "2026-08-14T18:17:00+00:00",
+      "available_at": "2026-08-14T18:17:00+00:00",
+      "passage": "Secretary of State for Housing, Communities and Local Government, Angela Rayner said:"
+    }
+  },
+  {
+    "role": "Minister of State (Minister for Trade)",
+    "person": "The Rt Hon Sir Chris Bryant MP",
+    "from": "2025-09-18",
+    "to": "2026-07-14",
+    "prev_to": "2025-09-18",
+    "status": "ok",
+    "candidates": 12,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "ff110a38-1bf5-47a5-9250-9bb91b330dda",
+      "url": "https://www.gov.uk/government/news/uk-sets-sights-on-closer-ties-with-argentina-and-brazil",
+      "published_at": "2025-09-18T09:41:55+00:00",
+      "available_at": "2025-09-18T09:41:55+00:00",
+      "passage": "Newly appointed Trade Minister Chris Bryant visits Brazil and Argentina to champion British business."
+    }
+  },
+  {
+    "role": "Minister of State (Minister for Trade)",
+    "person": "Lord Sarwar",
+    "from": "2026-08-12",
+    "to": "2026-09-23",
+    "prev_to": "2026-07-14",
+    "status": "ok",
+    "candidates": 8,
+    "items_tried": 2,
+    "evidence": {
+      "item_id": "d6a1f819-61a4-4d60-96ed-1c13d26517df",
+      "url": "https://www.gov.uk/government/news/maeving-in-the-right-direction-e-motorbike-maker-gears-up-exports-with-ukef-backing",
+      "published_at": "2026-08-12T10:50:18+00:00",
+      "available_at": "2026-08-12T10:50:18+00:00",
+      "passage": "Anas Sarwar, Minister for Trade, said:"
+    },
+    "note": "Evidencia corregida a mano en la revisión. El comprobador rechazó esta publicación, que lo llama Anas Sarwar, y aceptó una del 26 de agosto de 2026."
+  },
+  {
+    "role": "Parliamentary Under-Secretary of State (Minister for Veterans and People) ",
+    "person": "Louise Sandher-Jones MP",
+    "from": "2025-10-10",
+    "to": "2026-05-14",
+    "prev_to": "2025-10-10",
+    "status": "ok",
+    "candidates": 19,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "df0c3b3d-8d0f-4482-9590-0e00f531d94b",
+      "url": "https://www.gov.uk/government/news/household-cavalry-horse-quaker-retires-after-global-spotlight",
+      "published_at": "2025-10-10T23:01:01+00:00",
+      "available_at": "2025-10-10T23:01:01+00:00",
+      "passage": "Louise Sandher-Jones, Minister for Veterans and People said:"
+    }
+  },
+  {
+    "role": "Parliamentary Under-Secretary of State (Minister for Veterans and People) ",
+    "person": "Calvin Bailey MBE MP",
+    "from": "2026-07-02",
+    "to": "2026-08-25",
+    "prev_to": "2026-05-14",
+    "status": "ok",
+    "candidates": 5,
+    "items_tried": 1,
+    "evidence": {
+      "item_id": "3d2ec6e0-9c9f-49ab-825b-b011888d2977",
+      "url": "https://www.gov.uk/government/news/kent-opens-first-valour-recognised-centre-in-new-uk-wide-veteran-support-system",
+      "published_at": "2026-07-02T13:18:42+00:00",
+      "available_at": "2026-07-02T13:18:42+00:00",
+      "passage": "The new centre in Aylesford was opened by the Minister for Veterans and People, Calvin Bailey MBE MP at the Royal British Veterans Enterprises (RBVE), who was joined by local veterans and stakeholders."
+    }
+  }
+]

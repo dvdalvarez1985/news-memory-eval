@@ -1,0 +1,86 @@
+[
+  {
+    "removed_id": "e9ec87cb-ea53-4dd9-81ba-4a8d714a8bca",
+    "kept_id": "",
+    "reason": "Noticia muy parecida a otra",
+    "url": "https://www.gov.uk/government/news/15-billion-new-funding-boost-to-transform-armed-forces-and-keep-the-uk-safe--2",
+    "title": "£15 billion new funding boost to transform Armed Forces and keep the UK safe"
+  },
+  {
+    "removed_id": "901d7e15-7598-437d-a825-f6d6863ff534",
+    "kept_id": "",
+    "reason": "Noticia muy parecida a otra",
+    "url": "https://www.gov.uk/government/news/more-overseas-firms-enticed-to-buy-british--2",
+    "title": "More overseas firms enticed to buy British"
+  },
+  {
+    "removed_id": "843ae627-90c4-4ffe-9347-58d83995c402",
+    "kept_id": "b181b85e-d0b6-4376-82a3-0921da29448c",
+    "reason": "duplicate_text",
+    "url": "https://www.gov.uk/government/news/uk-trade-policy-updated-to-benefit-citizens-and-allies",
+    "title": "UK Trade Policy updated to benefit citizens and allies"
+  },
+  {
+    "removed_id": "2d541df4-03d7-4df7-97ac-7aa20f8d89d4",
+    "kept_id": "feae3f5c-efc0-480f-abf7-51132781ed20",
+    "reason": "duplicate_text",
+    "url": "https://www.gov.uk/government/news/planning-inspectorate-publishes-september-official-statistics",
+    "title": "Planning Inspectorate publishes September official statistics"
+  },
+  {
+    "removed_id": "45579521-32d5-487f-9274-7d69171931ec",
+    "kept_id": "feae3f5c-efc0-480f-abf7-51132781ed20",
+    "reason": "duplicate_text",
+    "url": "https://www.gov.uk/government/news/planning-inspectorate-publishes-december-official-statistics",
+    "title": "Planning Inspectorate publishes December official statistics"
+  },
+  {
+    "removed_id": "226947fd-f951-4df6-b41d-ecbd75a056d4",
+    "kept_id": "feae3f5c-efc0-480f-abf7-51132781ed20",
+    "reason": "duplicate_text",
+    "url": "https://www.gov.uk/government/news/planning-inspectorate-publishes-march-official-statistics",
+    "title": "Planning Inspectorate publishes March official statistics"
+  },
+  {
+    "removed_id": "6dcea50c-1936-4fda-9dd0-c11b1315615b",
+    "kept_id": "5e64390d-a637-47f2-be66-1201bc78d260",
+    "reason": "duplicate_text",
+    "url": "https://www.gov.uk/government/news/huntingdon-train-attack",
+    "title": "Huntingdon train attack"
+  },
+  {
+    "removed_id": "33c20076-f30c-45e0-ba9a-ecddb9e3e194",
+    "kept_id": "41e28aa5-37f9-4fec-ab67-8f8bc5197da4",
+    "reason": "duplicate_text",
+    "url": "https://www.gov.uk/government/speeches/the-world-will-hold-the-rsf-leadership-accountable-for-the-crimes-committed-by-their-forces-uk-statement-at-the-un-security-council",
+    "title": "The world will hold the RSF leadership accountable for the crimes committed by their forces: UK statement at the UN Security Council"
+  },
+  {
+    "removed_id": "268230ab-98cf-4215-a760-294eceac40e9",
+    "kept_id": "24ec5b71-4c68-43c2-8a32-09d47a12df7f",
+    "reason": "duplicate_text",
+    "url": "https://www.gov.uk/government/news/compensation-christopher-street-day-terror-attack-berlin",
+    "title": "Compensation: Christopher Street Day terror attack, Berlin"
+  },
+  {
+    "removed_id": "602641fb-7631-11e4-a3cb-005056011aef",
+    "kept_id": "",
+    "reason": "available_after_window",
+    "url": "https://www.gov.uk/government/news/certification-officer-latest-decisions",
+    "title": "Certification Officer: Announcements"
+  },
+  {
+    "removed_id": "65ad6373-dda1-49d8-8d94-292db06b7fc5",
+    "kept_id": "",
+    "reason": "available_after_window",
+    "url": "https://www.gov.uk/government/news/response-to-supreme-court-judgment",
+    "title": "Response to Supreme Court judgment"
+  },
+  {
+    "removed_id": "4f7eaa94-05f2-4765-a50c-f025b128a14f",
+    "kept_id": "",
+    "reason": "available_after_window",
+    "url": "https://www.gov.uk/government/news/more-enriching-activities-for-hundreds-of-thousands-of-children",
+    "title": "More enriching activities for hundreds of thousands of children"
+  }
+]

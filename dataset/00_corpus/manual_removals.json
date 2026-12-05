@@ -1,0 +1,38 @@
+[
+  {
+    "id": "901d7e15-7598-437d-a825-f6d6863ff534",
+    "remove": true,
+    "kept_id": "16e862f6-5d49-4b19-8095-4adfa62e566e",
+    "reason": "Noticia muy parecida a otra"
+  },
+  {
+    "id": "e9ec87cb-ea53-4dd9-81ba-4a8d714a8bca",
+    "remove": true,
+    "kept_id": "d6556863-c971-4865-abd0-3d240ba96522",
+    "reason": "Noticia muy parecida a otra"
+  },
+  {
+    "id": "3f95d8f3-cbad-4de9-9019-099cb4c0534e",
+    "remove": false,
+    "kept_id": "",
+    "reason": "Se conserva porqe es una publicación distinta del mismo hecho"
+  },
+  {
+    "id": "f933abd8-bdc9-4d78-8dca-50dd96d6cfdd",
+    "remove": false,
+    "kept_id": "",
+    "reason": "Se conserva porqe es una publicación distinta del mismo hecho"
+  },
+  {
+    "id": "3681c2ca-c9ca-456f-93c5-e9cfd1f35161",
+    "remove": false,
+    "kept_id": "",
+    "reason": "Se conserva"
+  },
+  {
+    "id": "00387e73-a393-48d8-9651-7c2e4cdb595c",
+    "remove": false,
+    "kept_id": "",
+    "reason": "Se conserva"
+  }
+]

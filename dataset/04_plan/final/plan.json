@@ -1,0 +1,5354 @@
+[
+  {
+    "question_id": "final-001",
+    "fact_id": "secretary-of-state-for-foreign-commonwealth-and-development-affairs",
+    "role": "Secretary of State for Foreign, Commonwealth and Development Affairs",
+    "role_name": "Foreign Secretary",
+    "holders": [
+      "Yvette Cooper",
+      "Ed Miliband"
+    ],
+    "question_type": "current_state",
+    "form": "after_change",
+    "question_date": "2026-09-13",
+    "answer": "Ed Miliband",
+    "answer_variants": [
+      "Miliband"
+    ],
+    "previous_values": [
+      "David Lammy",
+      "Lammy",
+      "Yvette Cooper",
+      "Cooper"
+    ],
+    "evidence": [
+      {
+        "item_id": "db2c6036-9242-43c5-a0e7-6bbb9b591f38",
+        "passage": "Statement from Ed Miliband on his appointment as Foreign Secretary",
+        "url": "https://www.gov.uk/government/speeches/statement-from-ed-miliband-on-his-appointment-as-foreign-secretary"
+      }
+    ]
+  },
+  {
+    "question_id": "final-002",
+    "fact_id": "secretary-of-state-for-foreign-commonwealth-and-development-affairs",
+    "role": "Secretary of State for Foreign, Commonwealth and Development Affairs",
+    "role_name": "Foreign Secretary",
+    "holders": [
+      "Yvette Cooper",
+      "Ed Miliband"
+    ],
+    "question_type": "current_state",
+    "form": "before_change",
+    "question_date": "2025-10-02",
+    "answer": "Yvette Cooper",
+    "answer_variants": [
+      "Cooper"
+    ],
+    "previous_values": [
+      "David Lammy",
+      "Lammy"
+    ],
+    "evidence": [
+      {
+        "item_id": "3a312fcc-3df6-450e-8177-e24e62d799f8",
+        "passage": "Foreign Secretary, Yvette Cooper said:",
+        "url": "https://www.gov.uk/government/news/new-funding-for-ukraine-as-foreign-secretary-visits-kyiv-making-clear-ukraines-security-is-the-uks-security"
+      }
+    ]
+  },
+  {
+    "question_id": "final-003",
+    "fact_id": "secretary-of-state-for-foreign-commonwealth-and-development-affairs",
+    "role": "Secretary of State for Foreign, Commonwealth and Development Affairs",
+    "role_name": "Foreign Secretary",
+    "holders": [
+      "Yvette Cooper",
+      "Ed Miliband"
+    ],
+    "question_type": "novelty",
+    "form": "reported_yes",
+    "question_date": "2026-09-25",
+    "subject": "Ed Miliband",
+    "answer": "yes",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "db2c6036-9242-43c5-a0e7-6bbb9b591f38",
+        "passage": "Statement from Ed Miliband on his appointment as Foreign Secretary",
+        "url": "https://www.gov.uk/government/speeches/statement-from-ed-miliband-on-his-appointment-as-foreign-secretary"
+      }
+    ]
+  },
+  {
+    "question_id": "final-004",
+    "fact_id": "secretary-of-state-for-foreign-commonwealth-and-development-affairs",
+    "role": "Secretary of State for Foreign, Commonwealth and Development Affairs",
+    "role_name": "Foreign Secretary",
+    "holders": [
+      "Yvette Cooper",
+      "Ed Miliband"
+    ],
+    "question_type": "novelty",
+    "form": "reported_no",
+    "question_date": "2026-05-18",
+    "subject": "Ed Miliband",
+    "answer": "no",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "3a312fcc-3df6-450e-8177-e24e62d799f8",
+        "passage": "Foreign Secretary, Yvette Cooper said:",
+        "url": "https://www.gov.uk/government/news/new-funding-for-ukraine-as-foreign-secretary-visits-kyiv-making-clear-ukraines-security-is-the-uks-security"
+      }
+    ]
+  },
+  {
+    "question_id": "final-005",
+    "fact_id": "secretary-of-state-for-foreign-commonwealth-and-development-affairs",
+    "role": "Secretary of State for Foreign, Commonwealth and Development Affairs",
+    "role_name": "Foreign Secretary",
+    "holders": [
+      "Yvette Cooper",
+      "Ed Miliband"
+    ],
+    "question_type": "chronology",
+    "form": "predecessor",
+    "question_date": "2026-08-29",
+    "subject": "Ed Miliband",
+    "answer": "Yvette Cooper",
+    "answer_variants": [
+      "Cooper"
+    ],
+    "previous_values": [
+      "David Lammy",
+      "Lammy"
+    ],
+    "evidence": [
+      {
+        "item_id": "3a312fcc-3df6-450e-8177-e24e62d799f8",
+        "passage": "Foreign Secretary, Yvette Cooper said:",
+        "url": "https://www.gov.uk/government/news/new-funding-for-ukraine-as-foreign-secretary-visits-kyiv-making-clear-ukraines-security-is-the-uks-security"
+      },
+      {
+        "item_id": "db2c6036-9242-43c5-a0e7-6bbb9b591f38",
+        "passage": "Statement from Ed Miliband on his appointment as Foreign Secretary",
+        "url": "https://www.gov.uk/government/speeches/statement-from-ed-miliband-on-his-appointment-as-foreign-secretary"
+      }
+    ]
+  },
+  {
+    "question_id": "final-006",
+    "fact_id": "secretary-of-state-for-foreign-commonwealth-and-development-affairs",
+    "role": "Secretary of State for Foreign, Commonwealth and Development Affairs",
+    "role_name": "Foreign Secretary",
+    "holders": [
+      "Yvette Cooper",
+      "Ed Miliband"
+    ],
+    "question_type": "chronology",
+    "form": "holder_on_date",
+    "question_date": "2026-09-21",
+    "asked_date": "2026-03-14",
+    "answer": "Yvette Cooper",
+    "answer_variants": [
+      "Cooper"
+    ],
+    "previous_values": [
+      "David Lammy",
+      "Lammy"
+    ],
+    "evidence": [
+      {
+        "item_id": "3a312fcc-3df6-450e-8177-e24e62d799f8",
+        "passage": "Foreign Secretary, Yvette Cooper said:",
+        "url": "https://www.gov.uk/government/news/new-funding-for-ukraine-as-foreign-secretary-visits-kyiv-making-clear-ukraines-security-is-the-uks-security"
+      }
+    ]
+  },
+  {
+    "question_id": "final-007",
+    "fact_id": "prime-minister",
+    "role": "Prime Minister",
+    "role_name": "Prime Minister",
+    "holders": [
+      "Keir Starmer",
+      "Andy Burnham"
+    ],
+    "question_type": "current_state",
+    "form": "after_change",
+    "question_date": "2026-09-23",
+    "answer": "Andy Burnham",
+    "answer_variants": [
+      "Burnham"
+    ],
+    "previous_values": [
+      "Keir Starmer",
+      "Starmer"
+    ],
+    "evidence": [
+      {
+        "item_id": "a40eb55b-be21-4265-ac09-526eaad4cfb7",
+        "passage": "Prime Minister Andy Burnham said:",
+        "url": "https://www.gov.uk/government/news/new-pm-says-government-can-bring-back-hope-to-britain-and-launches-drive-to-end-rough-sleeping-at-the-earliest-opportunity"
+      }
+    ]
+  },
+  {
+    "question_id": "final-008",
+    "fact_id": "prime-minister",
+    "role": "Prime Minister",
+    "role_name": "Prime Minister",
+    "holders": [
+      "Keir Starmer",
+      "Andy Burnham"
+    ],
+    "question_type": "current_state",
+    "form": "before_change",
+    "question_date": "2025-06-29",
+    "answer": "Keir Starmer",
+    "answer_variants": [
+      "Starmer"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "c00b4627-0509-4c16-be9a-536f0516f503",
+        "passage": "Prime Minister Keir Starmer said:",
+        "url": "https://www.gov.uk/government/news/government-rips-up-rules-to-fire-up-nuclear-power"
+      }
+    ]
+  },
+  {
+    "question_id": "final-009",
+    "fact_id": "prime-minister",
+    "role": "Prime Minister",
+    "role_name": "Prime Minister",
+    "holders": [
+      "Keir Starmer",
+      "Andy Burnham"
+    ],
+    "question_type": "novelty",
+    "form": "reported_yes",
+    "question_date": "2026-08-07",
+    "subject": "Andy Burnham",
+    "answer": "yes",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "a40eb55b-be21-4265-ac09-526eaad4cfb7",
+        "passage": "Prime Minister Andy Burnham said:",
+        "url": "https://www.gov.uk/government/news/new-pm-says-government-can-bring-back-hope-to-britain-and-launches-drive-to-end-rough-sleeping-at-the-earliest-opportunity"
+      }
+    ]
+  },
+  {
+    "question_id": "final-010",
+    "fact_id": "prime-minister",
+    "role": "Prime Minister",
+    "role_name": "Prime Minister",
+    "holders": [
+      "Keir Starmer",
+      "Andy Burnham"
+    ],
+    "question_type": "novelty",
+    "form": "reported_no",
+    "question_date": "2025-05-15",
+    "subject": "Andy Burnham",
+    "answer": "no",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "c00b4627-0509-4c16-be9a-536f0516f503",
+        "passage": "Prime Minister Keir Starmer said:",
+        "url": "https://www.gov.uk/government/news/government-rips-up-rules-to-fire-up-nuclear-power"
+      }
+    ]
+  },
+  {
+    "question_id": "final-011",
+    "fact_id": "prime-minister",
+    "role": "Prime Minister",
+    "role_name": "Prime Minister",
+    "holders": [
+      "Keir Starmer",
+      "Andy Burnham"
+    ],
+    "question_type": "chronology",
+    "form": "predecessor",
+    "question_date": "2026-09-27",
+    "subject": "Andy Burnham",
+    "answer": "Keir Starmer",
+    "answer_variants": [
+      "Starmer"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "c00b4627-0509-4c16-be9a-536f0516f503",
+        "passage": "Prime Minister Keir Starmer said:",
+        "url": "https://www.gov.uk/government/news/government-rips-up-rules-to-fire-up-nuclear-power"
+      },
+      {
+        "item_id": "a40eb55b-be21-4265-ac09-526eaad4cfb7",
+        "passage": "Prime Minister Andy Burnham said:",
+        "url": "https://www.gov.uk/government/news/new-pm-says-government-can-bring-back-hope-to-britain-and-launches-drive-to-end-rough-sleeping-at-the-earliest-opportunity"
+      }
+    ]
+  },
+  {
+    "question_id": "final-012",
+    "fact_id": "prime-minister",
+    "role": "Prime Minister",
+    "role_name": "Prime Minister",
+    "holders": [
+      "Keir Starmer",
+      "Andy Burnham"
+    ],
+    "question_type": "chronology",
+    "form": "holder_on_date",
+    "question_date": "2026-08-08",
+    "asked_date": "2025-12-21",
+    "answer": "Keir Starmer",
+    "answer_variants": [
+      "Starmer"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "c00b4627-0509-4c16-be9a-536f0516f503",
+        "passage": "Prime Minister Keir Starmer said:",
+        "url": "https://www.gov.uk/government/news/government-rips-up-rules-to-fire-up-nuclear-power"
+      }
+    ]
+  },
+  {
+    "question_id": "final-013",
+    "fact_id": "secretary-of-state-for-education",
+    "role": "Secretary of State for Education",
+    "role_name": "Education Secretary",
+    "holders": [
+      "Bridget Phillipson",
+      "Lucy Powell"
+    ],
+    "question_type": "current_state",
+    "form": "after_change",
+    "question_date": "2026-08-18",
+    "answer": "Lucy Powell",
+    "answer_variants": [],
+    "previous_values": [
+      "Bridget Phillipson",
+      "Phillipson"
+    ],
+    "evidence": [
+      {
+        "item_id": "34f6b242-4958-4210-a3ce-7e3c89b9c16a",
+        "passage": "Education Secretary Lucy Powell said:",
+        "url": "https://www.gov.uk/government/news/number-of-t-level-pupils-hits-record-high-as-maths-a-levels-rise"
+      }
+    ]
+  },
+  {
+    "question_id": "final-014",
+    "fact_id": "secretary-of-state-for-education",
+    "role": "Secretary of State for Education",
+    "role_name": "Education Secretary",
+    "holders": [
+      "Bridget Phillipson",
+      "Lucy Powell"
+    ],
+    "question_type": "current_state",
+    "form": "before_change",
+    "question_date": "2026-05-21",
+    "answer": "Bridget Phillipson",
+    "answer_variants": [
+      "Phillipson"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "ed0093fd-925a-4822-84cd-e192592b706d",
+        "passage": "The Education Secretary Bridget Phillipson will today be visiting Hinkley Point C and Bridgwater and Taunton College in Somerset to meet apprentices working on this critically important piece of national clean energy infrastructure.",
+        "url": "https://www.gov.uk/government/news/apprenticeship-reforms-set-to-turbocharge-economic-growth"
+      }
+    ]
+  },
+  {
+    "question_id": "final-015",
+    "fact_id": "secretary-of-state-for-education",
+    "role": "Secretary of State for Education",
+    "role_name": "Education Secretary",
+    "holders": [
+      "Bridget Phillipson",
+      "Lucy Powell"
+    ],
+    "question_type": "novelty",
+    "form": "reported_yes",
+    "question_date": "2026-09-13",
+    "subject": "Lucy Powell",
+    "answer": "yes",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "34f6b242-4958-4210-a3ce-7e3c89b9c16a",
+        "passage": "Education Secretary Lucy Powell said:",
+        "url": "https://www.gov.uk/government/news/number-of-t-level-pupils-hits-record-high-as-maths-a-levels-rise"
+      }
+    ]
+  },
+  {
+    "question_id": "final-016",
+    "fact_id": "secretary-of-state-for-education",
+    "role": "Secretary of State for Education",
+    "role_name": "Education Secretary",
+    "holders": [
+      "Bridget Phillipson",
+      "Lucy Powell"
+    ],
+    "question_type": "novelty",
+    "form": "reported_no",
+    "question_date": "2025-11-28",
+    "subject": "Lucy Powell",
+    "answer": "no",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "ed0093fd-925a-4822-84cd-e192592b706d",
+        "passage": "The Education Secretary Bridget Phillipson will today be visiting Hinkley Point C and Bridgwater and Taunton College in Somerset to meet apprentices working on this critically important piece of national clean energy infrastructure.",
+        "url": "https://www.gov.uk/government/news/apprenticeship-reforms-set-to-turbocharge-economic-growth"
+      }
+    ]
+  },
+  {
+    "question_id": "final-017",
+    "fact_id": "secretary-of-state-for-education",
+    "role": "Secretary of State for Education",
+    "role_name": "Education Secretary",
+    "holders": [
+      "Bridget Phillipson",
+      "Lucy Powell"
+    ],
+    "question_type": "chronology",
+    "form": "predecessor",
+    "question_date": "2026-09-05",
+    "subject": "Lucy Powell",
+    "answer": "Bridget Phillipson",
+    "answer_variants": [
+      "Phillipson"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "ed0093fd-925a-4822-84cd-e192592b706d",
+        "passage": "The Education Secretary Bridget Phillipson will today be visiting Hinkley Point C and Bridgwater and Taunton College in Somerset to meet apprentices working on this critically important piece of national clean energy infrastructure.",
+        "url": "https://www.gov.uk/government/news/apprenticeship-reforms-set-to-turbocharge-economic-growth"
+      },
+      {
+        "item_id": "34f6b242-4958-4210-a3ce-7e3c89b9c16a",
+        "passage": "Education Secretary Lucy Powell said:",
+        "url": "https://www.gov.uk/government/news/number-of-t-level-pupils-hits-record-high-as-maths-a-levels-rise"
+      }
+    ]
+  },
+  {
+    "question_id": "final-018",
+    "fact_id": "secretary-of-state-for-education",
+    "role": "Secretary of State for Education",
+    "role_name": "Education Secretary",
+    "holders": [
+      "Bridget Phillipson",
+      "Lucy Powell"
+    ],
+    "question_type": "chronology",
+    "form": "holder_on_date",
+    "question_date": "2026-09-10",
+    "asked_date": "2025-07-26",
+    "answer": "Bridget Phillipson",
+    "answer_variants": [
+      "Phillipson"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "ed0093fd-925a-4822-84cd-e192592b706d",
+        "passage": "The Education Secretary Bridget Phillipson will today be visiting Hinkley Point C and Bridgwater and Taunton College in Somerset to meet apprentices working on this critically important piece of national clean energy infrastructure.",
+        "url": "https://www.gov.uk/government/news/apprenticeship-reforms-set-to-turbocharge-economic-growth"
+      }
+    ]
+  },
+  {
+    "question_id": "final-019",
+    "fact_id": "secretary-of-state-for-the-home-department",
+    "role": "Secretary of State for the Home Department",
+    "role_name": "Home Secretary",
+    "holders": [
+      "Yvette Cooper",
+      "Shabana Mahmood"
+    ],
+    "question_type": "current_state",
+    "form": "after_change",
+    "question_date": "2026-06-18",
+    "answer": "Shabana Mahmood",
+    "answer_variants": [
+      "Mahmood"
+    ],
+    "previous_values": [
+      "Yvette Cooper",
+      "Cooper"
+    ],
+    "evidence": [
+      {
+        "item_id": "3c50d1e5-dbc0-4890-b091-3ed0cc1ff646",
+        "passage": "Home Secretary Shabana Mahmood reached an agreement with her counterparts from the United States, Canada, Australia, and New Zealand – collectively known as the Five Eyes – to help boost the return of individuals who have no legal basis to remain in any of the partner countries.",
+        "url": "https://www.gov.uk/government/news/uk-could-cut-visas-for-countries-that-refuse-to-accept-returns"
+      }
+    ]
+  },
+  {
+    "question_id": "final-020",
+    "fact_id": "secretary-of-state-for-the-home-department",
+    "role": "Secretary of State for the Home Department",
+    "role_name": "Home Secretary",
+    "holders": [
+      "Yvette Cooper",
+      "Shabana Mahmood"
+    ],
+    "question_type": "current_state",
+    "form": "before_change",
+    "question_date": "2025-06-07",
+    "answer": "Yvette Cooper",
+    "answer_variants": [
+      "Cooper"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "19a35cf3-7f98-443a-8d2d-00a8ddff242d",
+        "passage": "Home Secretary Yvette Cooper said:",
+        "url": "https://www.gov.uk/government/news/new-13m-police-centre-to-tackle-violence-against-women-and-girls"
+      }
+    ]
+  },
+  {
+    "question_id": "final-021",
+    "fact_id": "secretary-of-state-for-the-home-department",
+    "role": "Secretary of State for the Home Department",
+    "role_name": "Home Secretary",
+    "holders": [
+      "Yvette Cooper",
+      "Shabana Mahmood"
+    ],
+    "question_type": "novelty",
+    "form": "reported_yes",
+    "question_date": "2026-06-02",
+    "subject": "Shabana Mahmood",
+    "answer": "yes",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "3c50d1e5-dbc0-4890-b091-3ed0cc1ff646",
+        "passage": "Home Secretary Shabana Mahmood reached an agreement with her counterparts from the United States, Canada, Australia, and New Zealand – collectively known as the Five Eyes – to help boost the return of individuals who have no legal basis to remain in any of the partner countries.",
+        "url": "https://www.gov.uk/government/news/uk-could-cut-visas-for-countries-that-refuse-to-accept-returns"
+      }
+    ]
+  },
+  {
+    "question_id": "final-022",
+    "fact_id": "secretary-of-state-for-the-home-department",
+    "role": "Secretary of State for the Home Department",
+    "role_name": "Home Secretary",
+    "holders": [
+      "Yvette Cooper",
+      "Shabana Mahmood"
+    ],
+    "question_type": "novelty",
+    "form": "reported_no",
+    "question_date": "2025-04-12",
+    "subject": "Shabana Mahmood",
+    "answer": "no",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "19a35cf3-7f98-443a-8d2d-00a8ddff242d",
+        "passage": "Home Secretary Yvette Cooper said:",
+        "url": "https://www.gov.uk/government/news/new-13m-police-centre-to-tackle-violence-against-women-and-girls"
+      }
+    ]
+  },
+  {
+    "question_id": "final-023",
+    "fact_id": "secretary-of-state-for-the-home-department",
+    "role": "Secretary of State for the Home Department",
+    "role_name": "Home Secretary",
+    "holders": [
+      "Yvette Cooper",
+      "Shabana Mahmood"
+    ],
+    "question_type": "chronology",
+    "form": "predecessor",
+    "question_date": "2026-06-16",
+    "subject": "Shabana Mahmood",
+    "answer": "Yvette Cooper",
+    "answer_variants": [
+      "Cooper"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "19a35cf3-7f98-443a-8d2d-00a8ddff242d",
+        "passage": "Home Secretary Yvette Cooper said:",
+        "url": "https://www.gov.uk/government/news/new-13m-police-centre-to-tackle-violence-against-women-and-girls"
+      },
+      {
+        "item_id": "3c50d1e5-dbc0-4890-b091-3ed0cc1ff646",
+        "passage": "Home Secretary Shabana Mahmood reached an agreement with her counterparts from the United States, Canada, Australia, and New Zealand – collectively known as the Five Eyes – to help boost the return of individuals who have no legal basis to remain in any of the partner countries.",
+        "url": "https://www.gov.uk/government/news/uk-could-cut-visas-for-countries-that-refuse-to-accept-returns"
+      }
+    ]
+  },
+  {
+    "question_id": "final-024",
+    "fact_id": "secretary-of-state-for-the-home-department",
+    "role": "Secretary of State for the Home Department",
+    "role_name": "Home Secretary",
+    "holders": [
+      "Yvette Cooper",
+      "Shabana Mahmood"
+    ],
+    "question_type": "chronology",
+    "form": "holder_on_date",
+    "question_date": "2025-09-16",
+    "asked_date": "2025-02-28",
+    "answer": "Yvette Cooper",
+    "answer_variants": [
+      "Cooper"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "19a35cf3-7f98-443a-8d2d-00a8ddff242d",
+        "passage": "Home Secretary Yvette Cooper said:",
+        "url": "https://www.gov.uk/government/news/new-13m-police-centre-to-tackle-violence-against-women-and-girls"
+      }
+    ]
+  },
+  {
+    "question_id": "final-025",
+    "fact_id": "secretary-of-state-for-health-and-social-care",
+    "role": "Secretary of State for Health and Social Care",
+    "role_name": "Health and Social Care Secretary",
+    "holders": [
+      "James Murray",
+      "Yvette Cooper"
+    ],
+    "question_type": "current_state",
+    "form": "after_change",
+    "question_date": "2026-07-23",
+    "answer": "Yvette Cooper",
+    "answer_variants": [
+      "Cooper"
+    ],
+    "previous_values": [
+      "Wes Streeting",
+      "Streeting",
+      "James Murray"
+    ],
+    "evidence": [
+      {
+        "item_id": "ccfcd536-4176-4963-8c5b-27459b5b6981",
+        "passage": "Yvette Cooper was appointed as the Secretary of State for Health and Social Care on 20 July 2026",
+        "url": "https://www.gov.uk/government/news/45million-to-improve-berkshire-maternity-and-neonatal-services"
+      }
+    ]
+  },
+  {
+    "question_id": "final-026",
+    "fact_id": "secretary-of-state-for-health-and-social-care",
+    "role": "Secretary of State for Health and Social Care",
+    "role_name": "Health and Social Care Secretary",
+    "holders": [
+      "James Murray",
+      "Yvette Cooper"
+    ],
+    "question_type": "current_state",
+    "form": "before_change",
+    "question_date": "2026-06-28",
+    "answer": "James Murray",
+    "answer_variants": [],
+    "previous_values": [
+      "Wes Streeting",
+      "Streeting"
+    ],
+    "evidence": [
+      {
+        "item_id": "faca4e31-a31f-493a-8017-e5dfa13ee8fa",
+        "passage": "Health and Social Care Secretary James Murray said:",
+        "url": "https://www.gov.uk/government/news/maternity-advisor-to-champion-safer-care-for-mothers-and-babies"
+      }
+    ]
+  },
+  {
+    "question_id": "final-027",
+    "fact_id": "secretary-of-state-for-health-and-social-care",
+    "role": "Secretary of State for Health and Social Care",
+    "role_name": "Health and Social Care Secretary",
+    "holders": [
+      "James Murray",
+      "Yvette Cooper"
+    ],
+    "question_type": "novelty",
+    "form": "reported_yes",
+    "question_date": "2026-09-03",
+    "subject": "Yvette Cooper",
+    "answer": "yes",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "ccfcd536-4176-4963-8c5b-27459b5b6981",
+        "passage": "Yvette Cooper was appointed as the Secretary of State for Health and Social Care on 20 July 2026",
+        "url": "https://www.gov.uk/government/news/45million-to-improve-berkshire-maternity-and-neonatal-services"
+      }
+    ]
+  },
+  {
+    "question_id": "final-028",
+    "fact_id": "secretary-of-state-for-health-and-social-care",
+    "role": "Secretary of State for Health and Social Care",
+    "role_name": "Health and Social Care Secretary",
+    "holders": [
+      "James Murray",
+      "Yvette Cooper"
+    ],
+    "question_type": "novelty",
+    "form": "reported_no",
+    "question_date": "2026-06-04",
+    "subject": "Yvette Cooper",
+    "answer": "no",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "faca4e31-a31f-493a-8017-e5dfa13ee8fa",
+        "passage": "Health and Social Care Secretary James Murray said:",
+        "url": "https://www.gov.uk/government/news/maternity-advisor-to-champion-safer-care-for-mothers-and-babies"
+      }
+    ]
+  },
+  {
+    "question_id": "final-029",
+    "fact_id": "secretary-of-state-for-health-and-social-care",
+    "role": "Secretary of State for Health and Social Care",
+    "role_name": "Health and Social Care Secretary",
+    "holders": [
+      "James Murray",
+      "Yvette Cooper"
+    ],
+    "question_type": "chronology",
+    "form": "predecessor",
+    "question_date": "2026-07-31",
+    "subject": "Yvette Cooper",
+    "answer": "James Murray",
+    "answer_variants": [],
+    "previous_values": [
+      "Wes Streeting",
+      "Streeting"
+    ],
+    "evidence": [
+      {
+        "item_id": "faca4e31-a31f-493a-8017-e5dfa13ee8fa",
+        "passage": "Health and Social Care Secretary James Murray said:",
+        "url": "https://www.gov.uk/government/news/maternity-advisor-to-champion-safer-care-for-mothers-and-babies"
+      },
+      {
+        "item_id": "ccfcd536-4176-4963-8c5b-27459b5b6981",
+        "passage": "Yvette Cooper was appointed as the Secretary of State for Health and Social Care on 20 July 2026",
+        "url": "https://www.gov.uk/government/news/45million-to-improve-berkshire-maternity-and-neonatal-services"
+      }
+    ]
+  },
+  {
+    "question_id": "final-030",
+    "fact_id": "secretary-of-state-for-health-and-social-care",
+    "role": "Secretary of State for Health and Social Care",
+    "role_name": "Health and Social Care Secretary",
+    "holders": [
+      "James Murray",
+      "Yvette Cooper"
+    ],
+    "question_type": "chronology",
+    "form": "holder_on_date",
+    "question_date": "2026-08-16",
+    "asked_date": "2026-06-25",
+    "answer": "James Murray",
+    "answer_variants": [],
+    "previous_values": [
+      "Wes Streeting",
+      "Streeting"
+    ],
+    "evidence": [
+      {
+        "item_id": "faca4e31-a31f-493a-8017-e5dfa13ee8fa",
+        "passage": "Health and Social Care Secretary James Murray said:",
+        "url": "https://www.gov.uk/government/news/maternity-advisor-to-champion-safer-care-for-mothers-and-babies"
+      }
+    ]
+  },
+  {
+    "question_id": "final-031",
+    "fact_id": "secretary-of-state-for-environment-food-and-rural-affairs",
+    "role": "Secretary of State for Environment, Food and Rural Affairs",
+    "role_name": "Environment Secretary",
+    "holders": [
+      "Steve Reed",
+      "Emma Reynolds"
+    ],
+    "question_type": "current_state",
+    "form": "after_change",
+    "question_date": "2026-01-23",
+    "answer": "Emma Reynolds",
+    "answer_variants": [],
+    "previous_values": [
+      "Steve Reed",
+      "Reed"
+    ],
+    "evidence": [
+      {
+        "item_id": "6d542480-86ab-4b77-9c6a-a1296a413e23",
+        "passage": "Environment Secretary, Emma Reynolds, said:",
+        "url": "https://www.gov.uk/government/news/water-saving-plans-to-reduce-bills-and-unblock-new-homes"
+      }
+    ]
+  },
+  {
+    "question_id": "final-032",
+    "fact_id": "secretary-of-state-for-environment-food-and-rural-affairs",
+    "role": "Secretary of State for Environment, Food and Rural Affairs",
+    "role_name": "Environment Secretary",
+    "holders": [
+      "Steve Reed",
+      "Emma Reynolds"
+    ],
+    "question_type": "current_state",
+    "form": "before_change",
+    "question_date": "2025-03-13",
+    "answer": "Steve Reed",
+    "answer_variants": [
+      "Reed"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "d0403cdd-91ef-4289-87b5-b66f59b8a1fe",
+        "passage": "Secretary of State for Environment, Food and Rural Affairs Steve Reed said:",
+        "url": "https://www.gov.uk/government/news/record-investment-to-protect-thousands-of-uk-homes-and-businesses"
+      }
+    ]
+  },
+  {
+    "question_id": "final-033",
+    "fact_id": "secretary-of-state-for-environment-food-and-rural-affairs",
+    "role": "Secretary of State for Environment, Food and Rural Affairs",
+    "role_name": "Environment Secretary",
+    "holders": [
+      "Emma Reynolds",
+      "Angela Eagle"
+    ],
+    "question_type": "novelty",
+    "form": "reported_yes",
+    "question_date": "2026-08-05",
+    "subject": "Angela Eagle",
+    "answer": "yes",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "86c47b6e-8389-4ebd-a792-46ec031a64ab",
+        "passage": "Environment Secretary, Dame Angela Eagle, said:",
+        "url": "https://www.gov.uk/government/news/operation-unite-nationwide-crackdown-marks-new-phase-in-fight-against-waste-crime"
+      }
+    ]
+  },
+  {
+    "question_id": "final-034",
+    "fact_id": "secretary-of-state-for-environment-food-and-rural-affairs",
+    "role": "Secretary of State for Environment, Food and Rural Affairs",
+    "role_name": "Environment Secretary",
+    "holders": [
+      "Emma Reynolds",
+      "Angela Eagle"
+    ],
+    "question_type": "novelty",
+    "form": "reported_no",
+    "question_date": "2025-11-03",
+    "subject": "Angela Eagle",
+    "answer": "no",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "6d542480-86ab-4b77-9c6a-a1296a413e23",
+        "passage": "Environment Secretary, Emma Reynolds, said:",
+        "url": "https://www.gov.uk/government/news/water-saving-plans-to-reduce-bills-and-unblock-new-homes"
+      }
+    ]
+  },
+  {
+    "question_id": "final-035",
+    "fact_id": "secretary-of-state-for-environment-food-and-rural-affairs",
+    "role": "Secretary of State for Environment, Food and Rural Affairs",
+    "role_name": "Environment Secretary",
+    "holders": [
+      "Emma Reynolds",
+      "Angela Eagle"
+    ],
+    "question_type": "chronology",
+    "form": "predecessor",
+    "question_date": "2026-09-28",
+    "subject": "Angela Eagle",
+    "answer": "Emma Reynolds",
+    "answer_variants": [],
+    "previous_values": [
+      "Steve Reed",
+      "Reed"
+    ],
+    "evidence": [
+      {
+        "item_id": "6d542480-86ab-4b77-9c6a-a1296a413e23",
+        "passage": "Environment Secretary, Emma Reynolds, said:",
+        "url": "https://www.gov.uk/government/news/water-saving-plans-to-reduce-bills-and-unblock-new-homes"
+      },
+      {
+        "item_id": "86c47b6e-8389-4ebd-a792-46ec031a64ab",
+        "passage": "Environment Secretary, Dame Angela Eagle, said:",
+        "url": "https://www.gov.uk/government/news/operation-unite-nationwide-crackdown-marks-new-phase-in-fight-against-waste-crime"
+      }
+    ]
+  },
+  {
+    "question_id": "final-036",
+    "fact_id": "secretary-of-state-for-environment-food-and-rural-affairs",
+    "role": "Secretary of State for Environment, Food and Rural Affairs",
+    "role_name": "Environment Secretary",
+    "holders": [
+      "Emma Reynolds",
+      "Angela Eagle"
+    ],
+    "question_type": "chronology",
+    "form": "holder_on_date",
+    "question_date": "2026-09-25",
+    "asked_date": "2025-11-17",
+    "answer": "Emma Reynolds",
+    "answer_variants": [],
+    "previous_values": [
+      "Steve Reed",
+      "Reed"
+    ],
+    "evidence": [
+      {
+        "item_id": "6d542480-86ab-4b77-9c6a-a1296a413e23",
+        "passage": "Environment Secretary, Emma Reynolds, said:",
+        "url": "https://www.gov.uk/government/news/water-saving-plans-to-reduce-bills-and-unblock-new-homes"
+      }
+    ]
+  },
+  {
+    "question_id": "final-037",
+    "fact_id": "secretary-of-state-for-northern-ireland",
+    "role": "Secretary of State for Northern Ireland",
+    "role_name": "Secretary of State for Northern Ireland",
+    "holders": [
+      "Hilary Benn",
+      "Chris Bryant"
+    ],
+    "question_type": "current_state",
+    "form": "after_change",
+    "question_date": "2026-08-28",
+    "answer": "Chris Bryant",
+    "answer_variants": [
+      "Bryant"
+    ],
+    "previous_values": [
+      "Hilary Benn",
+      "Benn"
+    ],
+    "evidence": [
+      {
+        "item_id": "f2f29605-0365-47ae-8111-3f8d410d0439",
+        "passage": "I am really pleased to be the new Secretary of State for Northern Ireland.",
+        "url": "https://www.gov.uk/government/news/secretary-of-state-for-northern-ireland-appointment-sir-chris-bryant-statement"
+      }
+    ]
+  },
+  {
+    "question_id": "final-038",
+    "fact_id": "secretary-of-state-for-northern-ireland",
+    "role": "Secretary of State for Northern Ireland",
+    "role_name": "Secretary of State for Northern Ireland",
+    "holders": [
+      "Hilary Benn",
+      "Chris Bryant"
+    ],
+    "question_type": "current_state",
+    "form": "before_change",
+    "question_date": "2026-02-23",
+    "answer": "Hilary Benn",
+    "answer_variants": [
+      "Benn"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "a56f4926-6e7e-414b-b5a8-4ad7ec828e37",
+        "passage": "The Secretary of State for Northern Ireland, Rt Hon Hilary Benn MP, and the Tánaiste, Minister for Foreign Affairs, Trade and Minister for Defence, Simon Harris TD, met this evening [Wednesday 26 February] at Iveagh House, Dublin.",
+        "url": "https://www.gov.uk/government/news/secretary-of-state-for-northern-ireland-meets-tanaiste-in-dublin"
+      }
+    ]
+  },
+  {
+    "question_id": "final-039",
+    "fact_id": "secretary-of-state-for-northern-ireland",
+    "role": "Secretary of State for Northern Ireland",
+    "role_name": "Secretary of State for Northern Ireland",
+    "holders": [
+      "Hilary Benn",
+      "Chris Bryant"
+    ],
+    "question_type": "novelty",
+    "form": "reported_yes",
+    "question_date": "2026-09-30",
+    "subject": "Chris Bryant",
+    "answer": "yes",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "f2f29605-0365-47ae-8111-3f8d410d0439",
+        "passage": "I am really pleased to be the new Secretary of State for Northern Ireland.",
+        "url": "https://www.gov.uk/government/news/secretary-of-state-for-northern-ireland-appointment-sir-chris-bryant-statement"
+      }
+    ]
+  },
+  {
+    "question_id": "final-040",
+    "fact_id": "secretary-of-state-for-northern-ireland",
+    "role": "Secretary of State for Northern Ireland",
+    "role_name": "Secretary of State for Northern Ireland",
+    "holders": [
+      "Hilary Benn",
+      "Chris Bryant"
+    ],
+    "question_type": "novelty",
+    "form": "reported_no",
+    "question_date": "2025-08-16",
+    "subject": "Chris Bryant",
+    "answer": "no",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "a56f4926-6e7e-414b-b5a8-4ad7ec828e37",
+        "passage": "The Secretary of State for Northern Ireland, Rt Hon Hilary Benn MP, and the Tánaiste, Minister for Foreign Affairs, Trade and Minister for Defence, Simon Harris TD, met this evening [Wednesday 26 February] at Iveagh House, Dublin.",
+        "url": "https://www.gov.uk/government/news/secretary-of-state-for-northern-ireland-meets-tanaiste-in-dublin"
+      }
+    ]
+  },
+  {
+    "question_id": "final-041",
+    "fact_id": "secretary-of-state-for-northern-ireland",
+    "role": "Secretary of State for Northern Ireland",
+    "role_name": "Secretary of State for Northern Ireland",
+    "holders": [
+      "Hilary Benn",
+      "Chris Bryant"
+    ],
+    "question_type": "chronology",
+    "form": "predecessor",
+    "question_date": "2026-09-30",
+    "subject": "Chris Bryant",
+    "answer": "Hilary Benn",
+    "answer_variants": [
+      "Benn"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "a56f4926-6e7e-414b-b5a8-4ad7ec828e37",
+        "passage": "The Secretary of State for Northern Ireland, Rt Hon Hilary Benn MP, and the Tánaiste, Minister for Foreign Affairs, Trade and Minister for Defence, Simon Harris TD, met this evening [Wednesday 26 February] at Iveagh House, Dublin.",
+        "url": "https://www.gov.uk/government/news/secretary-of-state-for-northern-ireland-meets-tanaiste-in-dublin"
+      },
+      {
+        "item_id": "f2f29605-0365-47ae-8111-3f8d410d0439",
+        "passage": "I am really pleased to be the new Secretary of State for Northern Ireland.",
+        "url": "https://www.gov.uk/government/news/secretary-of-state-for-northern-ireland-appointment-sir-chris-bryant-statement"
+      }
+    ]
+  },
+  {
+    "question_id": "final-042",
+    "fact_id": "secretary-of-state-for-northern-ireland",
+    "role": "Secretary of State for Northern Ireland",
+    "role_name": "Secretary of State for Northern Ireland",
+    "holders": [
+      "Hilary Benn",
+      "Chris Bryant"
+    ],
+    "question_type": "chronology",
+    "form": "holder_on_date",
+    "question_date": "2026-08-27",
+    "asked_date": "2025-10-12",
+    "answer": "Hilary Benn",
+    "answer_variants": [
+      "Benn"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "a56f4926-6e7e-414b-b5a8-4ad7ec828e37",
+        "passage": "The Secretary of State for Northern Ireland, Rt Hon Hilary Benn MP, and the Tánaiste, Minister for Foreign Affairs, Trade and Minister for Defence, Simon Harris TD, met this evening [Wednesday 26 February] at Iveagh House, Dublin.",
+        "url": "https://www.gov.uk/government/news/secretary-of-state-for-northern-ireland-meets-tanaiste-in-dublin"
+      }
+    ]
+  },
+  {
+    "question_id": "final-043",
+    "fact_id": "parliamentary-under-secretary-of-state-minister-for-the-armed-forces",
+    "role": "Parliamentary Under-Secretary of State (Minister for the Armed Forces)",
+    "role_name": "Minister for the Armed Forces",
+    "holders": [
+      "Luke Pollard",
+      "Al Carns"
+    ],
+    "question_type": "current_state",
+    "form": "after_change",
+    "question_date": "2026-02-19",
+    "answer": "Al Carns",
+    "answer_variants": [
+      "Alistair Carns",
+      "Carns"
+    ],
+    "previous_values": [
+      "Luke Pollard",
+      "Pollard"
+    ],
+    "evidence": [
+      {
+        "item_id": "c0acfefc-1d42-462c-b11b-8df6b35d4acd",
+        "passage": "Minister for the Armed Forces, Al Carns MP said:",
+        "url": "https://www.gov.uk/government/news/uk-and-irish-governments-announce-legacy-framework-to-enable-truth-for-families-of-the-troubles"
+      }
+    ]
+  },
+  {
+    "question_id": "final-044",
+    "fact_id": "parliamentary-under-secretary-of-state-minister-for-the-armed-forces",
+    "role": "Parliamentary Under-Secretary of State (Minister for the Armed Forces)",
+    "role_name": "Minister for the Armed Forces",
+    "holders": [
+      "Luke Pollard",
+      "Al Carns"
+    ],
+    "question_type": "current_state",
+    "form": "before_change",
+    "question_date": "2025-08-30",
+    "answer": "Luke Pollard",
+    "answer_variants": [
+      "Pollard"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "7a8608d4-5327-47e0-94f2-769bab0e1dd4",
+        "passage": "Armed Forces Minister Luke Pollard has today announced that a new, combined Armed Forces Recruitment Service (AFRS) will launch in 2027, replacing the individual schemes run by the Royal Navy, British Army, and Royal Air Force.",
+        "url": "https://www.gov.uk/government/news/armed-forces-to-cut-red-tape-and-deliver-quicker-and-easier-recruitment-service"
+      }
+    ]
+  },
+  {
+    "question_id": "final-045",
+    "fact_id": "parliamentary-under-secretary-of-state-minister-for-the-armed-forces",
+    "role": "Parliamentary Under-Secretary of State (Minister for the Armed Forces)",
+    "role_name": "Minister for the Armed Forces",
+    "holders": [
+      "Al Carns",
+      "Louise Sandher-Jones"
+    ],
+    "question_type": "novelty",
+    "form": "reported_yes",
+    "question_date": "2026-08-02",
+    "subject": "Louise Sandher-Jones",
+    "answer": "yes",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "1a035eaf-2aa9-4550-b5dc-7d6ae9416146",
+        "passage": "Minister for the Armed Forces Louise Sandher-Jones MP said:",
+        "url": "https://www.gov.uk/government/news/uk-accelerates-long-range-strike-capability-for-ukraine"
+      }
+    ]
+  },
+  {
+    "question_id": "final-046",
+    "fact_id": "parliamentary-under-secretary-of-state-minister-for-the-armed-forces",
+    "role": "Parliamentary Under-Secretary of State (Minister for the Armed Forces)",
+    "role_name": "Minister for the Armed Forces",
+    "holders": [
+      "Al Carns",
+      "Louise Sandher-Jones"
+    ],
+    "question_type": "novelty",
+    "form": "reported_no",
+    "question_date": "2026-02-14",
+    "subject": "Louise Sandher-Jones",
+    "answer": "no",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "c0acfefc-1d42-462c-b11b-8df6b35d4acd",
+        "passage": "Minister for the Armed Forces, Al Carns MP said:",
+        "url": "https://www.gov.uk/government/news/uk-and-irish-governments-announce-legacy-framework-to-enable-truth-for-families-of-the-troubles"
+      }
+    ]
+  },
+  {
+    "question_id": "final-047",
+    "fact_id": "parliamentary-under-secretary-of-state-minister-for-the-armed-forces",
+    "role": "Parliamentary Under-Secretary of State (Minister for the Armed Forces)",
+    "role_name": "Minister for the Armed Forces",
+    "holders": [
+      "Luke Pollard",
+      "Al Carns"
+    ],
+    "question_type": "chronology",
+    "form": "predecessor",
+    "question_date": "2026-02-15",
+    "subject": "Al Carns",
+    "answer": "Luke Pollard",
+    "answer_variants": [
+      "Pollard"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "7a8608d4-5327-47e0-94f2-769bab0e1dd4",
+        "passage": "Armed Forces Minister Luke Pollard has today announced that a new, combined Armed Forces Recruitment Service (AFRS) will launch in 2027, replacing the individual schemes run by the Royal Navy, British Army, and Royal Air Force.",
+        "url": "https://www.gov.uk/government/news/armed-forces-to-cut-red-tape-and-deliver-quicker-and-easier-recruitment-service"
+      },
+      {
+        "item_id": "c0acfefc-1d42-462c-b11b-8df6b35d4acd",
+        "passage": "Minister for the Armed Forces, Al Carns MP said:",
+        "url": "https://www.gov.uk/government/news/uk-and-irish-governments-announce-legacy-framework-to-enable-truth-for-families-of-the-troubles"
+      }
+    ]
+  },
+  {
+    "question_id": "final-048",
+    "fact_id": "parliamentary-under-secretary-of-state-minister-for-the-armed-forces",
+    "role": "Parliamentary Under-Secretary of State (Minister for the Armed Forces)",
+    "role_name": "Minister for the Armed Forces",
+    "holders": [
+      "Luke Pollard",
+      "Al Carns"
+    ],
+    "question_type": "chronology",
+    "form": "holder_on_date",
+    "question_date": "2025-12-23",
+    "asked_date": "2025-03-27",
+    "answer": "Luke Pollard",
+    "answer_variants": [
+      "Pollard"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "7a8608d4-5327-47e0-94f2-769bab0e1dd4",
+        "passage": "Armed Forces Minister Luke Pollard has today announced that a new, combined Armed Forces Recruitment Service (AFRS) will launch in 2027, replacing the individual schemes run by the Royal Navy, British Army, and Royal Air Force.",
+        "url": "https://www.gov.uk/government/news/armed-forces-to-cut-red-tape-and-deliver-quicker-and-easier-recruitment-service"
+      }
+    ]
+  },
+  {
+    "question_id": "final-049",
+    "fact_id": "secretary-of-state-for-wales",
+    "role": "Secretary of State for Wales",
+    "role_name": "Welsh Secretary",
+    "holders": [
+      "Jo Stevens",
+      "Stephen Kinnock"
+    ],
+    "question_type": "current_state",
+    "form": "after_change",
+    "question_date": "2026-07-22",
+    "answer": "Stephen Kinnock",
+    "answer_variants": [
+      "Kinnock"
+    ],
+    "previous_values": [
+      "Jo Stevens",
+      "Stevens"
+    ],
+    "evidence": [
+      {
+        "item_id": "ca13c60d-a793-436e-91ea-34808556fe0f",
+        "passage": "Stephen Kinnock has taken up his role as Secretary of State for Wales following his appointment by Prime Minister Andy Burnham.",
+        "url": "https://www.gov.uk/government/news/stephen-kinnock-mp-begins-work-as-secretary-of-state-for-wales"
+      }
+    ]
+  },
+  {
+    "question_id": "final-050",
+    "fact_id": "secretary-of-state-for-wales",
+    "role": "Secretary of State for Wales",
+    "role_name": "Welsh Secretary",
+    "holders": [
+      "Jo Stevens",
+      "Stephen Kinnock"
+    ],
+    "question_type": "current_state",
+    "form": "before_change",
+    "question_date": "2025-12-17",
+    "answer": "Jo Stevens",
+    "answer_variants": [
+      "Stevens"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "91a7b00d-c24f-435a-9fab-ac9c30a5196e",
+        "passage": "Welsh Secretary Jo Stevens said:",
+        "url": "https://www.gov.uk/government/news/8-million-for-port-talbot-growth-and-regeneration-project"
+      }
+    ]
+  },
+  {
+    "question_id": "final-051",
+    "fact_id": "secretary-of-state-for-wales",
+    "role": "Secretary of State for Wales",
+    "role_name": "Welsh Secretary",
+    "holders": [
+      "Jo Stevens",
+      "Stephen Kinnock"
+    ],
+    "question_type": "novelty",
+    "form": "reported_yes",
+    "question_date": "2026-09-20",
+    "subject": "Stephen Kinnock",
+    "answer": "yes",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "ca13c60d-a793-436e-91ea-34808556fe0f",
+        "passage": "Stephen Kinnock has taken up his role as Secretary of State for Wales following his appointment by Prime Minister Andy Burnham.",
+        "url": "https://www.gov.uk/government/news/stephen-kinnock-mp-begins-work-as-secretary-of-state-for-wales"
+      }
+    ]
+  },
+  {
+    "question_id": "final-052",
+    "fact_id": "secretary-of-state-for-wales",
+    "role": "Secretary of State for Wales",
+    "role_name": "Welsh Secretary",
+    "holders": [
+      "Jo Stevens",
+      "Stephen Kinnock"
+    ],
+    "question_type": "novelty",
+    "form": "reported_no",
+    "question_date": "2025-03-14",
+    "subject": "Stephen Kinnock",
+    "answer": "no",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "91a7b00d-c24f-435a-9fab-ac9c30a5196e",
+        "passage": "Welsh Secretary Jo Stevens said:",
+        "url": "https://www.gov.uk/government/news/8-million-for-port-talbot-growth-and-regeneration-project"
+      }
+    ]
+  },
+  {
+    "question_id": "final-053",
+    "fact_id": "secretary-of-state-for-wales",
+    "role": "Secretary of State for Wales",
+    "role_name": "Welsh Secretary",
+    "holders": [
+      "Jo Stevens",
+      "Stephen Kinnock"
+    ],
+    "question_type": "chronology",
+    "form": "predecessor",
+    "question_date": "2026-08-07",
+    "subject": "Stephen Kinnock",
+    "answer": "Jo Stevens",
+    "answer_variants": [
+      "Stevens"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "91a7b00d-c24f-435a-9fab-ac9c30a5196e",
+        "passage": "Welsh Secretary Jo Stevens said:",
+        "url": "https://www.gov.uk/government/news/8-million-for-port-talbot-growth-and-regeneration-project"
+      },
+      {
+        "item_id": "ca13c60d-a793-436e-91ea-34808556fe0f",
+        "passage": "Stephen Kinnock has taken up his role as Secretary of State for Wales following his appointment by Prime Minister Andy Burnham.",
+        "url": "https://www.gov.uk/government/news/stephen-kinnock-mp-begins-work-as-secretary-of-state-for-wales"
+      }
+    ]
+  },
+  {
+    "question_id": "final-054",
+    "fact_id": "secretary-of-state-for-wales",
+    "role": "Secretary of State for Wales",
+    "role_name": "Welsh Secretary",
+    "holders": [
+      "Jo Stevens",
+      "Stephen Kinnock"
+    ],
+    "question_type": "chronology",
+    "form": "holder_on_date",
+    "question_date": "2026-08-10",
+    "asked_date": "2026-05-25",
+    "answer": "Jo Stevens",
+    "answer_variants": [
+      "Stevens"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "91a7b00d-c24f-435a-9fab-ac9c30a5196e",
+        "passage": "Welsh Secretary Jo Stevens said:",
+        "url": "https://www.gov.uk/government/news/8-million-for-port-talbot-growth-and-regeneration-project"
+      }
+    ]
+  },
+  {
+    "question_id": "final-055",
+    "fact_id": "secretary-of-state-for-science-innovation-and-technology",
+    "role": "Secretary of State for Science, Innovation and Technology",
+    "role_name": "Technology Secretary",
+    "holders": [
+      "Peter Kyle",
+      "Liz Kendall"
+    ],
+    "question_type": "current_state",
+    "form": "after_change",
+    "question_date": "2025-10-19",
+    "answer": "Liz Kendall",
+    "answer_variants": [
+      "Kendall"
+    ],
+    "previous_values": [
+      "Peter Kyle",
+      "Kyle"
+    ],
+    "evidence": [
+      {
+        "item_id": "9dc126d5-6200-4891-8584-670e35cfca2a",
+        "passage": "Technology Secretary Liz Kendall said:",
+        "url": "https://www.gov.uk/government/news/online-safety-laws-to-strengthen-to-protect-people-of-all-ages-from-devastating-self-harm-content"
+      }
+    ]
+  },
+  {
+    "question_id": "final-056",
+    "fact_id": "secretary-of-state-for-science-innovation-and-technology",
+    "role": "Secretary of State for Science, Innovation and Technology",
+    "role_name": "Technology Secretary",
+    "holders": [
+      "Peter Kyle",
+      "Liz Kendall"
+    ],
+    "question_type": "current_state",
+    "form": "before_change",
+    "question_date": "2025-08-09",
+    "answer": "Peter Kyle",
+    "answer_variants": [
+      "Kyle"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "f18c4b52-a56a-4622-b0d5-9ef6c85f770c",
+        "passage": "Technology Secretary Peter Kyle said:",
+        "url": "https://www.gov.uk/government/news/ai-and-satellites-speed-up-planning-approvals-by-tracking-wild-habitats-across-england"
+      }
+    ]
+  },
+  {
+    "question_id": "final-057",
+    "fact_id": "secretary-of-state-for-science-innovation-and-technology",
+    "role": "Secretary of State for Science, Innovation and Technology",
+    "role_name": "Technology Secretary",
+    "holders": [
+      "Peter Kyle",
+      "Liz Kendall"
+    ],
+    "question_type": "novelty",
+    "form": "reported_yes",
+    "question_date": "2026-09-04",
+    "subject": "Liz Kendall",
+    "answer": "yes",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "9dc126d5-6200-4891-8584-670e35cfca2a",
+        "passage": "Technology Secretary Liz Kendall said:",
+        "url": "https://www.gov.uk/government/news/online-safety-laws-to-strengthen-to-protect-people-of-all-ages-from-devastating-self-harm-content"
+      }
+    ]
+  },
+  {
+    "question_id": "final-058",
+    "fact_id": "secretary-of-state-for-science-innovation-and-technology",
+    "role": "Secretary of State for Science, Innovation and Technology",
+    "role_name": "Technology Secretary",
+    "holders": [
+      "Peter Kyle",
+      "Liz Kendall"
+    ],
+    "question_type": "novelty",
+    "form": "reported_no",
+    "question_date": "2025-06-25",
+    "subject": "Liz Kendall",
+    "answer": "no",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "f18c4b52-a56a-4622-b0d5-9ef6c85f770c",
+        "passage": "Technology Secretary Peter Kyle said:",
+        "url": "https://www.gov.uk/government/news/ai-and-satellites-speed-up-planning-approvals-by-tracking-wild-habitats-across-england"
+      }
+    ]
+  },
+  {
+    "question_id": "final-059",
+    "fact_id": "secretary-of-state-for-science-innovation-and-technology",
+    "role": "Secretary of State for Science, Innovation and Technology",
+    "role_name": "Technology Secretary",
+    "holders": [
+      "Peter Kyle",
+      "Liz Kendall"
+    ],
+    "question_type": "chronology",
+    "form": "predecessor",
+    "question_date": "2026-06-02",
+    "subject": "Liz Kendall",
+    "answer": "Peter Kyle",
+    "answer_variants": [
+      "Kyle"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "f18c4b52-a56a-4622-b0d5-9ef6c85f770c",
+        "passage": "Technology Secretary Peter Kyle said:",
+        "url": "https://www.gov.uk/government/news/ai-and-satellites-speed-up-planning-approvals-by-tracking-wild-habitats-across-england"
+      },
+      {
+        "item_id": "9dc126d5-6200-4891-8584-670e35cfca2a",
+        "passage": "Technology Secretary Liz Kendall said:",
+        "url": "https://www.gov.uk/government/news/online-safety-laws-to-strengthen-to-protect-people-of-all-ages-from-devastating-self-harm-content"
+      }
+    ]
+  },
+  {
+    "question_id": "final-060",
+    "fact_id": "secretary-of-state-for-science-innovation-and-technology",
+    "role": "Secretary of State for Science, Innovation and Technology",
+    "role_name": "Technology Secretary",
+    "holders": [
+      "Peter Kyle",
+      "Liz Kendall"
+    ],
+    "question_type": "chronology",
+    "form": "holder_on_date",
+    "question_date": "2026-01-06",
+    "asked_date": "2025-04-07",
+    "answer": "Peter Kyle",
+    "answer_variants": [
+      "Kyle"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "f18c4b52-a56a-4622-b0d5-9ef6c85f770c",
+        "passage": "Technology Secretary Peter Kyle said:",
+        "url": "https://www.gov.uk/government/news/ai-and-satellites-speed-up-planning-approvals-by-tracking-wild-habitats-across-england"
+      }
+    ]
+  },
+  {
+    "question_id": "final-061",
+    "fact_id": "lord-chancellor-and-secretary-of-state-for-justice",
+    "role": "Lord Chancellor and Secretary of State for Justice",
+    "role_name": "Justice Secretary",
+    "holders": [
+      "David Lammy",
+      "Alex Norris"
+    ],
+    "question_type": "current_state",
+    "form": "after_change",
+    "question_date": "2026-09-11",
+    "answer": "Alex Norris",
+    "answer_variants": [
+      "Norris"
+    ],
+    "previous_values": [
+      "Shabana Mahmood",
+      "Mahmood",
+      "David Lammy",
+      "Lammy"
+    ],
+    "evidence": [
+      {
+        "item_id": "f8709d0e-e4de-4de1-9183-872de8dc045e",
+        "passage": "Justice Secretary Alex Norris:",
+        "url": "https://www.gov.uk/government/news/rape-serious-child-sex-and-grooming-offences-barred-from-sentencing-changes"
+      }
+    ]
+  },
+  {
+    "question_id": "final-062",
+    "fact_id": "lord-chancellor-and-secretary-of-state-for-justice",
+    "role": "Lord Chancellor and Secretary of State for Justice",
+    "role_name": "Justice Secretary",
+    "holders": [
+      "David Lammy",
+      "Alex Norris"
+    ],
+    "question_type": "current_state",
+    "form": "before_change",
+    "question_date": "2026-01-07",
+    "answer": "David Lammy",
+    "answer_variants": [
+      "Lammy"
+    ],
+    "previous_values": [
+      "Shabana Mahmood",
+      "Mahmood"
+    ],
+    "evidence": [
+      {
+        "item_id": "70eb7759-413b-4b3b-9319-03c4dd6d5753",
+        "passage": "The Deputy Prime Minister and Justice Secretary, David Lammy MP said:",
+        "url": "https://www.gov.uk/government/news/deputy-prime-minister-to-announce-swift-and-fair-justice"
+      }
+    ]
+  },
+  {
+    "question_id": "final-063",
+    "fact_id": "lord-chancellor-and-secretary-of-state-for-justice",
+    "role": "Lord Chancellor and Secretary of State for Justice",
+    "role_name": "Justice Secretary",
+    "holders": [
+      "David Lammy",
+      "Alex Norris"
+    ],
+    "question_type": "novelty",
+    "form": "reported_yes",
+    "question_date": "2026-09-05",
+    "subject": "Alex Norris",
+    "answer": "yes",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "f8709d0e-e4de-4de1-9183-872de8dc045e",
+        "passage": "Justice Secretary Alex Norris:",
+        "url": "https://www.gov.uk/government/news/rape-serious-child-sex-and-grooming-offences-barred-from-sentencing-changes"
+      }
+    ]
+  },
+  {
+    "question_id": "final-064",
+    "fact_id": "lord-chancellor-and-secretary-of-state-for-justice",
+    "role": "Lord Chancellor and Secretary of State for Justice",
+    "role_name": "Justice Secretary",
+    "holders": [
+      "David Lammy",
+      "Alex Norris"
+    ],
+    "question_type": "novelty",
+    "form": "reported_no",
+    "question_date": "2026-02-25",
+    "subject": "Alex Norris",
+    "answer": "no",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "70eb7759-413b-4b3b-9319-03c4dd6d5753",
+        "passage": "The Deputy Prime Minister and Justice Secretary, David Lammy MP said:",
+        "url": "https://www.gov.uk/government/news/deputy-prime-minister-to-announce-swift-and-fair-justice"
+      }
+    ]
+  },
+  {
+    "question_id": "final-065",
+    "fact_id": "lord-chancellor-and-secretary-of-state-for-justice",
+    "role": "Lord Chancellor and Secretary of State for Justice",
+    "role_name": "Justice Secretary",
+    "holders": [
+      "David Lammy",
+      "Alex Norris"
+    ],
+    "question_type": "chronology",
+    "form": "predecessor",
+    "question_date": "2026-08-10",
+    "subject": "Alex Norris",
+    "answer": "David Lammy",
+    "answer_variants": [
+      "Lammy"
+    ],
+    "previous_values": [
+      "Shabana Mahmood",
+      "Mahmood"
+    ],
+    "evidence": [
+      {
+        "item_id": "70eb7759-413b-4b3b-9319-03c4dd6d5753",
+        "passage": "The Deputy Prime Minister and Justice Secretary, David Lammy MP said:",
+        "url": "https://www.gov.uk/government/news/deputy-prime-minister-to-announce-swift-and-fair-justice"
+      },
+      {
+        "item_id": "f8709d0e-e4de-4de1-9183-872de8dc045e",
+        "passage": "Justice Secretary Alex Norris:",
+        "url": "https://www.gov.uk/government/news/rape-serious-child-sex-and-grooming-offences-barred-from-sentencing-changes"
+      }
+    ]
+  },
+  {
+    "question_id": "final-066",
+    "fact_id": "lord-chancellor-and-secretary-of-state-for-justice",
+    "role": "Lord Chancellor and Secretary of State for Justice",
+    "role_name": "Justice Secretary",
+    "holders": [
+      "David Lammy",
+      "Alex Norris"
+    ],
+    "question_type": "chronology",
+    "form": "holder_on_date",
+    "question_date": "2026-08-25",
+    "asked_date": "2026-02-19",
+    "answer": "David Lammy",
+    "answer_variants": [
+      "Lammy"
+    ],
+    "previous_values": [
+      "Shabana Mahmood",
+      "Mahmood"
+    ],
+    "evidence": [
+      {
+        "item_id": "70eb7759-413b-4b3b-9319-03c4dd6d5753",
+        "passage": "The Deputy Prime Minister and Justice Secretary, David Lammy MP said:",
+        "url": "https://www.gov.uk/government/news/deputy-prime-minister-to-announce-swift-and-fair-justice"
+      }
+    ]
+  },
+  {
+    "question_id": "final-067",
+    "fact_id": "secretary-of-state-for-defence",
+    "role": "Secretary of State for Defence",
+    "role_name": "Defence Secretary",
+    "holders": [
+      "John Healey",
+      "Dan Jarvis"
+    ],
+    "question_type": "current_state",
+    "form": "after_change",
+    "question_date": "2026-07-14",
+    "answer": "Dan Jarvis",
+    "answer_variants": [
+      "Jarvis"
+    ],
+    "previous_values": [
+      "John Healey",
+      "Healey"
+    ],
+    "evidence": [
+      {
+        "item_id": "f995abba-3657-4351-a183-c7f5e9cb34fd",
+        "passage": "Defence Secretary Dan Jarvis MP opens Europe's biggest drone testing centre in Swindon",
+        "url": "https://www.gov.uk/government/news/europes-largest-drone-testing-centre-opens-in-swindon-to-boost-defence-innovation"
+      }
+    ]
+  },
+  {
+    "question_id": "final-068",
+    "fact_id": "secretary-of-state-for-defence",
+    "role": "Secretary of State for Defence",
+    "role_name": "Defence Secretary",
+    "holders": [
+      "John Healey",
+      "Dan Jarvis"
+    ],
+    "question_type": "current_state",
+    "form": "before_change",
+    "question_date": "2025-12-10",
+    "answer": "John Healey",
+    "answer_variants": [
+      "Healey"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "bc3498b1-8b76-4b27-9c49-d5755889bdf4",
+        "passage": "Over 50 allies and partners, including Ukraine, the US, Japan and Australia, met for the 26th Ukraine Defence Contact Group, chaired by Defence Secretary John Healey, the first time for any European nation.",
+        "url": "https://www.gov.uk/government/news/uk-leads-major-ukraine-summit-and-announces-150-million-firepower-package"
+      }
+    ]
+  },
+  {
+    "question_id": "final-069",
+    "fact_id": "secretary-of-state-for-defence",
+    "role": "Secretary of State for Defence",
+    "role_name": "Defence Secretary",
+    "holders": [
+      "Dan Jarvis",
+      "Wes Streeting"
+    ],
+    "question_type": "novelty",
+    "form": "reported_yes",
+    "question_date": "2026-08-15",
+    "subject": "Wes Streeting",
+    "answer": "yes",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "22d3e1da-7917-499b-92be-4b3fab98a0b1",
+        "passage": "UK Secretary of State for Defence Wes Streeting",
+        "url": "https://www.gov.uk/government/news/quadrilateral-joint-statement-on-canada-becoming-an-observer-to-gcap"
+      }
+    ]
+  },
+  {
+    "question_id": "final-070",
+    "fact_id": "secretary-of-state-for-defence",
+    "role": "Secretary of State for Defence",
+    "role_name": "Defence Secretary",
+    "holders": [
+      "Dan Jarvis",
+      "Wes Streeting"
+    ],
+    "question_type": "novelty",
+    "form": "reported_no",
+    "question_date": "2026-06-28",
+    "subject": "Wes Streeting",
+    "answer": "no",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "f995abba-3657-4351-a183-c7f5e9cb34fd",
+        "passage": "Defence Secretary Dan Jarvis MP opens Europe's biggest drone testing centre in Swindon",
+        "url": "https://www.gov.uk/government/news/europes-largest-drone-testing-centre-opens-in-swindon-to-boost-defence-innovation"
+      }
+    ]
+  },
+  {
+    "question_id": "final-071",
+    "fact_id": "secretary-of-state-for-defence",
+    "role": "Secretary of State for Defence",
+    "role_name": "Defence Secretary",
+    "holders": [
+      "John Healey",
+      "Dan Jarvis"
+    ],
+    "question_type": "chronology",
+    "form": "predecessor",
+    "question_date": "2026-09-14",
+    "subject": "Dan Jarvis",
+    "answer": "John Healey",
+    "answer_variants": [
+      "Healey"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "bc3498b1-8b76-4b27-9c49-d5755889bdf4",
+        "passage": "Over 50 allies and partners, including Ukraine, the US, Japan and Australia, met for the 26th Ukraine Defence Contact Group, chaired by Defence Secretary John Healey, the first time for any European nation.",
+        "url": "https://www.gov.uk/government/news/uk-leads-major-ukraine-summit-and-announces-150-million-firepower-package"
+      },
+      {
+        "item_id": "f995abba-3657-4351-a183-c7f5e9cb34fd",
+        "passage": "Defence Secretary Dan Jarvis MP opens Europe's biggest drone testing centre in Swindon",
+        "url": "https://www.gov.uk/government/news/europes-largest-drone-testing-centre-opens-in-swindon-to-boost-defence-innovation"
+      }
+    ]
+  },
+  {
+    "question_id": "final-072",
+    "fact_id": "secretary-of-state-for-defence",
+    "role": "Secretary of State for Defence",
+    "role_name": "Defence Secretary",
+    "holders": [
+      "John Healey",
+      "Dan Jarvis"
+    ],
+    "question_type": "chronology",
+    "form": "holder_on_date",
+    "question_date": "2026-07-17",
+    "asked_date": "2025-04-13",
+    "answer": "John Healey",
+    "answer_variants": [
+      "Healey"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "bc3498b1-8b76-4b27-9c49-d5755889bdf4",
+        "passage": "Over 50 allies and partners, including Ukraine, the US, Japan and Australia, met for the 26th Ukraine Defence Contact Group, chaired by Defence Secretary John Healey, the first time for any European nation.",
+        "url": "https://www.gov.uk/government/news/uk-leads-major-ukraine-summit-and-announces-150-million-firepower-package"
+      }
+    ]
+  },
+  {
+    "question_id": "final-073",
+    "fact_id": "deputy-prime-minister",
+    "role": "Deputy Prime Minister",
+    "role_name": "Deputy Prime Minister",
+    "holders": [
+      "Angela Rayner",
+      "David Lammy"
+    ],
+    "question_type": "current_state",
+    "form": "after_change",
+    "question_date": "2026-03-25",
+    "answer": "David Lammy",
+    "answer_variants": [
+      "Lammy"
+    ],
+    "previous_values": [
+      "Angela Rayner",
+      "Rayner"
+    ],
+    "evidence": [
+      {
+        "item_id": "714dfdd4-d256-4a4d-bdb5-aa12171ea36e",
+        "passage": "Deputy Prime Minister David Lammy said:",
+        "url": "https://www.gov.uk/government/news/hillsborough-law-to-ensure-truth-never-concealed-by-state-again"
+      }
+    ]
+  },
+  {
+    "question_id": "final-074",
+    "fact_id": "deputy-prime-minister",
+    "role": "Deputy Prime Minister",
+    "role_name": "Deputy Prime Minister",
+    "holders": [
+      "Angela Rayner",
+      "David Lammy"
+    ],
+    "question_type": "current_state",
+    "form": "before_change",
+    "question_date": "2025-03-28",
+    "answer": "Angela Rayner",
+    "answer_variants": [
+      "Rayner"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "eb6bbb3f-f2bb-400c-bf83-638144306945",
+        "passage": "Deputy Prime Minister and Housing Secretary Angela Rayner said:",
+        "url": "https://www.gov.uk/government/news/thousands-to-benefit-from-the-security-of-a-safe-home"
+      }
+    ]
+  },
+  {
+    "question_id": "final-075",
+    "fact_id": "deputy-prime-minister",
+    "role": "Deputy Prime Minister",
+    "role_name": "Deputy Prime Minister",
+    "holders": [
+      "Angela Rayner",
+      "David Lammy"
+    ],
+    "question_type": "novelty",
+    "form": "reported_yes",
+    "question_date": "2026-04-22",
+    "subject": "David Lammy",
+    "answer": "yes",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "714dfdd4-d256-4a4d-bdb5-aa12171ea36e",
+        "passage": "Deputy Prime Minister David Lammy said:",
+        "url": "https://www.gov.uk/government/news/hillsborough-law-to-ensure-truth-never-concealed-by-state-again"
+      }
+    ]
+  },
+  {
+    "question_id": "final-076",
+    "fact_id": "deputy-prime-minister",
+    "role": "Deputy Prime Minister",
+    "role_name": "Deputy Prime Minister",
+    "holders": [
+      "Angela Rayner",
+      "David Lammy"
+    ],
+    "question_type": "novelty",
+    "form": "reported_no",
+    "question_date": "2025-02-28",
+    "subject": "David Lammy",
+    "answer": "no",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "eb6bbb3f-f2bb-400c-bf83-638144306945",
+        "passage": "Deputy Prime Minister and Housing Secretary Angela Rayner said:",
+        "url": "https://www.gov.uk/government/news/thousands-to-benefit-from-the-security-of-a-safe-home"
+      }
+    ]
+  },
+  {
+    "question_id": "final-077",
+    "fact_id": "deputy-prime-minister",
+    "role": "Deputy Prime Minister",
+    "role_name": "Deputy Prime Minister",
+    "holders": [
+      "Angela Rayner",
+      "David Lammy"
+    ],
+    "question_type": "chronology",
+    "form": "predecessor",
+    "question_date": "2025-11-29",
+    "subject": "David Lammy",
+    "answer": "Angela Rayner",
+    "answer_variants": [
+      "Rayner"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "eb6bbb3f-f2bb-400c-bf83-638144306945",
+        "passage": "Deputy Prime Minister and Housing Secretary Angela Rayner said:",
+        "url": "https://www.gov.uk/government/news/thousands-to-benefit-from-the-security-of-a-safe-home"
+      },
+      {
+        "item_id": "714dfdd4-d256-4a4d-bdb5-aa12171ea36e",
+        "passage": "Deputy Prime Minister David Lammy said:",
+        "url": "https://www.gov.uk/government/news/hillsborough-law-to-ensure-truth-never-concealed-by-state-again"
+      }
+    ]
+  },
+  {
+    "question_id": "final-078",
+    "fact_id": "deputy-prime-minister",
+    "role": "Deputy Prime Minister",
+    "role_name": "Deputy Prime Minister",
+    "holders": [
+      "Angela Rayner",
+      "David Lammy"
+    ],
+    "question_type": "chronology",
+    "form": "holder_on_date",
+    "question_date": "2026-09-08",
+    "asked_date": "2025-04-10",
+    "answer": "Angela Rayner",
+    "answer_variants": [
+      "Rayner"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "eb6bbb3f-f2bb-400c-bf83-638144306945",
+        "passage": "Deputy Prime Minister and Housing Secretary Angela Rayner said:",
+        "url": "https://www.gov.uk/government/news/thousands-to-benefit-from-the-security-of-a-safe-home"
+      }
+    ]
+  },
+  {
+    "question_id": "final-079",
+    "fact_id": "secretary-of-state-for-energy-security-and-net-zero",
+    "role": "Secretary of State for Energy Security and Net Zero",
+    "role_name": "Energy Secretary",
+    "holders": [
+      "Ed Miliband",
+      "Miatta Fahnbulleh"
+    ],
+    "question_type": "current_state",
+    "form": "after_change",
+    "question_date": "2026-07-31",
+    "answer": "Miatta Fahnbulleh",
+    "answer_variants": [
+      "Fahnbulleh"
+    ],
+    "previous_values": [
+      "Ed Miliband",
+      "Miliband"
+    ],
+    "evidence": [
+      {
+        "item_id": "ca40121a-9808-4f5c-a0e4-2f41160d7154",
+        "passage": "Energy Secretary Miatta Fahnbulleh said:",
+        "url": "https://www.gov.uk/government/news/millions-reminded-to-get-150-off-energy-bills-this-winter"
+      }
+    ]
+  },
+  {
+    "question_id": "final-080",
+    "fact_id": "secretary-of-state-for-energy-security-and-net-zero",
+    "role": "Secretary of State for Energy Security and Net Zero",
+    "role_name": "Energy Secretary",
+    "holders": [
+      "Ed Miliband",
+      "Miatta Fahnbulleh"
+    ],
+    "question_type": "current_state",
+    "form": "before_change",
+    "question_date": "2025-02-26",
+    "answer": "Ed Miliband",
+    "answer_variants": [
+      "Miliband"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "cd5b02d2-254b-41f5-beb4-9a51ef2f93c2",
+        "passage": "During a visit to New Delhi, the Energy Secretary Ed Miliband backed British businesses at India Energy Week – a major international energy event.",
+        "url": "https://www.gov.uk/government/news/uk-stands-up-for-working-people-by-boosting-economic-clean-energy-and-climate-links-with-india"
+      }
+    ]
+  },
+  {
+    "question_id": "final-081",
+    "fact_id": "secretary-of-state-for-energy-security-and-net-zero",
+    "role": "Secretary of State for Energy Security and Net Zero",
+    "role_name": "Energy Secretary",
+    "holders": [
+      "Ed Miliband",
+      "Miatta Fahnbulleh"
+    ],
+    "question_type": "novelty",
+    "form": "reported_yes",
+    "question_date": "2026-09-09",
+    "subject": "Miatta Fahnbulleh",
+    "answer": "yes",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "ca40121a-9808-4f5c-a0e4-2f41160d7154",
+        "passage": "Energy Secretary Miatta Fahnbulleh said:",
+        "url": "https://www.gov.uk/government/news/millions-reminded-to-get-150-off-energy-bills-this-winter"
+      }
+    ]
+  },
+  {
+    "question_id": "final-082",
+    "fact_id": "secretary-of-state-for-energy-security-and-net-zero",
+    "role": "Secretary of State for Energy Security and Net Zero",
+    "role_name": "Energy Secretary",
+    "holders": [
+      "Ed Miliband",
+      "Miatta Fahnbulleh"
+    ],
+    "question_type": "novelty",
+    "form": "reported_no",
+    "question_date": "2025-05-20",
+    "subject": "Miatta Fahnbulleh",
+    "answer": "no",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "cd5b02d2-254b-41f5-beb4-9a51ef2f93c2",
+        "passage": "During a visit to New Delhi, the Energy Secretary Ed Miliband backed British businesses at India Energy Week – a major international energy event.",
+        "url": "https://www.gov.uk/government/news/uk-stands-up-for-working-people-by-boosting-economic-clean-energy-and-climate-links-with-india"
+      }
+    ]
+  },
+  {
+    "question_id": "final-083",
+    "fact_id": "secretary-of-state-for-energy-security-and-net-zero",
+    "role": "Secretary of State for Energy Security and Net Zero",
+    "role_name": "Energy Secretary",
+    "holders": [
+      "Ed Miliband",
+      "Miatta Fahnbulleh"
+    ],
+    "question_type": "chronology",
+    "form": "predecessor",
+    "question_date": "2026-08-25",
+    "subject": "Miatta Fahnbulleh",
+    "answer": "Ed Miliband",
+    "answer_variants": [
+      "Miliband"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "cd5b02d2-254b-41f5-beb4-9a51ef2f93c2",
+        "passage": "During a visit to New Delhi, the Energy Secretary Ed Miliband backed British businesses at India Energy Week – a major international energy event.",
+        "url": "https://www.gov.uk/government/news/uk-stands-up-for-working-people-by-boosting-economic-clean-energy-and-climate-links-with-india"
+      },
+      {
+        "item_id": "ca40121a-9808-4f5c-a0e4-2f41160d7154",
+        "passage": "Energy Secretary Miatta Fahnbulleh said:",
+        "url": "https://www.gov.uk/government/news/millions-reminded-to-get-150-off-energy-bills-this-winter"
+      }
+    ]
+  },
+  {
+    "question_id": "final-084",
+    "fact_id": "secretary-of-state-for-energy-security-and-net-zero",
+    "role": "Secretary of State for Energy Security and Net Zero",
+    "role_name": "Energy Secretary",
+    "holders": [
+      "Ed Miliband",
+      "Miatta Fahnbulleh"
+    ],
+    "question_type": "chronology",
+    "form": "holder_on_date",
+    "question_date": "2026-08-05",
+    "asked_date": "2025-08-21",
+    "answer": "Ed Miliband",
+    "answer_variants": [
+      "Miliband"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "cd5b02d2-254b-41f5-beb4-9a51ef2f93c2",
+        "passage": "During a visit to New Delhi, the Energy Secretary Ed Miliband backed British businesses at India Energy Week – a major international energy event.",
+        "url": "https://www.gov.uk/government/news/uk-stands-up-for-working-people-by-boosting-economic-clean-energy-and-climate-links-with-india"
+      }
+    ]
+  },
+  {
+    "question_id": "final-085",
+    "fact_id": "secretary-of-state-for-business-and-trade",
+    "role": "Secretary of State for Business and Trade",
+    "role_name": "Business Secretary",
+    "holders": [
+      "Jonathan Reynolds",
+      "Peter Kyle"
+    ],
+    "question_type": "current_state",
+    "form": "after_change",
+    "question_date": "2025-09-27",
+    "answer": "Peter Kyle",
+    "answer_variants": [
+      "Kyle"
+    ],
+    "previous_values": [
+      "Jonathan Reynolds"
+    ],
+    "evidence": [
+      {
+        "item_id": "a9694f59-a9e4-469e-9588-1c2ff2346979",
+        "passage": "The newly appointed Business and Trade Secretary Peter Kyle will use the first UK-China Joint Economic and Trade Commission (JETCO) since 2018 to press for British businesses to have greater access to the Chinese market, the second largest economy in the world.",
+        "url": "https://www.gov.uk/government/news/uk-to-hold-first-trade-talks-with-china-in-7-years"
+      }
+    ]
+  },
+  {
+    "question_id": "final-086",
+    "fact_id": "secretary-of-state-for-business-and-trade",
+    "role": "Secretary of State for Business and Trade",
+    "role_name": "Business Secretary",
+    "holders": [
+      "Jonathan Reynolds",
+      "Peter Kyle"
+    ],
+    "question_type": "current_state",
+    "form": "before_change",
+    "question_date": "2025-02-22",
+    "answer": "Jonathan Reynolds",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "5448d9d5-d3e2-4d6d-9e88-b8ef653fd53c",
+        "passage": "Business Secretary Jonathan Reynolds, said:",
+        "url": "https://www.gov.uk/government/news/business-secretary-fortifies-uk-steel-industry"
+      }
+    ]
+  },
+  {
+    "question_id": "final-087",
+    "fact_id": "secretary-of-state-for-business-and-trade",
+    "role": "Secretary of State for Business and Trade",
+    "role_name": "Business Secretary",
+    "holders": [
+      "Jonathan Reynolds",
+      "Peter Kyle"
+    ],
+    "question_type": "novelty",
+    "form": "reported_yes",
+    "question_date": "2025-12-12",
+    "subject": "Peter Kyle",
+    "answer": "yes",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "a9694f59-a9e4-469e-9588-1c2ff2346979",
+        "passage": "The newly appointed Business and Trade Secretary Peter Kyle will use the first UK-China Joint Economic and Trade Commission (JETCO) since 2018 to press for British businesses to have greater access to the Chinese market, the second largest economy in the world.",
+        "url": "https://www.gov.uk/government/news/uk-to-hold-first-trade-talks-with-china-in-7-years"
+      }
+    ]
+  },
+  {
+    "question_id": "final-088",
+    "fact_id": "secretary-of-state-for-business-and-trade",
+    "role": "Secretary of State for Business and Trade",
+    "role_name": "Business Secretary",
+    "holders": [
+      "Jonathan Reynolds",
+      "Peter Kyle"
+    ],
+    "question_type": "novelty",
+    "form": "reported_no",
+    "question_date": "2025-03-20",
+    "subject": "Peter Kyle",
+    "answer": "no",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "5448d9d5-d3e2-4d6d-9e88-b8ef653fd53c",
+        "passage": "Business Secretary Jonathan Reynolds, said:",
+        "url": "https://www.gov.uk/government/news/business-secretary-fortifies-uk-steel-industry"
+      }
+    ]
+  },
+  {
+    "question_id": "final-089",
+    "fact_id": "secretary-of-state-for-business-and-trade",
+    "role": "Secretary of State for Business and Trade",
+    "role_name": "Business Secretary",
+    "holders": [
+      "Jonathan Reynolds",
+      "Peter Kyle"
+    ],
+    "question_type": "chronology",
+    "form": "predecessor",
+    "question_date": "2025-12-25",
+    "subject": "Peter Kyle",
+    "answer": "Jonathan Reynolds",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "5448d9d5-d3e2-4d6d-9e88-b8ef653fd53c",
+        "passage": "Business Secretary Jonathan Reynolds, said:",
+        "url": "https://www.gov.uk/government/news/business-secretary-fortifies-uk-steel-industry"
+      },
+      {
+        "item_id": "a9694f59-a9e4-469e-9588-1c2ff2346979",
+        "passage": "The newly appointed Business and Trade Secretary Peter Kyle will use the first UK-China Joint Economic and Trade Commission (JETCO) since 2018 to press for British businesses to have greater access to the Chinese market, the second largest economy in the world.",
+        "url": "https://www.gov.uk/government/news/uk-to-hold-first-trade-talks-with-china-in-7-years"
+      }
+    ]
+  },
+  {
+    "question_id": "final-090",
+    "fact_id": "secretary-of-state-for-business-and-trade",
+    "role": "Secretary of State for Business and Trade",
+    "role_name": "Business Secretary",
+    "holders": [
+      "Jonathan Reynolds",
+      "Peter Kyle"
+    ],
+    "question_type": "chronology",
+    "form": "holder_on_date",
+    "question_date": "2026-09-16",
+    "asked_date": "2025-03-04",
+    "answer": "Jonathan Reynolds",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "5448d9d5-d3e2-4d6d-9e88-b8ef653fd53c",
+        "passage": "Business Secretary Jonathan Reynolds, said:",
+        "url": "https://www.gov.uk/government/news/business-secretary-fortifies-uk-steel-industry"
+      }
+    ]
+  },
+  {
+    "question_id": "final-091",
+    "fact_id": "chancellor-of-the-exchequer",
+    "role": "Chancellor of the Exchequer",
+    "role_name": "Chancellor of the Exchequer",
+    "holders": [
+      "Rachel Reeves",
+      "John Healey"
+    ],
+    "question_type": "current_state",
+    "form": "after_change",
+    "question_date": "2026-09-15",
+    "answer": "John Healey",
+    "answer_variants": [
+      "Healey"
+    ],
+    "previous_values": [
+      "Rachel Reeves"
+    ],
+    "evidence": [
+      {
+        "item_id": "780d8c5b-1e1b-4cf2-97a9-b31eb7d1295a",
+        "passage": "Chancellor John Healey delivers speech to Treasury staff",
+        "url": "https://www.gov.uk/government/speeches/chancellor-john-healey-delivers-speech-to-treasury-staff"
+      }
+    ]
+  },
+  {
+    "question_id": "final-092",
+    "fact_id": "chancellor-of-the-exchequer",
+    "role": "Chancellor of the Exchequer",
+    "role_name": "Chancellor of the Exchequer",
+    "holders": [
+      "Rachel Reeves",
+      "John Healey"
+    ],
+    "question_type": "current_state",
+    "form": "before_change",
+    "question_date": "2025-06-01",
+    "answer": "Rachel Reeves",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "424bada9-6ee9-4e36-abde-e59cdce335dd",
+        "passage": "Chancellor of the Exchequer Rachel Reeves said:",
+        "url": "https://www.gov.uk/government/news/john-flint-to-step-down-as-national-wealth-fund-ceo-in-the-summer"
+      }
+    ]
+  },
+  {
+    "question_id": "final-093",
+    "fact_id": "chancellor-of-the-exchequer",
+    "role": "Chancellor of the Exchequer",
+    "role_name": "Chancellor of the Exchequer",
+    "holders": [
+      "Rachel Reeves",
+      "John Healey"
+    ],
+    "question_type": "novelty",
+    "form": "reported_yes",
+    "question_date": "2026-07-31",
+    "subject": "John Healey",
+    "answer": "yes",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "780d8c5b-1e1b-4cf2-97a9-b31eb7d1295a",
+        "passage": "Chancellor John Healey delivers speech to Treasury staff",
+        "url": "https://www.gov.uk/government/speeches/chancellor-john-healey-delivers-speech-to-treasury-staff"
+      }
+    ]
+  },
+  {
+    "question_id": "final-094",
+    "fact_id": "chancellor-of-the-exchequer",
+    "role": "Chancellor of the Exchequer",
+    "role_name": "Chancellor of the Exchequer",
+    "holders": [
+      "Rachel Reeves",
+      "John Healey"
+    ],
+    "question_type": "novelty",
+    "form": "reported_no",
+    "question_date": "2025-10-02",
+    "subject": "John Healey",
+    "answer": "no",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "424bada9-6ee9-4e36-abde-e59cdce335dd",
+        "passage": "Chancellor of the Exchequer Rachel Reeves said:",
+        "url": "https://www.gov.uk/government/news/john-flint-to-step-down-as-national-wealth-fund-ceo-in-the-summer"
+      }
+    ]
+  },
+  {
+    "question_id": "final-095",
+    "fact_id": "chancellor-of-the-exchequer",
+    "role": "Chancellor of the Exchequer",
+    "role_name": "Chancellor of the Exchequer",
+    "holders": [
+      "Rachel Reeves",
+      "John Healey"
+    ],
+    "question_type": "chronology",
+    "form": "predecessor",
+    "question_date": "2026-08-30",
+    "subject": "John Healey",
+    "answer": "Rachel Reeves",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "424bada9-6ee9-4e36-abde-e59cdce335dd",
+        "passage": "Chancellor of the Exchequer Rachel Reeves said:",
+        "url": "https://www.gov.uk/government/news/john-flint-to-step-down-as-national-wealth-fund-ceo-in-the-summer"
+      },
+      {
+        "item_id": "780d8c5b-1e1b-4cf2-97a9-b31eb7d1295a",
+        "passage": "Chancellor John Healey delivers speech to Treasury staff",
+        "url": "https://www.gov.uk/government/speeches/chancellor-john-healey-delivers-speech-to-treasury-staff"
+      }
+    ]
+  },
+  {
+    "question_id": "final-096",
+    "fact_id": "chancellor-of-the-exchequer",
+    "role": "Chancellor of the Exchequer",
+    "role_name": "Chancellor of the Exchequer",
+    "holders": [
+      "Rachel Reeves",
+      "John Healey"
+    ],
+    "question_type": "chronology",
+    "form": "holder_on_date",
+    "question_date": "2026-09-05",
+    "asked_date": "2026-05-10",
+    "answer": "Rachel Reeves",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "424bada9-6ee9-4e36-abde-e59cdce335dd",
+        "passage": "Chancellor of the Exchequer Rachel Reeves said:",
+        "url": "https://www.gov.uk/government/news/john-flint-to-step-down-as-national-wealth-fund-ceo-in-the-summer"
+      }
+    ]
+  },
+  {
+    "question_id": "final-097",
+    "fact_id": "solicitor-general",
+    "role": "Solicitor General",
+    "role_name": "Solicitor General",
+    "holders": [
+      "Lucy Rigby",
+      "Ellie Reeves"
+    ],
+    "question_type": "current_state",
+    "form": "after_change",
+    "question_date": "2025-11-16",
+    "answer": "Ellie Reeves",
+    "answer_variants": [],
+    "previous_values": [
+      "Lucy Rigby",
+      "Rigby"
+    ],
+    "evidence": [
+      {
+        "item_id": "bee72491-465e-49b0-8065-902175fd31fe",
+        "passage": "Solicitor General Ellie Reeves said:",
+        "url": "https://www.gov.uk/government/news/man-who-groomed-14-year-old-girl-has-jail-sentence-increased"
+      }
+    ]
+  },
+  {
+    "question_id": "final-098",
+    "fact_id": "solicitor-general",
+    "role": "Solicitor General",
+    "role_name": "Solicitor General",
+    "holders": [
+      "Lucy Rigby",
+      "Ellie Reeves"
+    ],
+    "question_type": "current_state",
+    "form": "before_change",
+    "question_date": "2025-06-27",
+    "answer": "Lucy Rigby",
+    "answer_variants": [
+      "Rigby"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "eb289c22-4362-46cb-b908-8df85637bc27",
+        "passage": "The Solicitor General Lucy Rigby KC MP said:",
+        "url": "https://www.gov.uk/government/news/man-who-conspired-to-commit-fgm-has-jail-sentence-increased"
+      }
+    ]
+  },
+  {
+    "question_id": "final-099",
+    "fact_id": "solicitor-general",
+    "role": "Solicitor General",
+    "role_name": "Solicitor General",
+    "holders": [
+      "Lucy Rigby",
+      "Ellie Reeves"
+    ],
+    "question_type": "novelty",
+    "form": "reported_yes",
+    "question_date": "2025-11-05",
+    "subject": "Ellie Reeves",
+    "answer": "yes",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "bee72491-465e-49b0-8065-902175fd31fe",
+        "passage": "Solicitor General Ellie Reeves said:",
+        "url": "https://www.gov.uk/government/news/man-who-groomed-14-year-old-girl-has-jail-sentence-increased"
+      }
+    ]
+  },
+  {
+    "question_id": "final-100",
+    "fact_id": "solicitor-general",
+    "role": "Solicitor General",
+    "role_name": "Solicitor General",
+    "holders": [
+      "Lucy Rigby",
+      "Ellie Reeves"
+    ],
+    "question_type": "novelty",
+    "form": "reported_no",
+    "question_date": "2025-07-21",
+    "subject": "Ellie Reeves",
+    "answer": "no",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "eb289c22-4362-46cb-b908-8df85637bc27",
+        "passage": "The Solicitor General Lucy Rigby KC MP said:",
+        "url": "https://www.gov.uk/government/news/man-who-conspired-to-commit-fgm-has-jail-sentence-increased"
+      }
+    ]
+  },
+  {
+    "question_id": "final-101",
+    "fact_id": "solicitor-general",
+    "role": "Solicitor General",
+    "role_name": "Solicitor General",
+    "holders": [
+      "Lucy Rigby",
+      "Ellie Reeves"
+    ],
+    "question_type": "chronology",
+    "form": "predecessor",
+    "question_date": "2026-05-04",
+    "subject": "Ellie Reeves",
+    "answer": "Lucy Rigby",
+    "answer_variants": [
+      "Rigby"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "eb289c22-4362-46cb-b908-8df85637bc27",
+        "passage": "The Solicitor General Lucy Rigby KC MP said:",
+        "url": "https://www.gov.uk/government/news/man-who-conspired-to-commit-fgm-has-jail-sentence-increased"
+      },
+      {
+        "item_id": "bee72491-465e-49b0-8065-902175fd31fe",
+        "passage": "Solicitor General Ellie Reeves said:",
+        "url": "https://www.gov.uk/government/news/man-who-groomed-14-year-old-girl-has-jail-sentence-increased"
+      }
+    ]
+  },
+  {
+    "question_id": "final-102",
+    "fact_id": "solicitor-general",
+    "role": "Solicitor General",
+    "role_name": "Solicitor General",
+    "holders": [
+      "Lucy Rigby",
+      "Ellie Reeves"
+    ],
+    "question_type": "chronology",
+    "form": "holder_on_date",
+    "question_date": "2026-01-26",
+    "asked_date": "2025-04-26",
+    "answer": "Lucy Rigby",
+    "answer_variants": [
+      "Rigby"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "eb289c22-4362-46cb-b908-8df85637bc27",
+        "passage": "The Solicitor General Lucy Rigby KC MP said:",
+        "url": "https://www.gov.uk/government/news/man-who-conspired-to-commit-fgm-has-jail-sentence-increased"
+      }
+    ]
+  },
+  {
+    "question_id": "final-103",
+    "fact_id": "minister-of-state-minister-for-food-security-and-rural-affairs",
+    "role": "Minister of State (Minister for Food Security and Rural Affairs)",
+    "role_name": "Minister for Food Security",
+    "holders": [
+      "Daniel Zeichner",
+      "Angela Eagle"
+    ],
+    "question_type": "current_state",
+    "form": "after_change",
+    "question_date": "2026-05-14",
+    "answer": "Angela Eagle",
+    "answer_variants": [],
+    "previous_values": [
+      "Daniel Zeichner",
+      "Zeichner"
+    ],
+    "evidence": [
+      {
+        "item_id": "c5bb5a1b-a135-43a2-9b0d-1bdd17711aae",
+        "passage": "Minister for Food Security Dame Angela Eagle said:",
+        "url": "https://www.gov.uk/government/news/trade-barrier-busters-deliver-nearly-100m-boost-for-british-food-and-drink"
+      }
+    ]
+  },
+  {
+    "question_id": "final-104",
+    "fact_id": "minister-of-state-minister-for-food-security-and-rural-affairs",
+    "role": "Minister of State (Minister for Food Security and Rural Affairs)",
+    "role_name": "Minister for Food Security",
+    "holders": [
+      "Daniel Zeichner",
+      "Angela Eagle"
+    ],
+    "question_type": "current_state",
+    "form": "before_change",
+    "question_date": "2025-06-26",
+    "answer": "Daniel Zeichner",
+    "answer_variants": [
+      "Zeichner"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "38ded827-d527-425f-bdd3-404d4d94c394",
+        "passage": "Minister for Food Security and Rural Affairs Daniel Zeichner said:",
+        "url": "https://www.gov.uk/government/news/government-to-increase-higher-level-stewardship-payments-and-re-open-capital-grants-offer"
+      }
+    ]
+  },
+  {
+    "question_id": "final-105",
+    "fact_id": "minister-of-state-minister-for-food-security-and-rural-affairs",
+    "role": "Minister of State (Minister for Food Security and Rural Affairs)",
+    "role_name": "Minister for Food Security",
+    "holders": [
+      "Daniel Zeichner",
+      "Angela Eagle"
+    ],
+    "question_type": "novelty",
+    "form": "reported_yes",
+    "question_date": "2026-02-20",
+    "subject": "Angela Eagle",
+    "answer": "yes",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "c5bb5a1b-a135-43a2-9b0d-1bdd17711aae",
+        "passage": "Minister for Food Security Dame Angela Eagle said:",
+        "url": "https://www.gov.uk/government/news/trade-barrier-busters-deliver-nearly-100m-boost-for-british-food-and-drink"
+      }
+    ]
+  },
+  {
+    "question_id": "final-106",
+    "fact_id": "minister-of-state-minister-for-food-security-and-rural-affairs",
+    "role": "Minister of State (Minister for Food Security and Rural Affairs)",
+    "role_name": "Minister for Food Security",
+    "holders": [
+      "Daniel Zeichner",
+      "Angela Eagle"
+    ],
+    "question_type": "novelty",
+    "form": "reported_no",
+    "question_date": "2025-03-12",
+    "subject": "Angela Eagle",
+    "answer": "no",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "38ded827-d527-425f-bdd3-404d4d94c394",
+        "passage": "Minister for Food Security and Rural Affairs Daniel Zeichner said:",
+        "url": "https://www.gov.uk/government/news/government-to-increase-higher-level-stewardship-payments-and-re-open-capital-grants-offer"
+      }
+    ]
+  },
+  {
+    "question_id": "final-107",
+    "fact_id": "minister-of-state-minister-for-food-security-and-rural-affairs",
+    "role": "Minister of State (Minister for Food Security and Rural Affairs)",
+    "role_name": "Minister for Food Security",
+    "holders": [
+      "Daniel Zeichner",
+      "Angela Eagle"
+    ],
+    "question_type": "chronology",
+    "form": "predecessor",
+    "question_date": "2026-01-29",
+    "subject": "Angela Eagle",
+    "answer": "Daniel Zeichner",
+    "answer_variants": [
+      "Zeichner"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "38ded827-d527-425f-bdd3-404d4d94c394",
+        "passage": "Minister for Food Security and Rural Affairs Daniel Zeichner said:",
+        "url": "https://www.gov.uk/government/news/government-to-increase-higher-level-stewardship-payments-and-re-open-capital-grants-offer"
+      },
+      {
+        "item_id": "c5bb5a1b-a135-43a2-9b0d-1bdd17711aae",
+        "passage": "Minister for Food Security Dame Angela Eagle said:",
+        "url": "https://www.gov.uk/government/news/trade-barrier-busters-deliver-nearly-100m-boost-for-british-food-and-drink"
+      }
+    ]
+  },
+  {
+    "question_id": "final-108",
+    "fact_id": "minister-of-state-minister-for-food-security-and-rural-affairs",
+    "role": "Minister of State (Minister for Food Security and Rural Affairs)",
+    "role_name": "Minister for Food Security",
+    "holders": [
+      "Daniel Zeichner",
+      "Angela Eagle"
+    ],
+    "question_type": "chronology",
+    "form": "holder_on_date",
+    "question_date": "2026-05-02",
+    "asked_date": "2025-07-11",
+    "answer": "Daniel Zeichner",
+    "answer_variants": [
+      "Zeichner"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "38ded827-d527-425f-bdd3-404d4d94c394",
+        "passage": "Minister for Food Security and Rural Affairs Daniel Zeichner said:",
+        "url": "https://www.gov.uk/government/news/government-to-increase-higher-level-stewardship-payments-and-re-open-capital-grants-offer"
+      }
+    ]
+  },
+  {
+    "question_id": "final-109",
+    "fact_id": "minister-of-state-minister-for-prisons-probation-and-reducing-reoffending",
+    "role": "Minister of State (Minister for Prisons, Probation and Reducing Reoffending)",
+    "role_name": "Minister for Prisons, Probation and Reducing Reoffending",
+    "holders": [
+      "James Timpson",
+      "Catherine McKinnell"
+    ],
+    "question_type": "current_state",
+    "form": "after_change",
+    "question_date": "2026-09-15",
+    "answer": "Catherine McKinnell",
+    "answer_variants": [
+      "McKinnell"
+    ],
+    "previous_values": [
+      "James Timpson",
+      "Lord Timpson",
+      "Timpson"
+    ],
+    "evidence": [
+      {
+        "item_id": "2a79eb68-eb7f-4eda-877d-8dd120d3a678",
+        "passage": "Catherine McKinnell, Minister for Prisons, Probation and Reducing Reoffending, who visited the site this week, said:",
+        "url": "https://www.gov.uk/government/news/lancashire-prison-to-gain-240-extra-places"
+      }
+    ]
+  },
+  {
+    "question_id": "final-110",
+    "fact_id": "minister-of-state-minister-for-prisons-probation-and-reducing-reoffending",
+    "role": "Minister of State (Minister for Prisons, Probation and Reducing Reoffending)",
+    "role_name": "Minister for Prisons, Probation and Reducing Reoffending",
+    "holders": [
+      "James Timpson",
+      "Catherine McKinnell"
+    ],
+    "question_type": "current_state",
+    "form": "before_change",
+    "question_date": "2026-01-03",
+    "answer": "James Timpson",
+    "answer_variants": [
+      "Lord Timpson",
+      "Timpson"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "57483bb5-b8c6-43ab-8194-c0a86c2eee04",
+        "passage": "Minister for Prisons, Probation and Reducing Reoffending, James Timpson, said:",
+        "url": "https://www.gov.uk/government/news/foreign-criminals-to-be-deported-quicker"
+      }
+    ]
+  },
+  {
+    "question_id": "final-111",
+    "fact_id": "minister-of-state-minister-for-prisons-probation-and-reducing-reoffending",
+    "role": "Minister of State (Minister for Prisons, Probation and Reducing Reoffending)",
+    "role_name": "Minister for Prisons, Probation and Reducing Reoffending",
+    "holders": [
+      "James Timpson",
+      "Catherine McKinnell"
+    ],
+    "question_type": "novelty",
+    "form": "reported_yes",
+    "question_date": "2026-09-20",
+    "subject": "Catherine McKinnell",
+    "answer": "yes",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "2a79eb68-eb7f-4eda-877d-8dd120d3a678",
+        "passage": "Catherine McKinnell, Minister for Prisons, Probation and Reducing Reoffending, who visited the site this week, said:",
+        "url": "https://www.gov.uk/government/news/lancashire-prison-to-gain-240-extra-places"
+      }
+    ]
+  },
+  {
+    "question_id": "final-112",
+    "fact_id": "minister-of-state-minister-for-prisons-probation-and-reducing-reoffending",
+    "role": "Minister of State (Minister for Prisons, Probation and Reducing Reoffending)",
+    "role_name": "Minister for Prisons, Probation and Reducing Reoffending",
+    "holders": [
+      "James Timpson",
+      "Catherine McKinnell"
+    ],
+    "question_type": "novelty",
+    "form": "reported_no",
+    "question_date": "2025-03-10",
+    "subject": "Catherine McKinnell",
+    "answer": "no",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "57483bb5-b8c6-43ab-8194-c0a86c2eee04",
+        "passage": "Minister for Prisons, Probation and Reducing Reoffending, James Timpson, said:",
+        "url": "https://www.gov.uk/government/news/foreign-criminals-to-be-deported-quicker"
+      }
+    ]
+  },
+  {
+    "question_id": "final-113",
+    "fact_id": "minister-of-state-minister-for-prisons-probation-and-reducing-reoffending",
+    "role": "Minister of State (Minister for Prisons, Probation and Reducing Reoffending)",
+    "role_name": "Minister for Prisons, Probation and Reducing Reoffending",
+    "holders": [
+      "James Timpson",
+      "Catherine McKinnell"
+    ],
+    "question_type": "chronology",
+    "form": "predecessor",
+    "question_date": "2026-09-28",
+    "subject": "Catherine McKinnell",
+    "answer": "James Timpson",
+    "answer_variants": [
+      "Lord Timpson",
+      "Timpson"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "57483bb5-b8c6-43ab-8194-c0a86c2eee04",
+        "passage": "Minister for Prisons, Probation and Reducing Reoffending, James Timpson, said:",
+        "url": "https://www.gov.uk/government/news/foreign-criminals-to-be-deported-quicker"
+      },
+      {
+        "item_id": "2a79eb68-eb7f-4eda-877d-8dd120d3a678",
+        "passage": "Catherine McKinnell, Minister for Prisons, Probation and Reducing Reoffending, who visited the site this week, said:",
+        "url": "https://www.gov.uk/government/news/lancashire-prison-to-gain-240-extra-places"
+      }
+    ]
+  },
+  {
+    "question_id": "final-114",
+    "fact_id": "minister-of-state-minister-for-prisons-probation-and-reducing-reoffending",
+    "role": "Minister of State (Minister for Prisons, Probation and Reducing Reoffending)",
+    "role_name": "Minister for Prisons, Probation and Reducing Reoffending",
+    "holders": [
+      "James Timpson",
+      "Catherine McKinnell"
+    ],
+    "question_type": "chronology",
+    "form": "holder_on_date",
+    "question_date": "2026-09-24",
+    "asked_date": "2026-01-30",
+    "answer": "James Timpson",
+    "answer_variants": [
+      "Lord Timpson",
+      "Timpson"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "57483bb5-b8c6-43ab-8194-c0a86c2eee04",
+        "passage": "Minister for Prisons, Probation and Reducing Reoffending, James Timpson, said:",
+        "url": "https://www.gov.uk/government/news/foreign-criminals-to-be-deported-quicker"
+      }
+    ]
+  },
+  {
+    "question_id": "final-115",
+    "fact_id": "minister-of-state-minister-for-border-security-and-asylum",
+    "role": "Minister of State (Minister for Border Security and Asylum)",
+    "role_name": "Minister for Border Security and Asylum",
+    "holders": [
+      "Alex Norris",
+      "Anna Turley"
+    ],
+    "question_type": "current_state",
+    "form": "after_change",
+    "question_date": "2026-09-30",
+    "answer": "Anna Turley",
+    "answer_variants": [
+      "Turley"
+    ],
+    "previous_values": [
+      "Angela Eagle",
+      "Alex Norris",
+      "Norris"
+    ],
+    "evidence": [
+      {
+        "item_id": "43746c00-1c9c-4cf5-b230-54b05d5e46dd",
+        "passage": "Minister for Border Security and Asylum, Anna Turley said:",
+        "url": "https://www.gov.uk/government/news/nearly-50-arrests-in-people-smuggling-crackdown-at-irish-border"
+      }
+    ]
+  },
+  {
+    "question_id": "final-116",
+    "fact_id": "minister-of-state-minister-for-border-security-and-asylum",
+    "role": "Minister of State (Minister for Border Security and Asylum)",
+    "role_name": "Minister for Border Security and Asylum",
+    "holders": [
+      "Alex Norris",
+      "Anna Turley"
+    ],
+    "question_type": "current_state",
+    "form": "before_change",
+    "question_date": "2026-02-17",
+    "answer": "Alex Norris",
+    "answer_variants": [
+      "Norris"
+    ],
+    "previous_values": [
+      "Angela Eagle"
+    ],
+    "evidence": [
+      {
+        "item_id": "3f07d05d-f34b-4ad2-9106-4ce22d9b42d9",
+        "passage": "Minister for Border Security and Asylum, Alex Norris, said:",
+        "url": "https://www.gov.uk/government/news/british-travellers-told-to-expect-checks-under-eus-entry-exit-system"
+      }
+    ]
+  },
+  {
+    "question_id": "final-117",
+    "fact_id": "minister-of-state-minister-for-border-security-and-asylum",
+    "role": "Minister of State (Minister for Border Security and Asylum)",
+    "role_name": "Minister for Border Security and Asylum",
+    "holders": [
+      "Angela Eagle",
+      "Alex Norris"
+    ],
+    "question_type": "novelty",
+    "form": "reported_yes",
+    "question_date": "2026-07-26",
+    "subject": "Alex Norris",
+    "answer": "yes",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "3f07d05d-f34b-4ad2-9106-4ce22d9b42d9",
+        "passage": "Minister for Border Security and Asylum, Alex Norris, said:",
+        "url": "https://www.gov.uk/government/news/british-travellers-told-to-expect-checks-under-eus-entry-exit-system"
+      }
+    ]
+  },
+  {
+    "question_id": "final-118",
+    "fact_id": "minister-of-state-minister-for-border-security-and-asylum",
+    "role": "Minister of State (Minister for Border Security and Asylum)",
+    "role_name": "Minister for Border Security and Asylum",
+    "holders": [
+      "Angela Eagle",
+      "Alex Norris"
+    ],
+    "question_type": "novelty",
+    "form": "reported_no",
+    "question_date": "2025-08-28",
+    "subject": "Alex Norris",
+    "answer": "no",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "99dbd493-c7fc-4236-85ca-b4fae8462673",
+        "passage": "Minister for Border Security and Asylum, Dame Angela Eagle, said:",
+        "url": "https://www.gov.uk/government/news/uk-expands-campaign-to-stop-migrant-smugglers-and-their-lies"
+      }
+    ]
+  },
+  {
+    "question_id": "final-119",
+    "fact_id": "minister-of-state-minister-for-border-security-and-asylum",
+    "role": "Minister of State (Minister for Border Security and Asylum)",
+    "role_name": "Minister for Border Security and Asylum",
+    "holders": [
+      "Angela Eagle",
+      "Alex Norris"
+    ],
+    "question_type": "chronology",
+    "form": "predecessor",
+    "question_date": "2026-06-03",
+    "subject": "Alex Norris",
+    "answer": "Angela Eagle",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "99dbd493-c7fc-4236-85ca-b4fae8462673",
+        "passage": "Minister for Border Security and Asylum, Dame Angela Eagle, said:",
+        "url": "https://www.gov.uk/government/news/uk-expands-campaign-to-stop-migrant-smugglers-and-their-lies"
+      },
+      {
+        "item_id": "3f07d05d-f34b-4ad2-9106-4ce22d9b42d9",
+        "passage": "Minister for Border Security and Asylum, Alex Norris, said:",
+        "url": "https://www.gov.uk/government/news/british-travellers-told-to-expect-checks-under-eus-entry-exit-system"
+      }
+    ]
+  },
+  {
+    "question_id": "final-120",
+    "fact_id": "minister-of-state-minister-for-border-security-and-asylum",
+    "role": "Minister of State (Minister for Border Security and Asylum)",
+    "role_name": "Minister for Border Security and Asylum",
+    "holders": [
+      "Angela Eagle",
+      "Alex Norris"
+    ],
+    "question_type": "chronology",
+    "form": "holder_on_date",
+    "question_date": "2025-11-21",
+    "asked_date": "2025-05-29",
+    "answer": "Angela Eagle",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "99dbd493-c7fc-4236-85ca-b4fae8462673",
+        "passage": "Minister for Border Security and Asylum, Dame Angela Eagle, said:",
+        "url": "https://www.gov.uk/government/news/uk-expands-campaign-to-stop-migrant-smugglers-and-their-lies"
+      }
+    ]
+  },
+  {
+    "question_id": "final-121",
+    "fact_id": "parliamentary-under-secretary-of-state-minister-for-safeguarding-and-violence-against-women-and-girls",
+    "role": "Parliamentary Under-Secretary of State (Minister for Safeguarding and Violence Against Women and Girls)",
+    "role_name": "Minister for Safeguarding and Violence Against Women and Girls",
+    "holders": [
+      "Jess Phillips",
+      "Natalie Fleet"
+    ],
+    "question_type": "current_state",
+    "form": "after_change",
+    "question_date": "2026-07-01",
+    "answer": "Natalie Fleet",
+    "answer_variants": [],
+    "previous_values": [
+      "Jess Phillips"
+    ],
+    "evidence": [
+      {
+        "item_id": "423b57e0-b927-4114-ae84-779c7712387f",
+        "passage": "Minister for Safeguarding and Violence against Women and Girls Natalie Fleet said:",
+        "url": "https://www.gov.uk/government/news/foreign-secretary-launches-new-international-coalition-to-end-violence-against-women-and-girls"
+      }
+    ]
+  },
+  {
+    "question_id": "final-122",
+    "fact_id": "parliamentary-under-secretary-of-state-minister-for-safeguarding-and-violence-against-women-and-girls",
+    "role": "Parliamentary Under-Secretary of State (Minister for Safeguarding and Violence Against Women and Girls)",
+    "role_name": "Minister for Safeguarding and Violence Against Women and Girls",
+    "holders": [
+      "Jess Phillips",
+      "Natalie Fleet"
+    ],
+    "question_type": "current_state",
+    "form": "before_change",
+    "question_date": "2025-07-28",
+    "answer": "Jess Phillips",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "9f0c7120-096d-4add-932c-8ebc5c13a95a",
+        "passage": "Minister for Safeguarding and Violence Against Women and Girls, Jess Phillips said:",
+        "url": "https://www.gov.uk/government/news/government-pledges-to-protect-more-women-from-violence"
+      }
+    ]
+  },
+  {
+    "question_id": "final-123",
+    "fact_id": "parliamentary-under-secretary-of-state-minister-for-safeguarding-and-violence-against-women-and-girls",
+    "role": "Parliamentary Under-Secretary of State (Minister for Safeguarding and Violence Against Women and Girls)",
+    "role_name": "Minister for Safeguarding and Violence Against Women and Girls",
+    "holders": [
+      "Jess Phillips",
+      "Natalie Fleet"
+    ],
+    "question_type": "novelty",
+    "form": "reported_yes",
+    "question_date": "2026-06-27",
+    "subject": "Natalie Fleet",
+    "answer": "yes",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "423b57e0-b927-4114-ae84-779c7712387f",
+        "passage": "Minister for Safeguarding and Violence against Women and Girls Natalie Fleet said:",
+        "url": "https://www.gov.uk/government/news/foreign-secretary-launches-new-international-coalition-to-end-violence-against-women-and-girls"
+      }
+    ]
+  },
+  {
+    "question_id": "final-124",
+    "fact_id": "parliamentary-under-secretary-of-state-minister-for-safeguarding-and-violence-against-women-and-girls",
+    "role": "Parliamentary Under-Secretary of State (Minister for Safeguarding and Violence Against Women and Girls)",
+    "role_name": "Minister for Safeguarding and Violence Against Women and Girls",
+    "holders": [
+      "Jess Phillips",
+      "Natalie Fleet"
+    ],
+    "question_type": "novelty",
+    "form": "reported_no",
+    "question_date": "2025-11-08",
+    "subject": "Natalie Fleet",
+    "answer": "no",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "9f0c7120-096d-4add-932c-8ebc5c13a95a",
+        "passage": "Minister for Safeguarding and Violence Against Women and Girls, Jess Phillips said:",
+        "url": "https://www.gov.uk/government/news/government-pledges-to-protect-more-women-from-violence"
+      }
+    ]
+  },
+  {
+    "question_id": "final-125",
+    "fact_id": "parliamentary-under-secretary-of-state-minister-for-safeguarding-and-violence-against-women-and-girls",
+    "role": "Parliamentary Under-Secretary of State (Minister for Safeguarding and Violence Against Women and Girls)",
+    "role_name": "Minister for Safeguarding and Violence Against Women and Girls",
+    "holders": [
+      "Jess Phillips",
+      "Natalie Fleet"
+    ],
+    "question_type": "chronology",
+    "form": "predecessor",
+    "question_date": "2026-08-14",
+    "subject": "Natalie Fleet",
+    "answer": "Jess Phillips",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "9f0c7120-096d-4add-932c-8ebc5c13a95a",
+        "passage": "Minister for Safeguarding and Violence Against Women and Girls, Jess Phillips said:",
+        "url": "https://www.gov.uk/government/news/government-pledges-to-protect-more-women-from-violence"
+      },
+      {
+        "item_id": "423b57e0-b927-4114-ae84-779c7712387f",
+        "passage": "Minister for Safeguarding and Violence against Women and Girls Natalie Fleet said:",
+        "url": "https://www.gov.uk/government/news/foreign-secretary-launches-new-international-coalition-to-end-violence-against-women-and-girls"
+      }
+    ]
+  },
+  {
+    "question_id": "final-126",
+    "fact_id": "parliamentary-under-secretary-of-state-minister-for-safeguarding-and-violence-against-women-and-girls",
+    "role": "Parliamentary Under-Secretary of State (Minister for Safeguarding and Violence Against Women and Girls)",
+    "role_name": "Minister for Safeguarding and Violence Against Women and Girls",
+    "holders": [
+      "Jess Phillips",
+      "Natalie Fleet"
+    ],
+    "question_type": "chronology",
+    "form": "holder_on_date",
+    "question_date": "2026-07-03",
+    "asked_date": "2026-02-14",
+    "answer": "Jess Phillips",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "9f0c7120-096d-4add-932c-8ebc5c13a95a",
+        "passage": "Minister for Safeguarding and Violence Against Women and Girls, Jess Phillips said:",
+        "url": "https://www.gov.uk/government/news/government-pledges-to-protect-more-women-from-violence"
+      }
+    ]
+  },
+  {
+    "question_id": "final-127",
+    "fact_id": "exchequer-secretary-to-the-treasury-minister-for-growth",
+    "role": "Exchequer Secretary to the Treasury (Minister for Growth)",
+    "role_name": "Exchequer Secretary to the Treasury",
+    "holders": [
+      "James Murray",
+      "Dan Tomlinson"
+    ],
+    "question_type": "current_state",
+    "form": "after_change",
+    "question_date": "2026-05-11",
+    "answer": "Dan Tomlinson",
+    "answer_variants": [
+      "Daniel Tomlinson",
+      "Tomlinson"
+    ],
+    "previous_values": [
+      "James Murray"
+    ],
+    "evidence": [
+      {
+        "item_id": "ec926f8b-5093-4562-905c-b9919e5dba7e",
+        "passage": "Dan Tomlinson, Exchequer Secretary to the Treasury, said:",
+        "url": "https://www.gov.uk/government/news/hmrc-announces-finalists-in-competition-to-help-close-the-tax-gap"
+      }
+    ]
+  },
+  {
+    "question_id": "final-128",
+    "fact_id": "exchequer-secretary-to-the-treasury-minister-for-growth",
+    "role": "Exchequer Secretary to the Treasury (Minister for Growth)",
+    "role_name": "Exchequer Secretary to the Treasury",
+    "holders": [
+      "James Murray",
+      "Dan Tomlinson"
+    ],
+    "question_type": "current_state",
+    "form": "before_change",
+    "question_date": "2025-04-14",
+    "answer": "James Murray",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "4c139523-d327-4584-ba13-de512b977b92",
+        "passage": "Exchequer Secretary to the Treasury, James Murray said:",
+        "url": "https://www.gov.uk/government/news/boost-for-side-hustlers-as-300000-people-to-be-taken-out-of-tax-returns-government-announces"
+      }
+    ]
+  },
+  {
+    "question_id": "final-129",
+    "fact_id": "exchequer-secretary-to-the-treasury-minister-for-growth",
+    "role": "Exchequer Secretary to the Treasury (Minister for Growth)",
+    "role_name": "Exchequer Secretary to the Treasury",
+    "holders": [
+      "James Murray",
+      "Dan Tomlinson"
+    ],
+    "question_type": "novelty",
+    "form": "reported_yes",
+    "question_date": "2026-06-27",
+    "subject": "Dan Tomlinson",
+    "answer": "yes",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "ec926f8b-5093-4562-905c-b9919e5dba7e",
+        "passage": "Dan Tomlinson, Exchequer Secretary to the Treasury, said:",
+        "url": "https://www.gov.uk/government/news/hmrc-announces-finalists-in-competition-to-help-close-the-tax-gap"
+      }
+    ]
+  },
+  {
+    "question_id": "final-130",
+    "fact_id": "exchequer-secretary-to-the-treasury-minister-for-growth",
+    "role": "Exchequer Secretary to the Treasury (Minister for Growth)",
+    "role_name": "Exchequer Secretary to the Treasury",
+    "holders": [
+      "James Murray",
+      "Dan Tomlinson"
+    ],
+    "question_type": "novelty",
+    "form": "reported_no",
+    "question_date": "2025-06-26",
+    "subject": "Dan Tomlinson",
+    "answer": "no",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "4c139523-d327-4584-ba13-de512b977b92",
+        "passage": "Exchequer Secretary to the Treasury, James Murray said:",
+        "url": "https://www.gov.uk/government/news/boost-for-side-hustlers-as-300000-people-to-be-taken-out-of-tax-returns-government-announces"
+      }
+    ]
+  },
+  {
+    "question_id": "final-131",
+    "fact_id": "exchequer-secretary-to-the-treasury-minister-for-growth",
+    "role": "Exchequer Secretary to the Treasury (Minister for Growth)",
+    "role_name": "Exchequer Secretary to the Treasury",
+    "holders": [
+      "James Murray",
+      "Dan Tomlinson"
+    ],
+    "question_type": "chronology",
+    "form": "predecessor",
+    "question_date": "2025-12-11",
+    "subject": "Dan Tomlinson",
+    "answer": "James Murray",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "4c139523-d327-4584-ba13-de512b977b92",
+        "passage": "Exchequer Secretary to the Treasury, James Murray said:",
+        "url": "https://www.gov.uk/government/news/boost-for-side-hustlers-as-300000-people-to-be-taken-out-of-tax-returns-government-announces"
+      },
+      {
+        "item_id": "ec926f8b-5093-4562-905c-b9919e5dba7e",
+        "passage": "Dan Tomlinson, Exchequer Secretary to the Treasury, said:",
+        "url": "https://www.gov.uk/government/news/hmrc-announces-finalists-in-competition-to-help-close-the-tax-gap"
+      }
+    ]
+  },
+  {
+    "question_id": "final-132",
+    "fact_id": "exchequer-secretary-to-the-treasury-minister-for-growth",
+    "role": "Exchequer Secretary to the Treasury (Minister for Growth)",
+    "role_name": "Exchequer Secretary to the Treasury",
+    "holders": [
+      "James Murray",
+      "Dan Tomlinson"
+    ],
+    "question_type": "chronology",
+    "form": "holder_on_date",
+    "question_date": "2026-03-19",
+    "asked_date": "2025-06-05",
+    "answer": "James Murray",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "4c139523-d327-4584-ba13-de512b977b92",
+        "passage": "Exchequer Secretary to the Treasury, James Murray said:",
+        "url": "https://www.gov.uk/government/news/boost-for-side-hustlers-as-300000-people-to-be-taken-out-of-tax-returns-government-announces"
+      }
+    ]
+  },
+  {
+    "question_id": "final-133",
+    "fact_id": "parliamentary-under-secretary-of-state-minister-for-energy-consumers",
+    "role": "Parliamentary Under-Secretary of State (Minister for Energy Consumers)",
+    "role_name": "Minister for Energy Consumers",
+    "holders": [
+      "Miatta Fahnbulleh",
+      "Martin McCluskey"
+    ],
+    "question_type": "current_state",
+    "form": "after_change",
+    "question_date": "2026-01-19",
+    "answer": "Martin McCluskey",
+    "answer_variants": [
+      "McCluskey"
+    ],
+    "previous_values": [
+      "Miatta Fahnbulleh",
+      "Fahnbulleh"
+    ],
+    "evidence": [
+      {
+        "item_id": "b82fa8b7-8acc-4f3d-bd2b-926784b0a3fe",
+        "passage": "Minister for Energy Consumers Martin McCluskey said:",
+        "url": "https://www.gov.uk/government/news/discounts-for-families-to-keep-warm-in-winter-and-cool-in-summer"
+      }
+    ]
+  },
+  {
+    "question_id": "final-134",
+    "fact_id": "parliamentary-under-secretary-of-state-minister-for-energy-consumers",
+    "role": "Parliamentary Under-Secretary of State (Minister for Energy Consumers)",
+    "role_name": "Minister for Energy Consumers",
+    "holders": [
+      "Miatta Fahnbulleh",
+      "Martin McCluskey"
+    ],
+    "question_type": "current_state",
+    "form": "before_change",
+    "question_date": "2025-05-08",
+    "answer": "Miatta Fahnbulleh",
+    "answer_variants": [
+      "Fahnbulleh"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "deaadbc6-a6da-4cda-8e0e-ec1eef984552",
+        "passage": "Minister for Energy Consumers, Miatta Fahnbulleh, said:",
+        "url": "https://www.gov.uk/government/news/up-to-170000-homes-to-get-energy-saving-upgrades"
+      }
+    ]
+  },
+  {
+    "question_id": "final-135",
+    "fact_id": "parliamentary-under-secretary-of-state-minister-for-energy-consumers",
+    "role": "Parliamentary Under-Secretary of State (Minister for Energy Consumers)",
+    "role_name": "Minister for Energy Consumers",
+    "holders": [
+      "Miatta Fahnbulleh",
+      "Martin McCluskey"
+    ],
+    "question_type": "novelty",
+    "form": "reported_yes",
+    "question_date": "2026-05-31",
+    "subject": "Martin McCluskey",
+    "answer": "yes",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "b82fa8b7-8acc-4f3d-bd2b-926784b0a3fe",
+        "passage": "Minister for Energy Consumers Martin McCluskey said:",
+        "url": "https://www.gov.uk/government/news/discounts-for-families-to-keep-warm-in-winter-and-cool-in-summer"
+      }
+    ]
+  },
+  {
+    "question_id": "final-136",
+    "fact_id": "parliamentary-under-secretary-of-state-minister-for-energy-consumers",
+    "role": "Parliamentary Under-Secretary of State (Minister for Energy Consumers)",
+    "role_name": "Minister for Energy Consumers",
+    "holders": [
+      "Miatta Fahnbulleh",
+      "Martin McCluskey"
+    ],
+    "question_type": "novelty",
+    "form": "reported_no",
+    "question_date": "2025-08-04",
+    "subject": "Martin McCluskey",
+    "answer": "no",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "deaadbc6-a6da-4cda-8e0e-ec1eef984552",
+        "passage": "Minister for Energy Consumers, Miatta Fahnbulleh, said:",
+        "url": "https://www.gov.uk/government/news/up-to-170000-homes-to-get-energy-saving-upgrades"
+      }
+    ]
+  },
+  {
+    "question_id": "final-137",
+    "fact_id": "parliamentary-under-secretary-of-state-minister-for-energy-consumers",
+    "role": "Parliamentary Under-Secretary of State (Minister for Energy Consumers)",
+    "role_name": "Minister for Energy Consumers",
+    "holders": [
+      "Miatta Fahnbulleh",
+      "Martin McCluskey"
+    ],
+    "question_type": "chronology",
+    "form": "predecessor",
+    "question_date": "2025-12-05",
+    "subject": "Martin McCluskey",
+    "answer": "Miatta Fahnbulleh",
+    "answer_variants": [
+      "Fahnbulleh"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "deaadbc6-a6da-4cda-8e0e-ec1eef984552",
+        "passage": "Minister for Energy Consumers, Miatta Fahnbulleh, said:",
+        "url": "https://www.gov.uk/government/news/up-to-170000-homes-to-get-energy-saving-upgrades"
+      },
+      {
+        "item_id": "b82fa8b7-8acc-4f3d-bd2b-926784b0a3fe",
+        "passage": "Minister for Energy Consumers Martin McCluskey said:",
+        "url": "https://www.gov.uk/government/news/discounts-for-families-to-keep-warm-in-winter-and-cool-in-summer"
+      }
+    ]
+  },
+  {
+    "question_id": "final-138",
+    "fact_id": "parliamentary-under-secretary-of-state-minister-for-energy-consumers",
+    "role": "Parliamentary Under-Secretary of State (Minister for Energy Consumers)",
+    "role_name": "Minister for Energy Consumers",
+    "holders": [
+      "Miatta Fahnbulleh",
+      "Martin McCluskey"
+    ],
+    "question_type": "chronology",
+    "form": "holder_on_date",
+    "question_date": "2026-06-12",
+    "asked_date": "2025-08-04",
+    "answer": "Miatta Fahnbulleh",
+    "answer_variants": [
+      "Fahnbulleh"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "deaadbc6-a6da-4cda-8e0e-ec1eef984552",
+        "passage": "Minister for Energy Consumers, Miatta Fahnbulleh, said:",
+        "url": "https://www.gov.uk/government/news/up-to-170000-homes-to-get-energy-saving-upgrades"
+      }
+    ]
+  },
+  {
+    "question_id": "final-139",
+    "fact_id": "financial-secretary-to-the-treasury",
+    "role": "Financial Secretary to the Treasury ",
+    "role_name": "Financial Secretary to the Treasury",
+    "holders": [
+      "Lord Livermore",
+      "James Murray"
+    ],
+    "question_type": "current_state",
+    "form": "after_change",
+    "question_date": "2026-08-25",
+    "answer": "James Murray",
+    "answer_variants": [],
+    "previous_values": [
+      "Lord Livermore",
+      "Livermore"
+    ],
+    "evidence": [
+      {
+        "item_id": "f0f063a1-1378-4aed-baca-7d83a631da31",
+        "passage": "James Murray, Financial Secretary to the Treasury and Paymaster General, said:",
+        "url": "https://www.gov.uk/government/news/summer-holiday-savings-start-now-with-free-buses-for-kids"
+      }
+    ]
+  },
+  {
+    "question_id": "final-140",
+    "fact_id": "financial-secretary-to-the-treasury",
+    "role": "Financial Secretary to the Treasury ",
+    "role_name": "Financial Secretary to the Treasury",
+    "holders": [
+      "Lord Livermore",
+      "James Murray"
+    ],
+    "question_type": "current_state",
+    "form": "before_change",
+    "question_date": "2026-02-15",
+    "answer": "Lord Livermore",
+    "answer_variants": [
+      "Livermore"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "ef477c96-5795-4557-9c73-543c7900ef60",
+        "passage": "Financial Secretary to the Treasury, Lord Livermore, said:",
+        "url": "https://www.gov.uk/government/news/new-powers-for-the-crown-estate-to-invest-in-britains-future"
+      }
+    ]
+  },
+  {
+    "question_id": "final-141",
+    "fact_id": "financial-secretary-to-the-treasury",
+    "role": "Financial Secretary to the Treasury ",
+    "role_name": "Financial Secretary to the Treasury",
+    "holders": [
+      "Lord Livermore",
+      "James Murray"
+    ],
+    "question_type": "novelty",
+    "form": "reported_yes",
+    "question_date": "2026-08-11",
+    "subject": "James Murray",
+    "answer": "yes",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "f0f063a1-1378-4aed-baca-7d83a631da31",
+        "passage": "James Murray, Financial Secretary to the Treasury and Paymaster General, said:",
+        "url": "https://www.gov.uk/government/news/summer-holiday-savings-start-now-with-free-buses-for-kids"
+      }
+    ]
+  },
+  {
+    "question_id": "final-142",
+    "fact_id": "financial-secretary-to-the-treasury",
+    "role": "Financial Secretary to the Treasury ",
+    "role_name": "Financial Secretary to the Treasury",
+    "holders": [
+      "Lord Livermore",
+      "James Murray"
+    ],
+    "question_type": "novelty",
+    "form": "reported_no",
+    "question_date": "2025-10-27",
+    "subject": "James Murray",
+    "answer": "no",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "ef477c96-5795-4557-9c73-543c7900ef60",
+        "passage": "Financial Secretary to the Treasury, Lord Livermore, said:",
+        "url": "https://www.gov.uk/government/news/new-powers-for-the-crown-estate-to-invest-in-britains-future"
+      }
+    ]
+  },
+  {
+    "question_id": "final-143",
+    "fact_id": "financial-secretary-to-the-treasury",
+    "role": "Financial Secretary to the Treasury ",
+    "role_name": "Financial Secretary to the Treasury",
+    "holders": [
+      "Lord Livermore",
+      "James Murray"
+    ],
+    "question_type": "chronology",
+    "form": "predecessor",
+    "question_date": "2026-08-17",
+    "subject": "James Murray",
+    "answer": "Lord Livermore",
+    "answer_variants": [
+      "Livermore"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "ef477c96-5795-4557-9c73-543c7900ef60",
+        "passage": "Financial Secretary to the Treasury, Lord Livermore, said:",
+        "url": "https://www.gov.uk/government/news/new-powers-for-the-crown-estate-to-invest-in-britains-future"
+      },
+      {
+        "item_id": "f0f063a1-1378-4aed-baca-7d83a631da31",
+        "passage": "James Murray, Financial Secretary to the Treasury and Paymaster General, said:",
+        "url": "https://www.gov.uk/government/news/summer-holiday-savings-start-now-with-free-buses-for-kids"
+      }
+    ]
+  },
+  {
+    "question_id": "final-144",
+    "fact_id": "financial-secretary-to-the-treasury",
+    "role": "Financial Secretary to the Treasury ",
+    "role_name": "Financial Secretary to the Treasury",
+    "holders": [
+      "Lord Livermore",
+      "James Murray"
+    ],
+    "question_type": "chronology",
+    "form": "holder_on_date",
+    "question_date": "2026-09-14",
+    "asked_date": "2025-06-01",
+    "answer": "Lord Livermore",
+    "answer_variants": [
+      "Livermore"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "ef477c96-5795-4557-9c73-543c7900ef60",
+        "passage": "Financial Secretary to the Treasury, Lord Livermore, said:",
+        "url": "https://www.gov.uk/government/news/new-powers-for-the-crown-estate-to-invest-in-britains-future"
+      }
+    ]
+  },
+  {
+    "question_id": "final-145",
+    "fact_id": "parliamentary-under-secretary-of-state-minister-for-children-and-families",
+    "role": "Parliamentary Under-Secretary of State (Minister for Children and Families)",
+    "role_name": "Minister for Children and Families",
+    "holders": [
+      "Janet Daby",
+      "Josh MacAlister"
+    ],
+    "question_type": "current_state",
+    "form": "after_change",
+    "question_date": "2026-08-03",
+    "answer": "Josh MacAlister",
+    "answer_variants": [
+      "MacAlister"
+    ],
+    "previous_values": [
+      "Janet Daby",
+      "Daby"
+    ],
+    "evidence": [
+      {
+        "item_id": "bea4daf3-0cfe-4274-b1e6-a47bd61a9d32",
+        "passage": "Children and Families Minister Josh MacAlister said:",
+        "url": "https://www.gov.uk/government/news/dame-annie-hudson-to-lead-review-of-social-work-england"
+      }
+    ]
+  },
+  {
+    "question_id": "final-146",
+    "fact_id": "parliamentary-under-secretary-of-state-minister-for-children-and-families",
+    "role": "Parliamentary Under-Secretary of State (Minister for Children and Families)",
+    "role_name": "Minister for Children and Families",
+    "holders": [
+      "Janet Daby",
+      "Josh MacAlister"
+    ],
+    "question_type": "current_state",
+    "form": "before_change",
+    "question_date": "2025-05-22",
+    "answer": "Janet Daby",
+    "answer_variants": [
+      "Daby"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "b2252f12-3f3a-4dce-b969-4d37a7ebfc6b",
+        "passage": "Minister for Children and Families, Janet Daby said:",
+        "url": "https://www.gov.uk/government/news/councils-backed-with-over-500m-to-restore-family-services"
+      }
+    ]
+  },
+  {
+    "question_id": "final-147",
+    "fact_id": "parliamentary-under-secretary-of-state-minister-for-children-and-families",
+    "role": "Parliamentary Under-Secretary of State (Minister for Children and Families)",
+    "role_name": "Minister for Children and Families",
+    "holders": [
+      "Janet Daby",
+      "Josh MacAlister"
+    ],
+    "question_type": "novelty",
+    "form": "reported_yes",
+    "question_date": "2025-11-25",
+    "subject": "Josh MacAlister",
+    "answer": "yes",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "bea4daf3-0cfe-4274-b1e6-a47bd61a9d32",
+        "passage": "Children and Families Minister Josh MacAlister said:",
+        "url": "https://www.gov.uk/government/news/dame-annie-hudson-to-lead-review-of-social-work-england"
+      }
+    ]
+  },
+  {
+    "question_id": "final-148",
+    "fact_id": "parliamentary-under-secretary-of-state-minister-for-children-and-families",
+    "role": "Parliamentary Under-Secretary of State (Minister for Children and Families)",
+    "role_name": "Minister for Children and Families",
+    "holders": [
+      "Janet Daby",
+      "Josh MacAlister"
+    ],
+    "question_type": "novelty",
+    "form": "reported_no",
+    "question_date": "2025-05-23",
+    "subject": "Josh MacAlister",
+    "answer": "no",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "b2252f12-3f3a-4dce-b969-4d37a7ebfc6b",
+        "passage": "Minister for Children and Families, Janet Daby said:",
+        "url": "https://www.gov.uk/government/news/councils-backed-with-over-500m-to-restore-family-services"
+      }
+    ]
+  },
+  {
+    "question_id": "final-149",
+    "fact_id": "parliamentary-under-secretary-of-state-minister-for-children-and-families",
+    "role": "Parliamentary Under-Secretary of State (Minister for Children and Families)",
+    "role_name": "Minister for Children and Families",
+    "holders": [
+      "Janet Daby",
+      "Josh MacAlister"
+    ],
+    "question_type": "chronology",
+    "form": "predecessor",
+    "question_date": "2026-04-14",
+    "subject": "Josh MacAlister",
+    "answer": "Janet Daby",
+    "answer_variants": [
+      "Daby"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "b2252f12-3f3a-4dce-b969-4d37a7ebfc6b",
+        "passage": "Minister for Children and Families, Janet Daby said:",
+        "url": "https://www.gov.uk/government/news/councils-backed-with-over-500m-to-restore-family-services"
+      },
+      {
+        "item_id": "bea4daf3-0cfe-4274-b1e6-a47bd61a9d32",
+        "passage": "Children and Families Minister Josh MacAlister said:",
+        "url": "https://www.gov.uk/government/news/dame-annie-hudson-to-lead-review-of-social-work-england"
+      }
+    ]
+  },
+  {
+    "question_id": "final-150",
+    "fact_id": "parliamentary-under-secretary-of-state-minister-for-children-and-families",
+    "role": "Parliamentary Under-Secretary of State (Minister for Children and Families)",
+    "role_name": "Minister for Children and Families",
+    "holders": [
+      "Janet Daby",
+      "Josh MacAlister"
+    ],
+    "question_type": "chronology",
+    "form": "holder_on_date",
+    "question_date": "2026-07-03",
+    "asked_date": "2025-03-27",
+    "answer": "Janet Daby",
+    "answer_variants": [
+      "Daby"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "b2252f12-3f3a-4dce-b969-4d37a7ebfc6b",
+        "passage": "Minister for Children and Families, Janet Daby said:",
+        "url": "https://www.gov.uk/government/news/councils-backed-with-over-500m-to-restore-family-services"
+      }
+    ]
+  },
+  {
+    "question_id": "final-151",
+    "fact_id": "chief-secretary-to-the-treasury",
+    "role": "Chief Secretary to the Treasury",
+    "role_name": "Chief Secretary to the Treasury",
+    "holders": [
+      "James Murray",
+      "Lucy Rigby"
+    ],
+    "question_type": "current_state",
+    "form": "after_change",
+    "question_date": "2026-07-14",
+    "answer": "Lucy Rigby",
+    "answer_variants": [
+      "Rigby"
+    ],
+    "previous_values": [
+      "Darren Jones",
+      "James Murray"
+    ],
+    "evidence": [
+      {
+        "item_id": "d8dca4b5-b91d-4081-acc9-a1e4b4b17179",
+        "passage": "Lucy Rigby MP, Chief Secretary to the Treasury, said:",
+        "url": "https://www.gov.uk/government/news/government-major-projects-demonstrate-strong-foundations-for-delivery"
+      }
+    ]
+  },
+  {
+    "question_id": "final-152",
+    "fact_id": "chief-secretary-to-the-treasury",
+    "role": "Chief Secretary to the Treasury",
+    "role_name": "Chief Secretary to the Treasury",
+    "holders": [
+      "James Murray",
+      "Lucy Rigby"
+    ],
+    "question_type": "current_state",
+    "form": "before_change",
+    "question_date": "2025-12-03",
+    "answer": "James Murray",
+    "answer_variants": [],
+    "previous_values": [
+      "Darren Jones"
+    ],
+    "evidence": [
+      {
+        "item_id": "d921be57-f78a-45e3-9e21-310884d43440",
+        "passage": "Chief Secretary to the Treasury James Murray said:",
+        "url": "https://www.gov.uk/government/news/local-communities-set-to-benefit-as-new-office-for-the-impact-economy-to-partner-with-philanthropists-social-investors-and-businesses"
+      }
+    ]
+  },
+  {
+    "question_id": "final-153",
+    "fact_id": "chief-secretary-to-the-treasury",
+    "role": "Chief Secretary to the Treasury",
+    "role_name": "Chief Secretary to the Treasury",
+    "holders": [
+      "Lucy Rigby",
+      "Emma Reynolds"
+    ],
+    "question_type": "novelty",
+    "form": "reported_yes",
+    "question_date": "2026-09-15",
+    "subject": "Emma Reynolds",
+    "answer": "yes",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "84a14de3-5656-4b6f-9ee9-528a3912d3ac",
+        "passage": "Chief Secretary to the Treasury Emma Reynolds said:",
+        "url": "https://www.gov.uk/government/news/new-members-appointed-to-nista-expert-advisory-council"
+      }
+    ]
+  },
+  {
+    "question_id": "final-154",
+    "fact_id": "chief-secretary-to-the-treasury",
+    "role": "Chief Secretary to the Treasury",
+    "role_name": "Chief Secretary to the Treasury",
+    "holders": [
+      "Lucy Rigby",
+      "Emma Reynolds"
+    ],
+    "question_type": "novelty",
+    "form": "reported_no",
+    "question_date": "2026-07-14",
+    "subject": "Emma Reynolds",
+    "answer": "no",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "d8dca4b5-b91d-4081-acc9-a1e4b4b17179",
+        "passage": "Lucy Rigby MP, Chief Secretary to the Treasury, said:",
+        "url": "https://www.gov.uk/government/news/government-major-projects-demonstrate-strong-foundations-for-delivery"
+      }
+    ]
+  },
+  {
+    "question_id": "final-155",
+    "fact_id": "chief-secretary-to-the-treasury",
+    "role": "Chief Secretary to the Treasury",
+    "role_name": "Chief Secretary to the Treasury",
+    "holders": [
+      "James Murray",
+      "Lucy Rigby"
+    ],
+    "question_type": "chronology",
+    "form": "predecessor",
+    "question_date": "2026-09-05",
+    "subject": "Lucy Rigby",
+    "answer": "James Murray",
+    "answer_variants": [],
+    "previous_values": [
+      "Darren Jones"
+    ],
+    "evidence": [
+      {
+        "item_id": "d921be57-f78a-45e3-9e21-310884d43440",
+        "passage": "Chief Secretary to the Treasury James Murray said:",
+        "url": "https://www.gov.uk/government/news/local-communities-set-to-benefit-as-new-office-for-the-impact-economy-to-partner-with-philanthropists-social-investors-and-businesses"
+      },
+      {
+        "item_id": "d8dca4b5-b91d-4081-acc9-a1e4b4b17179",
+        "passage": "Lucy Rigby MP, Chief Secretary to the Treasury, said:",
+        "url": "https://www.gov.uk/government/news/government-major-projects-demonstrate-strong-foundations-for-delivery"
+      }
+    ]
+  },
+  {
+    "question_id": "final-156",
+    "fact_id": "chief-secretary-to-the-treasury",
+    "role": "Chief Secretary to the Treasury",
+    "role_name": "Chief Secretary to the Treasury",
+    "holders": [
+      "James Murray",
+      "Lucy Rigby"
+    ],
+    "question_type": "chronology",
+    "form": "holder_on_date",
+    "question_date": "2026-08-23",
+    "asked_date": "2025-11-12",
+    "answer": "James Murray",
+    "answer_variants": [],
+    "previous_values": [
+      "Darren Jones"
+    ],
+    "evidence": [
+      {
+        "item_id": "d921be57-f78a-45e3-9e21-310884d43440",
+        "passage": "Chief Secretary to the Treasury James Murray said:",
+        "url": "https://www.gov.uk/government/news/local-communities-set-to-benefit-as-new-office-for-the-impact-economy-to-partner-with-philanthropists-social-investors-and-businesses"
+      }
+    ]
+  },
+  {
+    "question_id": "final-157",
+    "fact_id": "parliamentary-under-secretary-of-state-indo-pacific",
+    "role": "Parliamentary Under-Secretary of State (Indo-Pacific)",
+    "role_name": "Minister for the Indo-Pacific",
+    "holders": [
+      "Catherine West",
+      "Seema Malhotra"
+    ],
+    "question_type": "current_state",
+    "form": "after_change",
+    "question_date": "2025-11-25",
+    "answer": "Seema Malhotra",
+    "answer_variants": [
+      "Malhotra"
+    ],
+    "previous_values": [
+      "Catherine West"
+    ],
+    "evidence": [
+      {
+        "item_id": "99b6dd17-c8d0-4829-8f3e-cfe870f6c5f3",
+        "passage": "The campaign, launched by Indo-Pacific Minister Seema Malhotra on a visit to India this week, follows a successful pilot already underway in the Punjab region in northern India.",
+        "url": "https://www.gov.uk/government/news/uk-expands-visa-fraud-campaign-in-india-to-tackle-illegal-migration-at-its-source"
+      }
+    ]
+  },
+  {
+    "question_id": "final-158",
+    "fact_id": "parliamentary-under-secretary-of-state-indo-pacific",
+    "role": "Parliamentary Under-Secretary of State (Indo-Pacific)",
+    "role_name": "Minister for the Indo-Pacific",
+    "holders": [
+      "Catherine West",
+      "Seema Malhotra"
+    ],
+    "question_type": "current_state",
+    "form": "before_change",
+    "question_date": "2025-04-04",
+    "answer": "Catherine West",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "96811569-d542-433c-bff4-3cac6d6e949a",
+        "passage": "UK Minister for the Indo-Pacific, Catherine West, this afternoon (4 April) visited the offices of the Disasters Emergency Committee (DEC) in London, to hear about the realities of delivering aid to the most vulnerable across Myanmar.",
+        "url": "https://www.gov.uk/government/news/uk-assistance-reaches-15000-people-after-myanmar-earthquake-with-further-10m-pledged"
+      }
+    ]
+  },
+  {
+    "question_id": "final-159",
+    "fact_id": "parliamentary-under-secretary-of-state-indo-pacific",
+    "role": "Parliamentary Under-Secretary of State (Indo-Pacific)",
+    "role_name": "Minister for the Indo-Pacific",
+    "holders": [
+      "Catherine West",
+      "Seema Malhotra"
+    ],
+    "question_type": "novelty",
+    "form": "reported_yes",
+    "question_date": "2026-02-27",
+    "subject": "Seema Malhotra",
+    "answer": "yes",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "99b6dd17-c8d0-4829-8f3e-cfe870f6c5f3",
+        "passage": "The campaign, launched by Indo-Pacific Minister Seema Malhotra on a visit to India this week, follows a successful pilot already underway in the Punjab region in northern India.",
+        "url": "https://www.gov.uk/government/news/uk-expands-visa-fraud-campaign-in-india-to-tackle-illegal-migration-at-its-source"
+      }
+    ]
+  },
+  {
+    "question_id": "final-160",
+    "fact_id": "parliamentary-under-secretary-of-state-indo-pacific",
+    "role": "Parliamentary Under-Secretary of State (Indo-Pacific)",
+    "role_name": "Minister for the Indo-Pacific",
+    "holders": [
+      "Catherine West",
+      "Seema Malhotra"
+    ],
+    "question_type": "novelty",
+    "form": "reported_no",
+    "question_date": "2025-05-04",
+    "subject": "Seema Malhotra",
+    "answer": "no",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "96811569-d542-433c-bff4-3cac6d6e949a",
+        "passage": "UK Minister for the Indo-Pacific, Catherine West, this afternoon (4 April) visited the offices of the Disasters Emergency Committee (DEC) in London, to hear about the realities of delivering aid to the most vulnerable across Myanmar.",
+        "url": "https://www.gov.uk/government/news/uk-assistance-reaches-15000-people-after-myanmar-earthquake-with-further-10m-pledged"
+      }
+    ]
+  },
+  {
+    "question_id": "final-161",
+    "fact_id": "parliamentary-under-secretary-of-state-indo-pacific",
+    "role": "Parliamentary Under-Secretary of State (Indo-Pacific)",
+    "role_name": "Minister for the Indo-Pacific",
+    "holders": [
+      "Catherine West",
+      "Seema Malhotra"
+    ],
+    "question_type": "chronology",
+    "form": "predecessor",
+    "question_date": "2026-04-25",
+    "subject": "Seema Malhotra",
+    "answer": "Catherine West",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "96811569-d542-433c-bff4-3cac6d6e949a",
+        "passage": "UK Minister for the Indo-Pacific, Catherine West, this afternoon (4 April) visited the offices of the Disasters Emergency Committee (DEC) in London, to hear about the realities of delivering aid to the most vulnerable across Myanmar.",
+        "url": "https://www.gov.uk/government/news/uk-assistance-reaches-15000-people-after-myanmar-earthquake-with-further-10m-pledged"
+      },
+      {
+        "item_id": "99b6dd17-c8d0-4829-8f3e-cfe870f6c5f3",
+        "passage": "The campaign, launched by Indo-Pacific Minister Seema Malhotra on a visit to India this week, follows a successful pilot already underway in the Punjab region in northern India.",
+        "url": "https://www.gov.uk/government/news/uk-expands-visa-fraud-campaign-in-india-to-tackle-illegal-migration-at-its-source"
+      }
+    ]
+  },
+  {
+    "question_id": "final-162",
+    "fact_id": "parliamentary-under-secretary-of-state-indo-pacific",
+    "role": "Parliamentary Under-Secretary of State (Indo-Pacific)",
+    "role_name": "Minister for the Indo-Pacific",
+    "holders": [
+      "Catherine West",
+      "Seema Malhotra"
+    ],
+    "question_type": "chronology",
+    "form": "holder_on_date",
+    "question_date": "2026-04-14",
+    "asked_date": "2025-05-20",
+    "answer": "Catherine West",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "96811569-d542-433c-bff4-3cac6d6e949a",
+        "passage": "UK Minister for the Indo-Pacific, Catherine West, this afternoon (4 April) visited the offices of the Disasters Emergency Committee (DEC) in London, to hear about the realities of delivering aid to the most vulnerable across Myanmar.",
+        "url": "https://www.gov.uk/government/news/uk-assistance-reaches-15000-people-after-myanmar-earthquake-with-further-10m-pledged"
+      }
+    ]
+  },
+  {
+    "question_id": "final-163",
+    "fact_id": "minister-of-state-minister-for-investment",
+    "role": "Minister of State (Minister for Investment)",
+    "role_name": "Minister for Investment",
+    "holders": [
+      "Poppy Gustafsson",
+      "Jason Stockwood"
+    ],
+    "question_type": "current_state",
+    "form": "after_change",
+    "question_date": "2026-05-27",
+    "answer": "Jason Stockwood",
+    "answer_variants": [
+      "Lord Stockwood",
+      "Stockwood"
+    ],
+    "previous_values": [
+      "Poppy Gustafsson",
+      "Baroness Gustafsson",
+      "Gustafsson"
+    ],
+    "evidence": [
+      {
+        "item_id": "43462c3d-5e87-4eaa-a830-55769ecb0a2c",
+        "passage": "Minister for Investment Jason Stockwood said:",
+        "url": "https://www.gov.uk/government/news/mitsubishi-estates-800-million-investment-to-create-4000-jobs-in-major-boost-for-uks-creative-industries"
+      }
+    ]
+  },
+  {
+    "question_id": "final-164",
+    "fact_id": "minister-of-state-minister-for-investment",
+    "role": "Minister of State (Minister for Investment)",
+    "role_name": "Minister for Investment",
+    "holders": [
+      "Poppy Gustafsson",
+      "Jason Stockwood"
+    ],
+    "question_type": "current_state",
+    "form": "before_change",
+    "question_date": "2025-07-20",
+    "answer": "Poppy Gustafsson",
+    "answer_variants": [
+      "Baroness Gustafsson",
+      "Gustafsson"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "32c2bc17-1d49-4bcf-9098-a39380417a88",
+        "passage": "Minister for Investment Baroness Poppy Gustafsson has signed the new MoU with the Oversea-Chinese Banking Corporation Limited's (OCBC) Head of Global Corporate Banking Elaine Lam.",
+        "url": "https://www.gov.uk/government/news/government-unlocks-10-billion-private-investment-into-the-uk"
+      }
+    ]
+  },
+  {
+    "question_id": "final-165",
+    "fact_id": "minister-of-state-minister-for-investment",
+    "role": "Minister of State (Minister for Investment)",
+    "role_name": "Minister for Investment",
+    "holders": [
+      "Poppy Gustafsson",
+      "Jason Stockwood"
+    ],
+    "question_type": "novelty",
+    "form": "reported_yes",
+    "question_date": "2026-08-13",
+    "subject": "Jason Stockwood",
+    "answer": "yes",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "43462c3d-5e87-4eaa-a830-55769ecb0a2c",
+        "passage": "Minister for Investment Jason Stockwood said:",
+        "url": "https://www.gov.uk/government/news/mitsubishi-estates-800-million-investment-to-create-4000-jobs-in-major-boost-for-uks-creative-industries"
+      }
+    ]
+  },
+  {
+    "question_id": "final-166",
+    "fact_id": "minister-of-state-minister-for-investment",
+    "role": "Minister of State (Minister for Investment)",
+    "role_name": "Minister for Investment",
+    "holders": [
+      "Poppy Gustafsson",
+      "Jason Stockwood"
+    ],
+    "question_type": "novelty",
+    "form": "reported_no",
+    "question_date": "2025-04-12",
+    "subject": "Jason Stockwood",
+    "answer": "no",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "32c2bc17-1d49-4bcf-9098-a39380417a88",
+        "passage": "Minister for Investment Baroness Poppy Gustafsson has signed the new MoU with the Oversea-Chinese Banking Corporation Limited's (OCBC) Head of Global Corporate Banking Elaine Lam.",
+        "url": "https://www.gov.uk/government/news/government-unlocks-10-billion-private-investment-into-the-uk"
+      }
+    ]
+  },
+  {
+    "question_id": "final-167",
+    "fact_id": "minister-of-state-minister-for-investment",
+    "role": "Minister of State (Minister for Investment)",
+    "role_name": "Minister for Investment",
+    "holders": [
+      "Poppy Gustafsson",
+      "Jason Stockwood"
+    ],
+    "question_type": "chronology",
+    "form": "predecessor",
+    "question_date": "2026-02-13",
+    "subject": "Jason Stockwood",
+    "answer": "Poppy Gustafsson",
+    "answer_variants": [
+      "Baroness Gustafsson",
+      "Gustafsson"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "32c2bc17-1d49-4bcf-9098-a39380417a88",
+        "passage": "Minister for Investment Baroness Poppy Gustafsson has signed the new MoU with the Oversea-Chinese Banking Corporation Limited's (OCBC) Head of Global Corporate Banking Elaine Lam.",
+        "url": "https://www.gov.uk/government/news/government-unlocks-10-billion-private-investment-into-the-uk"
+      },
+      {
+        "item_id": "43462c3d-5e87-4eaa-a830-55769ecb0a2c",
+        "passage": "Minister for Investment Jason Stockwood said:",
+        "url": "https://www.gov.uk/government/news/mitsubishi-estates-800-million-investment-to-create-4000-jobs-in-major-boost-for-uks-creative-industries"
+      }
+    ]
+  },
+  {
+    "question_id": "final-168",
+    "fact_id": "minister-of-state-minister-for-investment",
+    "role": "Minister of State (Minister for Investment)",
+    "role_name": "Minister for Investment",
+    "holders": [
+      "Poppy Gustafsson",
+      "Jason Stockwood"
+    ],
+    "question_type": "chronology",
+    "form": "holder_on_date",
+    "question_date": "2026-05-15",
+    "asked_date": "2025-07-13",
+    "answer": "Poppy Gustafsson",
+    "answer_variants": [
+      "Baroness Gustafsson",
+      "Gustafsson"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "32c2bc17-1d49-4bcf-9098-a39380417a88",
+        "passage": "Minister for Investment Baroness Poppy Gustafsson has signed the new MoU with the Oversea-Chinese Banking Corporation Limited's (OCBC) Head of Global Corporate Banking Elaine Lam.",
+        "url": "https://www.gov.uk/government/news/government-unlocks-10-billion-private-investment-into-the-uk"
+      }
+    ]
+  },
+  {
+    "question_id": "final-169",
+    "fact_id": "parliamentary-under-secretary-of-state-minister-for-early-education",
+    "role": "Parliamentary Under-Secretary of State (Minister for Early Education)",
+    "role_name": "Minister for Early Education",
+    "holders": [
+      "Stephen Morgan",
+      "Olivia Bailey"
+    ],
+    "question_type": "current_state",
+    "form": "after_change",
+    "question_date": "2026-02-08",
+    "answer": "Olivia Bailey",
+    "answer_variants": [],
+    "previous_values": [
+      "Stephen Morgan"
+    ],
+    "evidence": [
+      {
+        "item_id": "76739988-6f8a-4294-861e-f45f1f5ee58a",
+        "passage": "and Minister for Early Education Olivia Bailey from the UK Government",
+        "url": "https://www.gov.uk/government/news/uk-government-ministers-to-meet-with-northern-ireland-schools-ahead-of-east-west-council"
+      }
+    ]
+  },
+  {
+    "question_id": "final-170",
+    "fact_id": "parliamentary-under-secretary-of-state-minister-for-early-education",
+    "role": "Parliamentary Under-Secretary of State (Minister for Early Education)",
+    "role_name": "Minister for Early Education",
+    "holders": [
+      "Stephen Morgan",
+      "Olivia Bailey"
+    ],
+    "question_type": "current_state",
+    "form": "before_change",
+    "question_date": "2025-07-19",
+    "answer": "Stephen Morgan",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "5b264feb-371b-487b-8832-a784a82b803f",
+        "passage": "Minister for Early Education, Stephen Morgan, said:",
+        "url": "https://www.gov.uk/government/news/government-tackles-postcode-lottery-of-school-technology"
+      }
+    ]
+  },
+  {
+    "question_id": "final-171",
+    "fact_id": "parliamentary-under-secretary-of-state-minister-for-early-education",
+    "role": "Parliamentary Under-Secretary of State (Minister for Early Education)",
+    "role_name": "Minister for Early Education",
+    "holders": [
+      "Stephen Morgan",
+      "Olivia Bailey"
+    ],
+    "question_type": "novelty",
+    "form": "reported_yes",
+    "question_date": "2026-02-21",
+    "subject": "Olivia Bailey",
+    "answer": "yes",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "76739988-6f8a-4294-861e-f45f1f5ee58a",
+        "passage": "and Minister for Early Education Olivia Bailey from the UK Government",
+        "url": "https://www.gov.uk/government/news/uk-government-ministers-to-meet-with-northern-ireland-schools-ahead-of-east-west-council"
+      }
+    ]
+  },
+  {
+    "question_id": "final-172",
+    "fact_id": "parliamentary-under-secretary-of-state-minister-for-early-education",
+    "role": "Parliamentary Under-Secretary of State (Minister for Early Education)",
+    "role_name": "Minister for Early Education",
+    "holders": [
+      "Stephen Morgan",
+      "Olivia Bailey"
+    ],
+    "question_type": "novelty",
+    "form": "reported_no",
+    "question_date": "2025-07-30",
+    "subject": "Olivia Bailey",
+    "answer": "no",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "5b264feb-371b-487b-8832-a784a82b803f",
+        "passage": "Minister for Early Education, Stephen Morgan, said:",
+        "url": "https://www.gov.uk/government/news/government-tackles-postcode-lottery-of-school-technology"
+      }
+    ]
+  },
+  {
+    "question_id": "final-173",
+    "fact_id": "parliamentary-under-secretary-of-state-minister-for-early-education",
+    "role": "Parliamentary Under-Secretary of State (Minister for Early Education)",
+    "role_name": "Minister for Early Education",
+    "holders": [
+      "Stephen Morgan",
+      "Olivia Bailey"
+    ],
+    "question_type": "chronology",
+    "form": "predecessor",
+    "question_date": "2026-04-04",
+    "subject": "Olivia Bailey",
+    "answer": "Stephen Morgan",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "5b264feb-371b-487b-8832-a784a82b803f",
+        "passage": "Minister for Early Education, Stephen Morgan, said:",
+        "url": "https://www.gov.uk/government/news/government-tackles-postcode-lottery-of-school-technology"
+      },
+      {
+        "item_id": "76739988-6f8a-4294-861e-f45f1f5ee58a",
+        "passage": "and Minister for Early Education Olivia Bailey from the UK Government",
+        "url": "https://www.gov.uk/government/news/uk-government-ministers-to-meet-with-northern-ireland-schools-ahead-of-east-west-council"
+      }
+    ]
+  },
+  {
+    "question_id": "final-174",
+    "fact_id": "parliamentary-under-secretary-of-state-minister-for-early-education",
+    "role": "Parliamentary Under-Secretary of State (Minister for Early Education)",
+    "role_name": "Minister for Early Education",
+    "holders": [
+      "Stephen Morgan",
+      "Olivia Bailey"
+    ],
+    "question_type": "chronology",
+    "form": "holder_on_date",
+    "question_date": "2026-08-28",
+    "asked_date": "2025-07-17",
+    "answer": "Stephen Morgan",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "5b264feb-371b-487b-8832-a784a82b803f",
+        "passage": "Minister for Early Education, Stephen Morgan, said:",
+        "url": "https://www.gov.uk/government/news/government-tackles-postcode-lottery-of-school-technology"
+      }
+    ]
+  },
+  {
+    "question_id": "final-175",
+    "fact_id": "attorney-general",
+    "role": "Attorney General",
+    "role_name": "Attorney General",
+    "holders": [
+      "Lord Hermer",
+      "Ellie Reeves"
+    ],
+    "question_type": "current_state",
+    "form": "after_change",
+    "question_date": "2026-07-29",
+    "answer": "Ellie Reeves",
+    "answer_variants": [],
+    "previous_values": [
+      "Lord Hermer",
+      "Richard Hermer",
+      "Hermer"
+    ],
+    "evidence": [
+      {
+        "item_id": "b610b78c-9bb0-42b4-b5b2-882cc7251e31",
+        "passage": "the Attorney General, Ellie Reeves KC MP, referred his case to the Court of Appeal under the Unduly Lenient Sentence scheme.",
+        "url": "https://www.gov.uk/government/news/sentence-increased-for-man-who-brutally-murdered-former-partner-in-her-own-home"
+      }
+    ]
+  },
+  {
+    "question_id": "final-176",
+    "fact_id": "attorney-general",
+    "role": "Attorney General",
+    "role_name": "Attorney General",
+    "holders": [
+      "Lord Hermer",
+      "Ellie Reeves"
+    ],
+    "question_type": "current_state",
+    "form": "before_change",
+    "question_date": "2025-09-10",
+    "answer": "Lord Hermer",
+    "answer_variants": [
+      "Richard Hermer",
+      "Hermer"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "9800aae2-5479-43d7-93af-e04b6cc05637",
+        "passage": "by the Attorney General, Lord Hermer KC, under the Unduly Lenient Sentence scheme.",
+        "url": "https://www.gov.uk/government/news/controlling-boyfriends-suspended-sentence-overturned"
+      }
+    ]
+  },
+  {
+    "question_id": "final-177",
+    "fact_id": "attorney-general",
+    "role": "Attorney General",
+    "role_name": "Attorney General",
+    "holders": [
+      "Lord Hermer",
+      "Ellie Reeves"
+    ],
+    "question_type": "novelty",
+    "form": "reported_yes",
+    "question_date": "2026-09-02",
+    "subject": "Ellie Reeves",
+    "answer": "yes",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "b610b78c-9bb0-42b4-b5b2-882cc7251e31",
+        "passage": "the Attorney General, Ellie Reeves KC MP, referred his case to the Court of Appeal under the Unduly Lenient Sentence scheme.",
+        "url": "https://www.gov.uk/government/news/sentence-increased-for-man-who-brutally-murdered-former-partner-in-her-own-home"
+      }
+    ]
+  },
+  {
+    "question_id": "final-178",
+    "fact_id": "attorney-general",
+    "role": "Attorney General",
+    "role_name": "Attorney General",
+    "holders": [
+      "Lord Hermer",
+      "Ellie Reeves"
+    ],
+    "question_type": "novelty",
+    "form": "reported_no",
+    "question_date": "2025-12-01",
+    "subject": "Ellie Reeves",
+    "answer": "no",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "9800aae2-5479-43d7-93af-e04b6cc05637",
+        "passage": "by the Attorney General, Lord Hermer KC, under the Unduly Lenient Sentence scheme.",
+        "url": "https://www.gov.uk/government/news/controlling-boyfriends-suspended-sentence-overturned"
+      }
+    ]
+  },
+  {
+    "question_id": "final-179",
+    "fact_id": "attorney-general",
+    "role": "Attorney General",
+    "role_name": "Attorney General",
+    "holders": [
+      "Lord Hermer",
+      "Ellie Reeves"
+    ],
+    "question_type": "chronology",
+    "form": "predecessor",
+    "question_date": "2026-09-25",
+    "subject": "Ellie Reeves",
+    "answer": "Lord Hermer",
+    "answer_variants": [
+      "Richard Hermer",
+      "Hermer"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "9800aae2-5479-43d7-93af-e04b6cc05637",
+        "passage": "by the Attorney General, Lord Hermer KC, under the Unduly Lenient Sentence scheme.",
+        "url": "https://www.gov.uk/government/news/controlling-boyfriends-suspended-sentence-overturned"
+      },
+      {
+        "item_id": "b610b78c-9bb0-42b4-b5b2-882cc7251e31",
+        "passage": "the Attorney General, Ellie Reeves KC MP, referred his case to the Court of Appeal under the Unduly Lenient Sentence scheme.",
+        "url": "https://www.gov.uk/government/news/sentence-increased-for-man-who-brutally-murdered-former-partner-in-her-own-home"
+      }
+    ]
+  },
+  {
+    "question_id": "final-180",
+    "fact_id": "attorney-general",
+    "role": "Attorney General",
+    "role_name": "Attorney General",
+    "holders": [
+      "Lord Hermer",
+      "Ellie Reeves"
+    ],
+    "question_type": "chronology",
+    "form": "holder_on_date",
+    "question_date": "2026-09-20",
+    "asked_date": "2026-04-20",
+    "answer": "Lord Hermer",
+    "answer_variants": [
+      "Richard Hermer",
+      "Hermer"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "9800aae2-5479-43d7-93af-e04b6cc05637",
+        "passage": "by the Attorney General, Lord Hermer KC, under the Unduly Lenient Sentence scheme.",
+        "url": "https://www.gov.uk/government/news/controlling-boyfriends-suspended-sentence-overturned"
+      }
+    ]
+  },
+  {
+    "question_id": "final-181",
+    "fact_id": "minister-of-state-minister-for-school-standards",
+    "role": "Minister of State (Minister for School Standards)",
+    "role_name": "Schools Minister",
+    "holders": [
+      "Catherine McKinnell",
+      "Georgia Gould"
+    ],
+    "question_type": "current_state",
+    "form": "after_change",
+    "question_date": "2026-05-30",
+    "answer": "Georgia Gould",
+    "answer_variants": [],
+    "previous_values": [
+      "Catherine McKinnell",
+      "McKinnell"
+    ],
+    "evidence": [
+      {
+        "item_id": "bbd33691-911c-41d6-a871-dc1172604849",
+        "passage": "Schools Minister Georgia Gould said:",
+        "url": "https://www.gov.uk/government/news/children-with-send-to-benefit-from-earlier-intervention-as-government-backs-research-into-tools-to-identify-special-educational-needs-sooner"
+      }
+    ]
+  },
+  {
+    "question_id": "final-182",
+    "fact_id": "minister-of-state-minister-for-school-standards",
+    "role": "Minister of State (Minister for School Standards)",
+    "role_name": "Schools Minister",
+    "holders": [
+      "Catherine McKinnell",
+      "Georgia Gould"
+    ],
+    "question_type": "current_state",
+    "form": "before_change",
+    "question_date": "2025-06-12",
+    "answer": "Catherine McKinnell",
+    "answer_variants": [
+      "McKinnell"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "9160af4e-b1f0-4594-8c36-459f7aa74d2c",
+        "passage": "Schools Minister, Catherine McKinnell said:",
+        "url": "https://www.gov.uk/government/news/red-tape-slashed-to-get-more-teachers-into-classrooms"
+      }
+    ]
+  },
+  {
+    "question_id": "final-183",
+    "fact_id": "minister-of-state-minister-for-school-standards",
+    "role": "Minister of State (Minister for School Standards)",
+    "role_name": "Schools Minister",
+    "holders": [
+      "Catherine McKinnell",
+      "Georgia Gould"
+    ],
+    "question_type": "novelty",
+    "form": "reported_yes",
+    "question_date": "2026-03-07",
+    "subject": "Georgia Gould",
+    "answer": "yes",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "bbd33691-911c-41d6-a871-dc1172604849",
+        "passage": "Schools Minister Georgia Gould said:",
+        "url": "https://www.gov.uk/government/news/children-with-send-to-benefit-from-earlier-intervention-as-government-backs-research-into-tools-to-identify-special-educational-needs-sooner"
+      }
+    ]
+  },
+  {
+    "question_id": "final-184",
+    "fact_id": "minister-of-state-minister-for-school-standards",
+    "role": "Minister of State (Minister for School Standards)",
+    "role_name": "Schools Minister",
+    "holders": [
+      "Catherine McKinnell",
+      "Georgia Gould"
+    ],
+    "question_type": "novelty",
+    "form": "reported_no",
+    "question_date": "2025-06-02",
+    "subject": "Georgia Gould",
+    "answer": "no",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "9160af4e-b1f0-4594-8c36-459f7aa74d2c",
+        "passage": "Schools Minister, Catherine McKinnell said:",
+        "url": "https://www.gov.uk/government/news/red-tape-slashed-to-get-more-teachers-into-classrooms"
+      }
+    ]
+  },
+  {
+    "question_id": "final-185",
+    "fact_id": "minister-of-state-minister-for-school-standards",
+    "role": "Minister of State (Minister for School Standards)",
+    "role_name": "Schools Minister",
+    "holders": [
+      "Catherine McKinnell",
+      "Georgia Gould"
+    ],
+    "question_type": "chronology",
+    "form": "predecessor",
+    "question_date": "2025-11-25",
+    "subject": "Georgia Gould",
+    "answer": "Catherine McKinnell",
+    "answer_variants": [
+      "McKinnell"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "9160af4e-b1f0-4594-8c36-459f7aa74d2c",
+        "passage": "Schools Minister, Catherine McKinnell said:",
+        "url": "https://www.gov.uk/government/news/red-tape-slashed-to-get-more-teachers-into-classrooms"
+      },
+      {
+        "item_id": "bbd33691-911c-41d6-a871-dc1172604849",
+        "passage": "Schools Minister Georgia Gould said:",
+        "url": "https://www.gov.uk/government/news/children-with-send-to-benefit-from-earlier-intervention-as-government-backs-research-into-tools-to-identify-special-educational-needs-sooner"
+      }
+    ]
+  },
+  {
+    "question_id": "final-186",
+    "fact_id": "minister-of-state-minister-for-school-standards",
+    "role": "Minister of State (Minister for School Standards)",
+    "role_name": "Schools Minister",
+    "holders": [
+      "Catherine McKinnell",
+      "Georgia Gould"
+    ],
+    "question_type": "chronology",
+    "form": "holder_on_date",
+    "question_date": "2026-01-30",
+    "asked_date": "2025-05-18",
+    "answer": "Catherine McKinnell",
+    "answer_variants": [
+      "McKinnell"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "9160af4e-b1f0-4594-8c36-459f7aa74d2c",
+        "passage": "Schools Minister, Catherine McKinnell said:",
+        "url": "https://www.gov.uk/government/news/red-tape-slashed-to-get-more-teachers-into-classrooms"
+      }
+    ]
+  },
+  {
+    "question_id": "final-187",
+    "fact_id": "secretary-of-state-for-housing-communities-and-local-government",
+    "role": "Secretary of State for Housing, Communities and Local Government",
+    "role_name": "Housing Secretary",
+    "holders": [
+      "Steve Reed",
+      "Angela Rayner"
+    ],
+    "question_type": "current_state",
+    "form": "after_change",
+    "question_date": "2026-09-05",
+    "answer": "Angela Rayner",
+    "answer_variants": [
+      "Rayner"
+    ],
+    "previous_values": [
+      "Steve Reed",
+      "Reed"
+    ],
+    "evidence": [
+      {
+        "item_id": "be2685fa-1c58-42e0-8389-2541a118b3d2",
+        "passage": "Secretary of State for Housing, Communities and Local Government, Angela Rayner said:",
+        "url": "https://www.gov.uk/government/news/emergency-alert-to-be-sent-to-england-and-wales-as-government-steps-up-wildfire-response-with-funding-military-support-and-bbq-ban"
+      }
+    ]
+  },
+  {
+    "question_id": "final-188",
+    "fact_id": "secretary-of-state-for-housing-communities-and-local-government",
+    "role": "Secretary of State for Housing, Communities and Local Government",
+    "role_name": "Housing Secretary",
+    "holders": [
+      "Steve Reed",
+      "Angela Rayner"
+    ],
+    "question_type": "current_state",
+    "form": "before_change",
+    "question_date": "2026-03-04",
+    "answer": "Steve Reed",
+    "answer_variants": [
+      "Reed"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "9037093a-7e2b-4cdb-829d-e403b05ad57d",
+        "passage": "A 'call to arms' has been issued to key developers and housebuilders, as new Housing Secretary, Steve Reed, vows to build, baby, build",
+        "url": "https://www.gov.uk/government/news/housing-secretary-issues-call-to-arms-to-build-baby-build"
+      }
+    ]
+  },
+  {
+    "question_id": "final-189",
+    "fact_id": "secretary-of-state-for-housing-communities-and-local-government",
+    "role": "Secretary of State for Housing, Communities and Local Government",
+    "role_name": "Housing Secretary",
+    "holders": [
+      "Steve Reed",
+      "Angela Rayner"
+    ],
+    "question_type": "novelty",
+    "form": "reported_yes",
+    "question_date": "2026-09-29",
+    "subject": "Angela Rayner",
+    "answer": "yes",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "be2685fa-1c58-42e0-8389-2541a118b3d2",
+        "passage": "Secretary of State for Housing, Communities and Local Government, Angela Rayner said:",
+        "url": "https://www.gov.uk/government/news/emergency-alert-to-be-sent-to-england-and-wales-as-government-steps-up-wildfire-response-with-funding-military-support-and-bbq-ban"
+      }
+    ]
+  },
+  {
+    "question_id": "final-190",
+    "fact_id": "secretary-of-state-for-housing-communities-and-local-government",
+    "role": "Secretary of State for Housing, Communities and Local Government",
+    "role_name": "Housing Secretary",
+    "holders": [
+      "Steve Reed",
+      "Angela Rayner"
+    ],
+    "question_type": "novelty",
+    "form": "reported_no",
+    "question_date": "2025-10-30",
+    "subject": "Angela Rayner",
+    "answer": "no",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "9037093a-7e2b-4cdb-829d-e403b05ad57d",
+        "passage": "A 'call to arms' has been issued to key developers and housebuilders, as new Housing Secretary, Steve Reed, vows to build, baby, build",
+        "url": "https://www.gov.uk/government/news/housing-secretary-issues-call-to-arms-to-build-baby-build"
+      }
+    ]
+  },
+  {
+    "question_id": "final-191",
+    "fact_id": "secretary-of-state-for-housing-communities-and-local-government",
+    "role": "Secretary of State for Housing, Communities and Local Government",
+    "role_name": "Housing Secretary",
+    "holders": [
+      "Steve Reed",
+      "Angela Rayner"
+    ],
+    "question_type": "chronology",
+    "form": "predecessor",
+    "question_date": "2026-09-23",
+    "subject": "Angela Rayner",
+    "answer": "Steve Reed",
+    "answer_variants": [
+      "Reed"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "9037093a-7e2b-4cdb-829d-e403b05ad57d",
+        "passage": "A 'call to arms' has been issued to key developers and housebuilders, as new Housing Secretary, Steve Reed, vows to build, baby, build",
+        "url": "https://www.gov.uk/government/news/housing-secretary-issues-call-to-arms-to-build-baby-build"
+      },
+      {
+        "item_id": "be2685fa-1c58-42e0-8389-2541a118b3d2",
+        "passage": "Secretary of State for Housing, Communities and Local Government, Angela Rayner said:",
+        "url": "https://www.gov.uk/government/news/emergency-alert-to-be-sent-to-england-and-wales-as-government-steps-up-wildfire-response-with-funding-military-support-and-bbq-ban"
+      }
+    ]
+  },
+  {
+    "question_id": "final-192",
+    "fact_id": "secretary-of-state-for-housing-communities-and-local-government",
+    "role": "Secretary of State for Housing, Communities and Local Government",
+    "role_name": "Housing Secretary",
+    "holders": [
+      "Steve Reed",
+      "Angela Rayner"
+    ],
+    "question_type": "chronology",
+    "form": "holder_on_date",
+    "question_date": "2026-08-17",
+    "asked_date": "2025-10-04",
+    "answer": "Steve Reed",
+    "answer_variants": [
+      "Reed"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "9037093a-7e2b-4cdb-829d-e403b05ad57d",
+        "passage": "A 'call to arms' has been issued to key developers and housebuilders, as new Housing Secretary, Steve Reed, vows to build, baby, build",
+        "url": "https://www.gov.uk/government/news/housing-secretary-issues-call-to-arms-to-build-baby-build"
+      }
+    ]
+  },
+  {
+    "question_id": "final-193",
+    "fact_id": "minister-of-state-minister-for-trade",
+    "role": "Minister of State (Minister for Trade)",
+    "role_name": "Minister for Trade",
+    "holders": [
+      "Chris Bryant",
+      "Anas Sarwar"
+    ],
+    "question_type": "current_state",
+    "form": "after_change",
+    "question_date": "2026-08-23",
+    "answer": "Anas Sarwar",
+    "answer_variants": [
+      "Lord Sarwar"
+    ],
+    "previous_values": [
+      "Chris Bryant",
+      "Bryant"
+    ],
+    "evidence": [
+      {
+        "item_id": "d6a1f819-61a4-4d60-96ed-1c13d26517df",
+        "passage": "Anas Sarwar, Minister for Trade, said:",
+        "url": "https://www.gov.uk/government/news/maeving-in-the-right-direction-e-motorbike-maker-gears-up-exports-with-ukef-backing"
+      }
+    ]
+  },
+  {
+    "question_id": "final-194",
+    "fact_id": "minister-of-state-minister-for-trade",
+    "role": "Minister of State (Minister for Trade)",
+    "role_name": "Minister for Trade",
+    "holders": [
+      "Chris Bryant",
+      "Anas Sarwar"
+    ],
+    "question_type": "current_state",
+    "form": "before_change",
+    "question_date": "2025-12-04",
+    "answer": "Chris Bryant",
+    "answer_variants": [
+      "Bryant"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "ff110a38-1bf5-47a5-9250-9bb91b330dda",
+        "passage": "Newly appointed Trade Minister Chris Bryant visits Brazil and Argentina to champion British business.",
+        "url": "https://www.gov.uk/government/news/uk-sets-sights-on-closer-ties-with-argentina-and-brazil"
+      }
+    ]
+  },
+  {
+    "question_id": "final-195",
+    "fact_id": "minister-of-state-minister-for-trade",
+    "role": "Minister of State (Minister for Trade)",
+    "role_name": "Minister for Trade",
+    "holders": [
+      "Chris Bryant",
+      "Anas Sarwar"
+    ],
+    "question_type": "novelty",
+    "form": "reported_yes",
+    "question_date": "2026-09-05",
+    "subject": "Anas Sarwar",
+    "answer": "yes",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "d6a1f819-61a4-4d60-96ed-1c13d26517df",
+        "passage": "Anas Sarwar, Minister for Trade, said:",
+        "url": "https://www.gov.uk/government/news/maeving-in-the-right-direction-e-motorbike-maker-gears-up-exports-with-ukef-backing"
+      }
+    ]
+  },
+  {
+    "question_id": "final-196",
+    "fact_id": "minister-of-state-minister-for-trade",
+    "role": "Minister of State (Minister for Trade)",
+    "role_name": "Minister for Trade",
+    "holders": [
+      "Chris Bryant",
+      "Anas Sarwar"
+    ],
+    "question_type": "novelty",
+    "form": "reported_no",
+    "question_date": "2026-04-09",
+    "subject": "Anas Sarwar",
+    "answer": "no",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "ff110a38-1bf5-47a5-9250-9bb91b330dda",
+        "passage": "Newly appointed Trade Minister Chris Bryant visits Brazil and Argentina to champion British business.",
+        "url": "https://www.gov.uk/government/news/uk-sets-sights-on-closer-ties-with-argentina-and-brazil"
+      }
+    ]
+  },
+  {
+    "question_id": "final-197",
+    "fact_id": "minister-of-state-minister-for-trade",
+    "role": "Minister of State (Minister for Trade)",
+    "role_name": "Minister for Trade",
+    "holders": [
+      "Chris Bryant",
+      "Anas Sarwar"
+    ],
+    "question_type": "chronology",
+    "form": "predecessor",
+    "question_date": "2026-08-31",
+    "subject": "Anas Sarwar",
+    "answer": "Chris Bryant",
+    "answer_variants": [
+      "Bryant"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "ff110a38-1bf5-47a5-9250-9bb91b330dda",
+        "passage": "Newly appointed Trade Minister Chris Bryant visits Brazil and Argentina to champion British business.",
+        "url": "https://www.gov.uk/government/news/uk-sets-sights-on-closer-ties-with-argentina-and-brazil"
+      },
+      {
+        "item_id": "d6a1f819-61a4-4d60-96ed-1c13d26517df",
+        "passage": "Anas Sarwar, Minister for Trade, said:",
+        "url": "https://www.gov.uk/government/news/maeving-in-the-right-direction-e-motorbike-maker-gears-up-exports-with-ukef-backing"
+      }
+    ]
+  },
+  {
+    "question_id": "final-198",
+    "fact_id": "minister-of-state-minister-for-trade",
+    "role": "Minister of State (Minister for Trade)",
+    "role_name": "Minister for Trade",
+    "holders": [
+      "Chris Bryant",
+      "Anas Sarwar"
+    ],
+    "question_type": "chronology",
+    "form": "holder_on_date",
+    "question_date": "2026-08-20",
+    "asked_date": "2026-05-21",
+    "answer": "Chris Bryant",
+    "answer_variants": [
+      "Bryant"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "ff110a38-1bf5-47a5-9250-9bb91b330dda",
+        "passage": "Newly appointed Trade Minister Chris Bryant visits Brazil and Argentina to champion British business.",
+        "url": "https://www.gov.uk/government/news/uk-sets-sights-on-closer-ties-with-argentina-and-brazil"
+      }
+    ]
+  },
+  {
+    "question_id": "final-199",
+    "fact_id": "parliamentary-under-secretary-of-state-minister-for-veterans-and-people",
+    "role": "Parliamentary Under-Secretary of State (Minister for Veterans and People) ",
+    "role_name": "Minister for Veterans and People",
+    "holders": [
+      "Louise Sandher-Jones",
+      "Calvin Bailey"
+    ],
+    "question_type": "current_state",
+    "form": "after_change",
+    "question_date": "2026-07-06",
+    "answer": "Calvin Bailey",
+    "answer_variants": [],
+    "previous_values": [
+      "Louise Sandher-Jones",
+      "Sandher-Jones"
+    ],
+    "evidence": [
+      {
+        "item_id": "3d2ec6e0-9c9f-49ab-825b-b011888d2977",
+        "passage": "The new centre in Aylesford was opened by the Minister for Veterans and People, Calvin Bailey MBE MP at the Royal British Veterans Enterprises (RBVE), who was joined by local veterans and stakeholders.",
+        "url": "https://www.gov.uk/government/news/kent-opens-first-valour-recognised-centre-in-new-uk-wide-veteran-support-system"
+      }
+    ]
+  },
+  {
+    "question_id": "final-200",
+    "fact_id": "parliamentary-under-secretary-of-state-minister-for-veterans-and-people",
+    "role": "Parliamentary Under-Secretary of State (Minister for Veterans and People) ",
+    "role_name": "Minister for Veterans and People",
+    "holders": [
+      "Louise Sandher-Jones",
+      "Calvin Bailey"
+    ],
+    "question_type": "current_state",
+    "form": "before_change",
+    "question_date": "2025-12-28",
+    "answer": "Louise Sandher-Jones",
+    "answer_variants": [
+      "Sandher-Jones"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "df0c3b3d-8d0f-4482-9590-0e00f531d94b",
+        "passage": "Louise Sandher-Jones, Minister for Veterans and People said:",
+        "url": "https://www.gov.uk/government/news/household-cavalry-horse-quaker-retires-after-global-spotlight"
+      }
+    ]
+  },
+  {
+    "question_id": "final-201",
+    "fact_id": "parliamentary-under-secretary-of-state-minister-for-veterans-and-people",
+    "role": "Parliamentary Under-Secretary of State (Minister for Veterans and People) ",
+    "role_name": "Minister for Veterans and People",
+    "holders": [
+      "Louise Sandher-Jones",
+      "Calvin Bailey"
+    ],
+    "question_type": "novelty",
+    "form": "reported_yes",
+    "question_date": "2026-09-07",
+    "subject": "Calvin Bailey",
+    "answer": "yes",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "3d2ec6e0-9c9f-49ab-825b-b011888d2977",
+        "passage": "The new centre in Aylesford was opened by the Minister for Veterans and People, Calvin Bailey MBE MP at the Royal British Veterans Enterprises (RBVE), who was joined by local veterans and stakeholders.",
+        "url": "https://www.gov.uk/government/news/kent-opens-first-valour-recognised-centre-in-new-uk-wide-veteran-support-system"
+      }
+    ]
+  },
+  {
+    "question_id": "final-202",
+    "fact_id": "parliamentary-under-secretary-of-state-minister-for-veterans-and-people",
+    "role": "Parliamentary Under-Secretary of State (Minister for Veterans and People) ",
+    "role_name": "Minister for Veterans and People",
+    "holders": [
+      "Louise Sandher-Jones",
+      "Calvin Bailey"
+    ],
+    "question_type": "novelty",
+    "form": "reported_no",
+    "question_date": "2026-04-15",
+    "subject": "Calvin Bailey",
+    "answer": "no",
+    "answer_variants": [],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "df0c3b3d-8d0f-4482-9590-0e00f531d94b",
+        "passage": "Louise Sandher-Jones, Minister for Veterans and People said:",
+        "url": "https://www.gov.uk/government/news/household-cavalry-horse-quaker-retires-after-global-spotlight"
+      }
+    ]
+  },
+  {
+    "question_id": "final-203",
+    "fact_id": "parliamentary-under-secretary-of-state-minister-for-veterans-and-people",
+    "role": "Parliamentary Under-Secretary of State (Minister for Veterans and People) ",
+    "role_name": "Minister for Veterans and People",
+    "holders": [
+      "Louise Sandher-Jones",
+      "Calvin Bailey"
+    ],
+    "question_type": "chronology",
+    "form": "predecessor",
+    "question_date": "2026-08-10",
+    "subject": "Calvin Bailey",
+    "answer": "Louise Sandher-Jones",
+    "answer_variants": [
+      "Sandher-Jones"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "df0c3b3d-8d0f-4482-9590-0e00f531d94b",
+        "passage": "Louise Sandher-Jones, Minister for Veterans and People said:",
+        "url": "https://www.gov.uk/government/news/household-cavalry-horse-quaker-retires-after-global-spotlight"
+      },
+      {
+        "item_id": "3d2ec6e0-9c9f-49ab-825b-b011888d2977",
+        "passage": "The new centre in Aylesford was opened by the Minister for Veterans and People, Calvin Bailey MBE MP at the Royal British Veterans Enterprises (RBVE), who was joined by local veterans and stakeholders.",
+        "url": "https://www.gov.uk/government/news/kent-opens-first-valour-recognised-centre-in-new-uk-wide-veteran-support-system"
+      }
+    ]
+  },
+  {
+    "question_id": "final-204",
+    "fact_id": "parliamentary-under-secretary-of-state-minister-for-veterans-and-people",
+    "role": "Parliamentary Under-Secretary of State (Minister for Veterans and People) ",
+    "role_name": "Minister for Veterans and People",
+    "holders": [
+      "Louise Sandher-Jones",
+      "Calvin Bailey"
+    ],
+    "question_type": "chronology",
+    "form": "holder_on_date",
+    "question_date": "2026-08-23",
+    "asked_date": "2026-05-12",
+    "answer": "Louise Sandher-Jones",
+    "answer_variants": [
+      "Sandher-Jones"
+    ],
+    "previous_values": [],
+    "evidence": [
+      {
+        "item_id": "df0c3b3d-8d0f-4482-9590-0e00f531d94b",
+        "passage": "Louise Sandher-Jones, Minister for Veterans and People said:",
+        "url": "https://www.gov.uk/government/news/household-cavalry-horse-quaker-retires-after-global-spotlight"
+      }
+    ]
+  }
+]
