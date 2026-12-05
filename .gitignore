@@ -219,5 +219,4 @@ __marimo__/
 .streamlit/secrets.toml
 
 # folders
-data/
 /.vscode
