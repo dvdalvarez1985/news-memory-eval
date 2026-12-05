@@ -13,6 +13,7 @@ import sys
 from build.lme import to_items
 from build.questions import long_date
 from eval.memory.oracle import Oracle
+from eval.memory.mem0 import Mem0Memory
 from eval.run import STRATEGIES
 from harness.llm import Client
 from paths import LME_PATH, PROMPTS_READER_LME_PATH, QUESTIONS_DIR, RESULTS_DIR
@@ -26,13 +27,13 @@ def write_history(memory, items: list[dict]) -> dict:
     for item in items:
         if day_items and item["available_at"][:10] != day_items[0]["available_at"][:10]:
             cost = memory.write(day_items)
-            for key in total:
-                total[key] += cost[key]
+            for key in cost:
+                total[key] = total.get(key, 0) + cost[key]
             day_items = []
         day_items.append(item)
     cost = memory.write(day_items)   # el último día, el de la pregunta
-    for key in total:
-        total[key] += cost[key]
+    for key in cost:
+        total[key] = total.get(key, 0) + cost[key]
     return total # costo total
 
 
@@ -68,7 +69,12 @@ def main():
             if question["question_id"] in done:
                 continue # parchecito para saltarme los ya hechos
             # una memoria nueva por pregunta. el oráculo lee las evidencias de f"{RUN_LME}.jsonl" por eso hay que pasarle el nombre
-            memory = Oracle(RUN_LME) if condition == Oracle.name else STRATEGIES[condition]()
+            if condition == Oracle.name:
+                memory = Oracle(RUN_LME)
+            elif condition == Mem0Memory.name:
+                memory = Mem0Memory(extract_prompt="mem0_extract_lme.txt")
+            else:
+                memory = STRATEGIES[condition]()
             # es importante llevar al mismo formato para reutilizar todo lo que se pueda
             write_cost = write_history(memory, to_items(instances[question["question_id"]]))
             response = memory.read(question["question"], question["question_id"], MEMORY_LIMIT)
@@ -94,6 +100,13 @@ def main():
                 "truncated": reader_response["truncated"],
                 "prompt": prompt,
             }
+            # memoria que ha visto la pregunta (solo texto, sin vectores), como las fotos de las noticias
+            if condition == Mem0Memory.name:
+                snapshots_dir = out_dir / f"{condition}_snapshots"
+                snapshots_dir.mkdir(exist_ok=True)
+                records = [record for record, vector in memory.get_state()]
+                with (snapshots_dir / f"{question['question_id']}.json").open("w", encoding="utf-8") as f:
+                    json.dump(records, f, ensure_ascii=False)
             out.write(json.dumps(row, ensure_ascii=False) + "\n")
             out.flush()
             print(f"{n}/{len(questions)} {question['question_id']} {reader_response['content']!r} answer: {question['answer']}")

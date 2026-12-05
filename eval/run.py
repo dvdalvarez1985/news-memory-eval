@@ -4,6 +4,7 @@ python -m eval.run no_memory
 """
 import json
 import sys
+import time
 import pickle
 from datetime import date, timedelta
 
@@ -18,9 +19,11 @@ from eval.memory.no_memory import NoMemory
 from eval.memory.oracle import Oracle
 from eval.memory.recent import RecentMemory
 from eval.memory.rag import RagMemory
+from eval.memory.mem0 import Mem0Memory
 
 STRATEGIES = {NoMemory.name: NoMemory, Oracle.name: Oracle,
-              RecentMemory.name: RecentMemory, RagMemory.name: RagMemory}
+              RecentMemory.name: RecentMemory, RagMemory.name: RagMemory,
+              Mem0Memory.name: Mem0Memory}
 
 ANSWER_FORMAT = {
     "novelty": 'Reply with only "yes" or "no".',
@@ -143,7 +146,16 @@ def main():
                 out.flush()   # si se interrumpe, lo ya respondido queda escrito
                 answered += 1
                 print(f"{answered}/{len(questions)} {day} {question['question_id']} llm_response: {reader_response['content']!r} answer: {question["answer"]}")
-                
+
+            # Foto de la memoria que han visto las preguntas del día (solo texto, sin vectores),
+            # para separar en los fallos "no se guardó" de "no se recuperó"
+            if day_questions and condition == Mem0Memory.name:
+                snapshots_dir = out_dir / f"{condition}_snapshots"
+                snapshots_dir.mkdir(exist_ok=True)
+                records = [record for record, vector in memory.get_state()]
+                with (snapshots_dir / f"{day}.json").open("w", encoding="utf-8") as f:
+                    json.dump(records, f, ensure_ascii=False)
+
             # 2. Al finalizar el día se tienen todas las noticias y se deben pasar a la memoria
             cost = memory.write(day_news)
             write_costs.append({"day": day, "items": len(day_news), "cost": cost})
