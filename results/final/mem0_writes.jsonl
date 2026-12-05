@@ -1,0 +1,607 @@
+{"day": "2025-02-01", "items": 1, "cost": {"calls": 32, "prompt_tokens": 27640, "completion_tokens": 1442, "latency": 91.74837840040627, "ADD": 14, "UPDATE": 1}}
+{"day": "2025-02-02", "items": 4, "cost": {"calls": 48, "prompt_tokens": 47471, "completion_tokens": 2418, "latency": 157.71772420013806, "ADD": 21, "UPDATE": 2}}
+{"day": "2025-02-03", "items": 25, "cost": {"calls": 282, "prompt_tokens": 294577, "completion_tokens": 13554, "latency": 959.784535698302, "ADD": 106, "UPDATE": 29, "NONE": 10}}
+{"day": "2025-02-04", "items": 30, "cost": {"calls": 266, "prompt_tokens": 279736, "completion_tokens": 13381, "latency": 935.9930141010693, "ADD": 111, "UPDATE": 17, "NONE": 20}}
+{"day": "2025-02-05", "items": 20, "cost": {"calls": 242, "prompt_tokens": 247243, "completion_tokens": 11306, "latency": 807.4192656990085, "ADD": 93, "UPDATE": 24}}
+{"day": "2025-02-06", "items": 27, "cost": {"calls": 283, "prompt_tokens": 290394, "completion_tokens": 14304, "latency": 999.9578959015573, "ADD": 107, "UPDATE": 29, "NONE": 20}}
+{"day": "2025-02-07", "items": 18, "cost": {"calls": 124, "prompt_tokens": 129830, "completion_tokens": 5970, "latency": 420.7747643992589, "UPDATE": 12, "ADD": 47}}
+{"day": "2025-02-08", "items": 1, "cost": {"calls": 19, "prompt_tokens": 17222, "completion_tokens": 1249, "latency": 79.98195730004596, "ADD": 7, "NONE": 10, "UPDATE": 1}}
+{"day": "2025-02-09", "items": 1, "cost": {"calls": 48, "prompt_tokens": 46213, "completion_tokens": 2237, "latency": 146.38782090002604, "ADD": 18, "UPDATE": 5}}
+{"day": "2025-02-10", "items": 19, "cost": {"calls": 184, "prompt_tokens": 187568, "completion_tokens": 9737, "latency": 696.7389258994689, "ADD": 71, "UPDATE": 18, "NONE": 19}}
+{"day": "2025-02-11", "items": 20, "cost": {"calls": 126, "prompt_tokens": 134552, "completion_tokens": 7079, "latency": 514.3407129003799, "NONE": 21, "ADD": 50, "UPDATE": 9}}
+{"day": "2025-02-12", "items": 24, "cost": {"calls": 215, "prompt_tokens": 227349, "completion_tokens": 10778, "latency": 845.7454667996199, "ADD": 80, "UPDATE": 23, "NONE": 19}}
+{"day": "2025-02-13", "items": 22, "cost": {"calls": 210, "prompt_tokens": 217818, "completion_tokens": 11533, "latency": 805.836275800194, "ADD": 71, "UPDATE": 33, "NONE": 32}}
+{"day": "2025-02-14", "items": 23, "cost": {"calls": 166, "prompt_tokens": 176328, "completion_tokens": 9243, "latency": 652.6717758994691, "ADD": 55, "UPDATE": 24, "NONE": 32}}
+{"day": "2025-02-15", "items": 1, "cost": {"calls": 48, "prompt_tokens": 45486, "completion_tokens": 2176, "latency": 159.081644199861, "ADD": 19, "UPDATE": 4}}
+{"day": "2025-02-16", "items": 4, "cost": {"calls": 56, "prompt_tokens": 57320, "completion_tokens": 3043, "latency": 212.0254449997492, "UPDATE": 7, "ADD": 20, "NONE": 9}}
+{"day": "2025-02-17", "items": 22, "cost": {"calls": 173, "prompt_tokens": 178986, "completion_tokens": 9147, "latency": 663.766327599893, "ADD": 63, "NONE": 20, "UPDATE": 20}}
+{"day": "2025-02-18", "items": 15, "cost": {"calls": 156, "prompt_tokens": 156492, "completion_tokens": 6929, "latency": 490.75248569942187, "ADD": 57, "UPDATE": 20}}
+{"day": "2025-02-19", "items": 18, "cost": {"calls": 264, "prompt_tokens": 267907, "completion_tokens": 12564, "latency": 848.0839740990943, "ADD": 96, "UPDATE": 33}}
+{"day": "2025-02-20", "items": 26, "cost": {"calls": 252, "prompt_tokens": 265822, "completion_tokens": 13143, "latency": 902.5086665996843, "ADD": 90, "UPDATE": 29, "NONE": 31}}
+{"day": "2025-02-21", "items": 11, "cost": {"calls": 88, "prompt_tokens": 92922, "completion_tokens": 5236, "latency": 360.35023270004496, "ADD": 31, "NONE": 19, "UPDATE": 12}}
+{"day": "2025-02-22", "items": 5, "cost": {"calls": 36, "prompt_tokens": 35652, "completion_tokens": 1654, "latency": 121.72627190008411, "ADD": 13, "UPDATE": 4}}
+{"day": "2025-02-23", "items": 6, "cost": {"calls": 44, "prompt_tokens": 44160, "completion_tokens": 1958, "latency": 140.09094269952038, "ADD": 11, "UPDATE": 10}}
+{"day": "2025-02-24", "items": 24, "cost": {"calls": 167, "prompt_tokens": 176051, "completion_tokens": 8828, "latency": 612.7600620989795, "ADD": 50, "UPDATE": 29, "NONE": 21}}
+{"day": "2025-02-25", "items": 28, "cost": {"calls": 244, "prompt_tokens": 258864, "completion_tokens": 12582, "latency": 875.4388316997931, "ADD": 82, "UPDATE": 36, "NONE": 20}}
+{"day": "2025-02-26", "items": 30, "cost": {"calls": 272, "prompt_tokens": 290280, "completion_tokens": 12899, "latency": 936.5968982999678, "ADD": 113, "UPDATE": 20}}
+{"day": "2025-02-27", "items": 36, "cost": {"calls": 234, "prompt_tokens": 248431, "completion_tokens": 11569, "latency": 799.7593953997612, "ADD": 79, "UPDATE": 35}}
+{"day": "2025-02-28", "items": 27, "cost": {"calls": 238, "prompt_tokens": 247338, "completion_tokens": 12710, "latency": 880.8167371008641, "ADD": 83, "UPDATE": 32, "NONE": 29}}
+{"day": "2025-03-01", "items": 4, "cost": {"calls": 42, "prompt_tokens": 43339, "completion_tokens": 3070, "latency": 204.19609279998306, "ADD": 15, "UPDATE": 4, "NONE": 21}}
+{"day": "2025-03-02", "items": 5, "cost": {"calls": 34, "prompt_tokens": 36926, "completion_tokens": 1952, "latency": 143.55727430000408, "ADD": 7, "UPDATE": 10, "NONE": 2}}
+{"day": "2025-03-03", "items": 20, "cost": {"calls": 148, "prompt_tokens": 155827, "completion_tokens": 8394, "latency": 576.9395115006439, "ADD": 53, "UPDATE": 16, "NONE": 31}}
+{"day": "2025-03-04", "items": 24, "cost": {"calls": 250, "prompt_tokens": 257039, "completion_tokens": 12165, "latency": 860.9667462005721, "ADD": 93, "UPDATE": 29, "NONE": 11}}
+{"day": "2025-03-05", "items": 28, "cost": {"calls": 285, "prompt_tokens": 297474, "completion_tokens": 15161, "latency": 1088.5294626975274, "ADD": 96, "UPDATE": 42, "NONE": 30}}
+{"day": "2025-03-06", "items": 40, "cost": {"calls": 295, "prompt_tokens": 311385, "completion_tokens": 17487, "latency": 1218.5729228999533, "ADD": 104, "UPDATE": 36, "NONE": 64}}
+{"day": "2025-03-07", "items": 29, "cost": {"calls": 257, "prompt_tokens": 272851, "completion_tokens": 13485, "latency": 945.9266905992534, "UPDATE": 39, "ADD": 83, "NONE": 21}}
+{"day": "2025-03-08", "items": 9, "cost": {"calls": 93, "prompt_tokens": 93638, "completion_tokens": 4759, "latency": 320.0220516001495, "ADD": 38, "NONE": 10, "UPDATE": 7}}
+{"day": "2025-03-09", "items": 3, "cost": {"calls": 46, "prompt_tokens": 45097, "completion_tokens": 2171, "latency": 146.9394759994663, "ADD": 18, "UPDATE": 4}}
+{"day": "2025-03-10", "items": 22, "cost": {"calls": 218, "prompt_tokens": 225080, "completion_tokens": 11914, "latency": 822.6911925002403, "ADD": 80, "UPDATE": 23, "NONE": 30}}
+{"day": "2025-03-11", "items": 25, "cost": {"calls": 265, "prompt_tokens": 287352, "completion_tokens": 16379, "latency": 1122.6606997016243, "ADD": 98, "UPDATE": 26, "NONE": 70}}
+{"day": "2025-03-12", "items": 30, "cost": {"calls": 305, "prompt_tokens": 317029, "completion_tokens": 15472, "latency": 1086.992670500951, "UPDATE": 32, "ADD": 114, "NONE": 30}}
+{"day": "2025-03-13", "items": 32, "cost": {"calls": 265, "prompt_tokens": 277355, "completion_tokens": 14139, "latency": 989.5365302997496, "ADD": 93, "UPDATE": 35, "NONE": 41}}
+{"day": "2025-03-14", "items": 26, "cost": {"calls": 303, "prompt_tokens": 320199, "completion_tokens": 17720, "latency": 1213.7271577008978, "ADD": 101, "UPDATE": 42, "NONE": 60}}
+{"day": "2025-03-15", "items": 3, "cost": {"calls": 26, "prompt_tokens": 24947, "completion_tokens": 1157, "latency": 81.58449269982653, "UPDATE": 6, "ADD": 6}}
+{"day": "2025-03-16", "items": 1, "cost": {"calls": 41, "prompt_tokens": 39828, "completion_tokens": 2352, "latency": 148.28881500041317, "UPDATE": 7, "ADD": 12, "NONE": 10}}
+{"day": "2025-03-17", "items": 20, "cost": {"calls": 138, "prompt_tokens": 143269, "completion_tokens": 8297, "latency": 545.0046345005762, "ADD": 52, "UPDATE": 14, "NONE": 31}}
+{"day": "2025-03-18", "items": 33, "cost": {"calls": 212, "prompt_tokens": 223056, "completion_tokens": 12621, "latency": 851.6558545996996, "ADD": 70, "UPDATE": 29, "NONE": 51}}
+{"day": "2025-03-19", "items": 26, "cost": {"calls": 242, "prompt_tokens": 259056, "completion_tokens": 14628, "latency": 992.626346497836, "NONE": 55, "UPDATE": 38, "ADD": 74}}
+{"day": "2025-03-20", "items": 34, "cost": {"calls": 227, "prompt_tokens": 246277, "completion_tokens": 13156, "latency": 906.4302028996143, "ADD": 81, "UPDATE": 25, "NONE": 41}}
+{"day": "2025-03-21", "items": 30, "cost": {"calls": 336, "prompt_tokens": 353652, "completion_tokens": 19022, "latency": 1238.7720814001298, "ADD": 112, "UPDATE": 46, "NONE": 83}}
+{"day": "2025-03-22", "items": 4, "cost": {"calls": 43, "prompt_tokens": 43984, "completion_tokens": 2459, "latency": 165.35800419978824, "ADD": 11, "NONE": 10, "UPDATE": 9}}
+{"day": "2025-03-23", "items": 5, "cost": {"calls": 56, "prompt_tokens": 59122, "completion_tokens": 2677, "latency": 186.86751919977038, "ADD": 22, "UPDATE": 6}}
+{"day": "2025-03-24", "items": 16, "cost": {"calls": 116, "prompt_tokens": 122955, "completion_tokens": 6125, "latency": 419.0493108002253, "ADD": 42, "NONE": 11, "UPDATE": 14}}
+{"day": "2025-03-25", "items": 36, "cost": {"calls": 271, "prompt_tokens": 289380, "completion_tokens": 14918, "latency": 1022.3159877008661, "ADD": 83, "UPDATE": 46, "NONE": 32}}
+{"day": "2025-03-26", "items": 20, "cost": {"calls": 297, "prompt_tokens": 323659, "completion_tokens": 19339, "latency": 1296.170449898852, "ADD": 90, "UPDATE": 49, "NONE": 89}}
+{"day": "2025-03-27", "items": 47, "cost": {"calls": 365, "prompt_tokens": 390895, "completion_tokens": 20692, "latency": 1390.357958800872, "ADD": 122, "UPDATE": 51, "NONE": 61}}
+{"day": "2025-03-28", "items": 23, "cost": {"calls": 136, "prompt_tokens": 150146, "completion_tokens": 8368, "latency": 563.6414489001523, "ADD": 37, "UPDATE": 25, "NONE": 33}}
+{"day": "2025-03-29", "items": 3, "cost": {"calls": 34, "prompt_tokens": 34382, "completion_tokens": 1524, "latency": 105.02539600033906, "ADD": 11, "UPDATE": 5}}
+{"day": "2025-03-30", "items": 23, "cost": {"calls": 234, "prompt_tokens": 243952, "completion_tokens": 12547, "latency": 846.5619323989658, "ADD": 84, "UPDATE": 28, "NONE": 31}}
+{"day": "2025-03-31", "items": 22, "cost": {"calls": 252, "prompt_tokens": 275722, "completion_tokens": 19326, "latency": 1250.788635200876, "ADD": 73, "NONE": 124, "UPDATE": 42}}
+{"day": "2025-04-01", "items": 24, "cost": {"calls": 181, "prompt_tokens": 192760, "completion_tokens": 10743, "latency": 721.4664765000344, "NONE": 41, "UPDATE": 34, "ADD": 51}}
+{"day": "2025-04-02", "items": 27, "cost": {"calls": 219, "prompt_tokens": 227818, "completion_tokens": 11172, "latency": 776.559973199069, "ADD": 67, "UPDATE": 37, "NONE": 21, "DELETE": 1}}
+{"day": "2025-04-03", "items": 33, "cost": {"calls": 253, "prompt_tokens": 263922, "completion_tokens": 12072, "latency": 837.2061371996216, "ADD": 86, "UPDATE": 34, "NONE": 12}}
+{"day": "2025-04-04", "items": 22, "cost": {"calls": 170, "prompt_tokens": 176047, "completion_tokens": 8673, "latency": 604.6175391004499, "ADD": 63, "UPDATE": 18, "NONE": 11}}
+{"day": "2025-04-05", "items": 7, "cost": {"calls": 52, "prompt_tokens": 57251, "completion_tokens": 3554, "latency": 234.80022990000364, "ADD": 12, "UPDATE": 12, "NONE": 20}}
+{"day": "2025-04-06", "items": 16, "cost": {"calls": 144, "prompt_tokens": 146376, "completion_tokens": 6926, "latency": 476.6442637009963, "ADD": 52, "UPDATE": 18, "NONE": 1}}
+{"day": "2025-04-07", "items": 32, "cost": {"calls": 302, "prompt_tokens": 322134, "completion_tokens": 20058, "latency": 1327.2059837989007, "ADD": 96, "UPDATE": 46, "NONE": 101}}
+{"day": "2025-04-08", "items": 30, "cost": {"calls": 228, "prompt_tokens": 240606, "completion_tokens": 12651, "latency": 851.9942239991104, "ADD": 73, "UPDATE": 35, "NONE": 40}}
+{"day": "2025-04-09", "items": 28, "cost": {"calls": 152, "prompt_tokens": 159266, "completion_tokens": 6842, "latency": 483.8143668001443, "ADD": 47, "UPDATE": 28}}
+{"day": "2025-04-10", "items": 26, "cost": {"calls": 183, "prompt_tokens": 193921, "completion_tokens": 8885, "latency": 623.0620317008868, "UPDATE": 27, "NONE": 3, "ADD": 62, "DELETE": 1}}
+{"day": "2025-04-11", "items": 18, "cost": {"calls": 133, "prompt_tokens": 139626, "completion_tokens": 6535, "latency": 452.41090630043635, "NONE": 10, "UPDATE": 28, "ADD": 35}}
+{"day": "2025-04-12", "items": 3, "cost": {"calls": 41, "prompt_tokens": 42251, "completion_tokens": 2521, "latency": 172.23591200046414, "ADD": 9, "UPDATE": 9, "NONE": 12}}
+{"day": "2025-04-13", "items": 8, "cost": {"calls": 50, "prompt_tokens": 55093, "completion_tokens": 3071, "latency": 200.28576849995235, "ADD": 16, "UPDATE": 7, "NONE": 11}}
+{"day": "2025-04-14", "items": 16, "cost": {"calls": 116, "prompt_tokens": 122080, "completion_tokens": 6710, "latency": 439.08757239969384, "ADD": 47, "UPDATE": 8, "NONE": 20}}
+{"day": "2025-04-15", "items": 12, "cost": {"calls": 92, "prompt_tokens": 94531, "completion_tokens": 5182, "latency": 350.5010278995752, "ADD": 30, "UPDATE": 14, "NONE": 11}}
+{"day": "2025-04-16", "items": 15, "cost": {"calls": 128, "prompt_tokens": 136246, "completion_tokens": 6839, "latency": 470.511524699144, "ADD": 40, "UPDATE": 21, "NONE": 11}}
+{"day": "2025-04-17", "items": 19, "cost": {"calls": 400, "prompt_tokens": 418300, "completion_tokens": 19553, "latency": 1328.9471664000973, "UPDATE": 54, "ADD": 141, "NONE": 2}}
+{"day": "2025-04-18", "items": 2, "cost": {"calls": 31, "prompt_tokens": 30059, "completion_tokens": 1974, "latency": 129.25048760007743, "UPDATE": 12, "ADD": 2, "NONE": 10}}
+{"day": "2025-04-19", "items": 1, "cost": {"calls": 32, "prompt_tokens": 29796, "completion_tokens": 1328, "latency": 86.27828690040582, "UPDATE": 3, "ADD": 12}}
+{"day": "2025-04-20", "items": 1, "cost": {"calls": 32, "prompt_tokens": 31189, "completion_tokens": 1463, "latency": 98.17643639954484, "ADD": 10, "UPDATE": 4, "NONE": 2}}
+{"day": "2025-04-21", "items": 12, "cost": {"calls": 74, "prompt_tokens": 75091, "completion_tokens": 3801, "latency": 252.50511159998223, "ADD": 24, "UPDATE": 12, "NONE": 10}}
+{"day": "2025-04-22", "items": 20, "cost": {"calls": 170, "prompt_tokens": 176712, "completion_tokens": 10005, "latency": 656.4574706994085, "ADD": 60, "UPDATE": 21, "NONE": 40}}
+{"day": "2025-04-23", "items": 24, "cost": {"calls": 203, "prompt_tokens": 215230, "completion_tokens": 10858, "latency": 743.614528400366, "ADD": 64, "UPDATE": 33, "NONE": 21}}
+{"day": "2025-04-24", "items": 30, "cost": {"calls": 261, "prompt_tokens": 282489, "completion_tokens": 16443, "latency": 1098.6362108998815, "ADD": 73, "UPDATE": 50, "NONE": 73}}
+{"day": "2025-04-25", "items": 13, "cost": {"calls": 117, "prompt_tokens": 123480, "completion_tokens": 6167, "latency": 422.6708902001575, "ADD": 38, "UPDATE": 19, "NONE": 10}}
+{"day": "2025-04-26", "items": 4, "cost": {"calls": 57, "prompt_tokens": 59007, "completion_tokens": 4378, "latency": 277.3566978001199, "ADD": 16, "UPDATE": 11, "NONE": 30}}
+{"day": "2025-04-27", "items": 10, "cost": {"calls": 136, "prompt_tokens": 140043, "completion_tokens": 7277, "latency": 496.8882187003956, "ADD": 36, "UPDATE": 30, "NONE": 12}}
+{"day": "2025-04-28", "items": 23, "cost": {"calls": 169, "prompt_tokens": 179230, "completion_tokens": 9897, "latency": 663.9699260988693, "ADD": 63, "UPDATE": 17, "NONE": 33}}
+{"day": "2025-04-29", "items": 25, "cost": {"calls": 224, "prompt_tokens": 234338, "completion_tokens": 13851, "latency": 942.8435204000014, "ADD": 64, "UPDATE": 43, "NONE": 61}}
+{"day": "2025-04-30", "items": 20, "cost": {"calls": 130, "prompt_tokens": 142108, "completion_tokens": 7737, "latency": 524.7099104002815, "ADD": 41, "UPDATE": 20, "NONE": 29}}
+{"day": "2025-05-01", "items": 11, "cost": {"calls": 80, "prompt_tokens": 84473, "completion_tokens": 4193, "latency": 283.27760820081033, "ADD": 32, "UPDATE": 6, "NONE": 11}}
+{"day": "2025-05-02", "items": 13, "cost": {"calls": 177, "prompt_tokens": 185863, "completion_tokens": 10098, "latency": 684.6891158007519, "ADD": 56, "UPDATE": 28, "NONE": 30}}
+{"day": "2025-05-03", "items": 2, "cost": {"calls": 34, "prompt_tokens": 33085, "completion_tokens": 1593, "latency": 107.1958353998436, "ADD": 9, "UPDATE": 8}}
+{"day": "2025-05-04", "items": 3, "cost": {"calls": 32, "prompt_tokens": 30496, "completion_tokens": 1297, "latency": 90.29893770008971, "UPDATE": 6, "ADD": 9}}
+{"day": "2025-05-05", "items": 14, "cost": {"calls": 112, "prompt_tokens": 114197, "completion_tokens": 5060, "latency": 341.9583613001876, "ADD": 40, "UPDATE": 14}}
+{"day": "2025-05-06", "items": 25, "cost": {"calls": 304, "prompt_tokens": 314852, "completion_tokens": 15889, "latency": 1067.9949264996658, "ADD": 107, "UPDATE": 37, "NONE": 31}}
+{"day": "2025-05-07", "items": 24, "cost": {"calls": 194, "prompt_tokens": 201943, "completion_tokens": 9181, "latency": 639.3977351996576, "ADD": 74, "UPDATE": 20}}
+{"day": "2025-05-08", "items": 27, "cost": {"calls": 228, "prompt_tokens": 248455, "completion_tokens": 13458, "latency": 920.0495544997387, "ADD": 69, "UPDATE": 38, "NONE": 52}}
+{"day": "2025-05-09", "items": 25, "cost": {"calls": 232, "prompt_tokens": 240311, "completion_tokens": 12388, "latency": 840.026413400263, "ADD": 71, "UPDATE": 41, "NONE": 32}}
+{"day": "2025-05-10", "items": 5, "cost": {"calls": 40, "prompt_tokens": 40349, "completion_tokens": 1913, "latency": 131.0575324006618, "UPDATE": 8, "ADD": 12}}
+{"day": "2025-05-11", "items": 9, "cost": {"calls": 123, "prompt_tokens": 128750, "completion_tokens": 7589, "latency": 507.6618825996906, "ADD": 39, "UPDATE": 20, "NONE": 41}}
+{"day": "2025-05-12", "items": 23, "cost": {"calls": 154, "prompt_tokens": 164109, "completion_tokens": 8551, "latency": 591.5780364002566, "ADD": 48, "UPDATE": 27, "NONE": 20}}
+{"day": "2025-05-13", "items": 30, "cost": {"calls": 237, "prompt_tokens": 253647, "completion_tokens": 13213, "latency": 912.3376845992906, "UPDATE": 26, "ADD": 87, "NONE": 30}}
+{"day": "2025-05-14", "items": 27, "cost": {"calls": 224, "prompt_tokens": 236038, "completion_tokens": 12047, "latency": 821.4180712014904, "ADD": 66, "UPDATE": 42, "NONE": 31}}
+{"day": "2025-05-15", "items": 32, "cost": {"calls": 261, "prompt_tokens": 279096, "completion_tokens": 17367, "latency": 1141.9853714993417, "ADD": 88, "UPDATE": 32, "NONE": 101}}
+{"day": "2025-05-16", "items": 13, "cost": {"calls": 94, "prompt_tokens": 100913, "completion_tokens": 5290, "latency": 355.9778158996553, "ADD": 33, "UPDATE": 11, "NONE": 11}}
+{"day": "2025-05-17", "items": 1, "cost": {"calls": 18, "prompt_tokens": 16284, "completion_tokens": 831, "latency": 56.75835119973101, "UPDATE": 3, "ADD": 5}}
+{"day": "2025-05-18", "items": 7, "cost": {"calls": 53, "prompt_tokens": 57169, "completion_tokens": 3260, "latency": 218.47839729965486, "ADD": 12, "UPDATE": 13, "NONE": 10}}
+{"day": "2025-05-19", "items": 26, "cost": {"calls": 143, "prompt_tokens": 158296, "completion_tokens": 8839, "latency": 611.109827901426, "ADD": 48, "NONE": 30, "UPDATE": 20}}
+{"day": "2025-05-20", "items": 24, "cost": {"calls": 247, "prompt_tokens": 265063, "completion_tokens": 16604, "latency": 1087.158678500883, "ADD": 79, "UPDATE": 38, "NONE": 92}}
+{"day": "2025-05-21", "items": 25, "cost": {"calls": 216, "prompt_tokens": 227584, "completion_tokens": 10037, "latency": 700.4490847992283, "ADD": 72, "UPDATE": 34, "NONE": 1}}
+{"day": "2025-05-22", "items": 38, "cost": {"calls": 274, "prompt_tokens": 291500, "completion_tokens": 15035, "latency": 1036.8635320004103, "ADD": 82, "UPDATE": 49, "NONE": 31}}
+{"day": "2025-05-23", "items": 26, "cost": {"calls": 220, "prompt_tokens": 234370, "completion_tokens": 14184, "latency": 943.3426368981385, "ADD": 61, "UPDATE": 46, "NONE": 61}}
+{"day": "2025-05-24", "items": 3, "cost": {"calls": 32, "prompt_tokens": 33614, "completion_tokens": 1961, "latency": 127.1825849002136, "UPDATE": 3, "ADD": 11, "NONE": 11}}
+{"day": "2025-05-25", "items": 1, "cost": {"calls": 57, "prompt_tokens": 55699, "completion_tokens": 3354, "latency": 211.1118626994473, "ADD": 23, "UPDATE": 4, "NONE": 10}}
+{"day": "2025-05-26", "items": 6, "cost": {"calls": 46, "prompt_tokens": 46685, "completion_tokens": 2200, "latency": 151.18074799971487, "ADD": 15, "UPDATE": 7}}
+{"day": "2025-05-27", "items": 23, "cost": {"calls": 145, "prompt_tokens": 152379, "completion_tokens": 7243, "latency": 499.1256063998413, "UPDATE": 19, "ADD": 50, "NONE": 10}}
+{"day": "2025-05-28", "items": 19, "cost": {"calls": 230, "prompt_tokens": 237762, "completion_tokens": 11404, "latency": 792.0219892996024, "ADD": 68, "UPDATE": 43, "NONE": 11}}
+{"day": "2025-05-29", "items": 25, "cost": {"calls": 606, "prompt_tokens": 626295, "completion_tokens": 40094, "latency": 2841.870840500417, "ADD": 269, "UPDATE": 29, "json_errors": 2, "NONE": 10}}
+{"day": "2025-05-30", "items": 15, "cost": {"calls": 92, "prompt_tokens": 98135, "completion_tokens": 5790, "latency": 405.55069450054344, "ADD": 23, "UPDATE": 20, "NONE": 20}}
+{"day": "2025-05-31", "items": 2, "cost": {"calls": 61, "prompt_tokens": 61641, "completion_tokens": 2775, "latency": 189.60809430087886, "ADD": 23, "UPDATE": 6, "NONE": 1}}
+{"day": "2025-06-01", "items": 13, "cost": {"calls": 155, "prompt_tokens": 163584, "completion_tokens": 8511, "latency": 603.6210716991421, "UPDATE": 26, "ADD": 48, "NONE": 21}}
+{"day": "2025-06-02", "items": 16, "cost": {"calls": 112, "prompt_tokens": 116527, "completion_tokens": 5278, "latency": 376.5871119997159, "ADD": 40, "UPDATE": 14}}
+{"day": "2025-06-03", "items": 20, "cost": {"calls": 181, "prompt_tokens": 195118, "completion_tokens": 9659, "latency": 677.2480546000154, "UPDATE": 30, "ADD": 55, "NONE": 22}}
+{"day": "2025-06-04", "items": 20, "cost": {"calls": 194, "prompt_tokens": 204737, "completion_tokens": 10716, "latency": 746.3063943008668, "ADD": 66, "UPDATE": 26, "NONE": 22}}
+{"day": "2025-06-05", "items": 31, "cost": {"calls": 242, "prompt_tokens": 256197, "completion_tokens": 13701, "latency": 929.0100426995202, "ADD": 76, "NONE": 40, "UPDATE": 41}}
+{"day": "2025-06-06", "items": 19, "cost": {"calls": 138, "prompt_tokens": 145650, "completion_tokens": 6515, "latency": 479.87581999949373, "ADD": 44, "UPDATE": 22}}
+{"day": "2025-06-07", "items": 2, "cost": {"calls": 40, "prompt_tokens": 41240, "completion_tokens": 1937, "latency": 144.34101630000544, "ADD": 15, "UPDATE": 4}}
+{"day": "2025-06-08", "items": 5, "cost": {"calls": 76, "prompt_tokens": 77586, "completion_tokens": 3669, "latency": 256.91816650055233, "ADD": 24, "UPDATE": 12, "NONE": 1}}
+{"day": "2025-06-09", "items": 28, "cost": {"calls": 259, "prompt_tokens": 276100, "completion_tokens": 14882, "latency": 1051.5051452008445, "ADD": 74, "UPDATE": 50, "NONE": 52}}
+{"day": "2025-06-10", "items": 25, "cost": {"calls": 328, "prompt_tokens": 345097, "completion_tokens": 22071, "latency": 1490.3790088985131, "ADD": 83, "UPDATE": 80, "NONE": 124}}
+{"day": "2025-06-11", "items": 24, "cost": {"calls": 214, "prompt_tokens": 229569, "completion_tokens": 13486, "latency": 924.0494288004286, "ADD": 50, "UPDATE": 51, "NONE": 62}}
+{"day": "2025-06-12", "items": 37, "cost": {"calls": 288, "prompt_tokens": 307743, "completion_tokens": 16722, "latency": 1152.5101368989324, "ADD": 94, "UPDATE": 43, "NONE": 62}}
+{"day": "2025-06-13", "items": 21, "cost": {"calls": 158, "prompt_tokens": 168751, "completion_tokens": 8519, "latency": 612.2512262994784, "ADD": 53, "UPDATE": 22, "NONE": 20, "DELETE": 1}}
+{"day": "2025-06-14", "items": 3, "cost": {"calls": 179, "prompt_tokens": 176776, "completion_tokens": 9678, "latency": 592.60335129999, "ADD": 83, "UPDATE": 6, "NONE": 10}}
+{"day": "2025-06-15", "items": 11, "cost": {"calls": 97, "prompt_tokens": 98439, "completion_tokens": 5055, "latency": 337.89208420024806, "ADD": 32, "UPDATE": 15, "NONE": 10}}
+{"day": "2025-06-16", "items": 31, "cost": {"calls": 360, "prompt_tokens": 372502, "completion_tokens": 18457, "latency": 1299.823679300513, "ADD": 110, "UPDATE": 68, "NONE": 31}}
+{"day": "2025-06-17", "items": 29, "cost": {"calls": 297, "prompt_tokens": 311494, "completion_tokens": 17035, "latency": 1155.099585699835, "ADD": 88, "UPDATE": 54, "NONE": 50}}
+{"day": "2025-06-18", "items": 25, "cost": {"calls": 218, "prompt_tokens": 233240, "completion_tokens": 11809, "latency": 814.3944149002365, "ADD": 70, "UPDATE": 34, "NONE": 31}}
+{"day": "2025-06-19", "items": 35, "cost": {"calls": 239, "prompt_tokens": 253152, "completion_tokens": 14006, "latency": 956.4976057983687, "UPDATE": 50, "ADD": 63, "NONE": 50}}
+{"day": "2025-06-20", "items": 14, "cost": {"calls": 54, "prompt_tokens": 58002, "completion_tokens": 2422, "latency": 179.81322420005966, "ADD": 16, "UPDATE": 10}}
+{"day": "2025-06-21", "items": 5, "cost": {"calls": 44, "prompt_tokens": 48781, "completion_tokens": 3403, "latency": 223.69896429963862, "ADD": 14, "UPDATE": 8, "NONE": 20}}
+{"day": "2025-06-22", "items": 18, "cost": {"calls": 350, "prompt_tokens": 370198, "completion_tokens": 25238, "latency": 1640.7703253995041, "ADD": 106, "UPDATE": 57, "NONE": 151}}
+{"day": "2025-06-23", "items": 26, "cost": {"calls": 328, "prompt_tokens": 346242, "completion_tokens": 19862, "latency": 1334.6570558991207, "ADD": 95, "UPDATE": 61, "NONE": 81}}
+{"day": "2025-06-24", "items": 25, "cost": {"calls": 244, "prompt_tokens": 255607, "completion_tokens": 12181, "latency": 889.112729499686, "ADD": 86, "UPDATE": 32, "NONE": 11}}
+{"day": "2025-06-25", "items": 26, "cost": {"calls": 295, "prompt_tokens": 315423, "completion_tokens": 19336, "latency": 1388.6476176997037, "UPDATE": 53, "ADD": 84, "NONE": 114}}
+{"day": "2025-06-26", "items": 30, "cost": {"calls": 221, "prompt_tokens": 234161, "completion_tokens": 12338, "latency": 900.730007500046, "ADD": 72, "UPDATE": 34, "NONE": 30}}
+{"day": "2025-06-27", "items": 24, "cost": {"calls": 183, "prompt_tokens": 188006, "completion_tokens": 8909, "latency": 647.5688657002753, "ADD": 59, "UPDATE": 33, "NONE": 1}}
+{"day": "2025-06-28", "items": 7, "cost": {"calls": 88, "prompt_tokens": 89990, "completion_tokens": 5151, "latency": 353.5121595995419, "ADD": 30, "UPDATE": 12, "NONE": 18}}
+{"day": "2025-06-29", "items": 12, "cost": {"calls": 88, "prompt_tokens": 100196, "completion_tokens": 8057, "latency": 523.3826030001765, "ADD": 23, "UPDATE": 15, "NONE": 70}}
+{"day": "2025-06-30", "items": 32, "cost": {"calls": 246, "prompt_tokens": 258653, "completion_tokens": 11419, "latency": 827.4454748000211, "NONE": 4, "ADD": 66, "UPDATE": 54}}
+{"day": "2025-07-01", "items": 22, "cost": {"calls": 213, "prompt_tokens": 219415, "completion_tokens": 10538, "latency": 737.9651687986169, "ADD": 62, "UPDATE": 42, "NONE": 10}}
+{"day": "2025-07-02", "items": 21, "cost": {"calls": 268, "prompt_tokens": 282605, "completion_tokens": 16000, "latency": 1088.223392501428, "ADD": 91, "UPDATE": 36, "NONE": 73}}
+{"day": "2025-07-03", "items": 25, "cost": {"calls": 240, "prompt_tokens": 250393, "completion_tokens": 12765, "latency": 896.3461103000247, "ADD": 78, "UPDATE": 37, "NONE": 32}}
+{"day": "2025-07-04", "items": 19, "cost": {"calls": 191, "prompt_tokens": 204867, "completion_tokens": 12695, "latency": 896.904888900893, "ADD": 52, "UPDATE": 36, "NONE": 71}}
+{"day": "2025-07-05", "items": 6, "cost": {"calls": 51, "prompt_tokens": 53731, "completion_tokens": 2303, "latency": 171.20696510038445, "ADD": 16, "UPDATE": 10, "NONE": 1}}
+{"day": "2025-07-06", "items": 9, "cost": {"calls": 120, "prompt_tokens": 123598, "completion_tokens": 6471, "latency": 467.5265618009126, "ADD": 34, "UPDATE": 24, "NONE": 11}}
+{"day": "2025-07-07", "items": 26, "cost": {"calls": 214, "prompt_tokens": 224571, "completion_tokens": 12376, "latency": 851.639611999215, "ADD": 75, "UPDATE": 25, "NONE": 51}}
+{"day": "2025-07-08", "items": 26, "cost": {"calls": 252, "prompt_tokens": 271642, "completion_tokens": 24932, "latency": 1660.7609218999442, "ADD": 75, "UPDATE": 42, "NONE": 70, "json_errors": 1}}
+{"day": "2025-07-09", "items": 27, "cost": {"calls": 259, "prompt_tokens": 277058, "completion_tokens": 18484, "latency": 1251.495145400276, "ADD": 70, "UPDATE": 51, "NONE": 110}}
+{"day": "2025-07-10", "items": 35, "cost": {"calls": 462, "prompt_tokens": 476132, "completion_tokens": 23828, "latency": 1662.8729627982125, "ADD": 170, "UPDATE": 51, "NONE": 53}}
+{"day": "2025-07-11", "items": 18, "cost": {"calls": 149, "prompt_tokens": 161302, "completion_tokens": 9715, "latency": 663.108364900646, "UPDATE": 19, "ADD": 52, "NONE": 50}}
+{"day": "2025-07-12", "items": 3, "cost": {"calls": 37, "prompt_tokens": 40151, "completion_tokens": 2240, "latency": 157.7737705000791, "UPDATE": 8, "ADD": 9, "NONE": 10}}
+{"day": "2025-07-13", "items": 5, "cost": {"calls": 44, "prompt_tokens": 47175, "completion_tokens": 3244, "latency": 209.77490129943703, "ADD": 15, "UPDATE": 5, "NONE": 20}}
+{"day": "2025-07-14", "items": 24, "cost": {"calls": 172, "prompt_tokens": 186281, "completion_tokens": 10084, "latency": 725.9228429991373, "ADD": 53, "NONE": 30, "UPDATE": 30}}
+{"day": "2025-07-15", "items": 32, "cost": {"calls": 396, "prompt_tokens": 413883, "completion_tokens": 21768, "latency": 1534.0781366992692, "UPDATE": 67, "ADD": 121, "NONE": 60}}
+{"day": "2025-07-16", "items": 33, "cost": {"calls": 352, "prompt_tokens": 369945, "completion_tokens": 20050, "latency": 1372.2834497993983, "ADD": 115, "UPDATE": 51, "NONE": 81}}
+{"day": "2025-07-17", "items": 43, "cost": {"calls": 429, "prompt_tokens": 461904, "completion_tokens": 27001, "latency": 1836.7741681018365, "ADD": 137, "UPDATE": 63, "NONE": 121}}
+{"day": "2025-07-18", "items": 16, "cost": {"calls": 95, "prompt_tokens": 99417, "completion_tokens": 5217, "latency": 367.6462312002641, "ADD": 33, "UPDATE": 12, "NONE": 10}}
+{"day": "2025-07-19", "items": 3, "cost": {"calls": 41, "prompt_tokens": 47316, "completion_tokens": 2373, "latency": 199.63722619987533, "ADD": 13, "NONE": 10, "UPDATE": 6}}
+{"day": "2025-07-20", "items": 13, "cost": {"calls": 169, "prompt_tokens": 175964, "completion_tokens": 9225, "latency": 669.6618737994424, "UPDATE": 33, "ADD": 48, "NONE": 30, "DELETE": 1}}
+{"day": "2025-07-21", "items": 32, "cost": {"calls": 329, "prompt_tokens": 349962, "completion_tokens": 19532, "latency": 1388.5196251004695, "ADD": 98, "UPDATE": 57, "NONE": 72}}
+{"day": "2025-07-22", "items": 27, "cost": {"calls": 216, "prompt_tokens": 225946, "completion_tokens": 10169, "latency": 750.8278352013174, "ADD": 81, "UPDATE": 23}}
+{"day": "2025-07-23", "items": 32, "cost": {"calls": 280, "prompt_tokens": 295076, "completion_tokens": 18017, "latency": 1275.947944500658, "ADD": 87, "UPDATE": 50, "NONE": 79}}
+{"day": "2025-07-24", "items": 32, "cost": {"calls": 265, "prompt_tokens": 283313, "completion_tokens": 15382, "latency": 1052.7313895998525, "ADD": 92, "UPDATE": 34, "NONE": 52}}
+{"day": "2025-07-25", "items": 14, "cost": {"calls": 327, "prompt_tokens": 338778, "completion_tokens": 22393, "latency": 1527.010845601591, "ADD": 113, "NONE": 133, "UPDATE": 43}}
+{"day": "2025-07-26", "items": 5, "cost": {"calls": 62, "prompt_tokens": 61730, "completion_tokens": 3016, "latency": 231.96696809995763, "UPDATE": 12, "ADD": 19}}
+{"day": "2025-07-27", "items": 6, "cost": {"calls": 72, "prompt_tokens": 72196, "completion_tokens": 3863, "latency": 290.24808450021203, "ADD": 23, "UPDATE": 13, "NONE": 11}}
+{"day": "2025-07-28", "items": 29, "cost": {"calls": 159, "prompt_tokens": 173180, "completion_tokens": 9800, "latency": 804.106221899789, "ADD": 43, "UPDATE": 33, "NONE": 31}}
+{"day": "2025-07-29", "items": 19, "cost": {"calls": 100, "prompt_tokens": 107309, "completion_tokens": 6526, "latency": 467.37250280076006, "ADD": 33, "NONE": 31, "UPDATE": 14}}
+{"day": "2025-07-30", "items": 32, "cost": {"calls": 195, "prompt_tokens": 207560, "completion_tokens": 9962, "latency": 733.2932670998927, "ADD": 58, "UPDATE": 36, "NONE": 9, "DELETE": 1}}
+{"day": "2025-07-31", "items": 26, "cost": {"calls": 230, "prompt_tokens": 241176, "completion_tokens": 12929, "latency": 895.5211030005701, "ADD": 79, "UPDATE": 29, "NONE": 40, "DELETE": 1}}
+{"day": "2025-08-01", "items": 12, "cost": {"calls": 81, "prompt_tokens": 88425, "completion_tokens": 6023, "latency": 420.78104109947725, "ADD": 21, "UPDATE": 16, "NONE": 30}}
+{"day": "2025-08-02", "items": 1, "cost": {"calls": 31, "prompt_tokens": 30371, "completion_tokens": 2033, "latency": 133.38431699948703, "UPDATE": 9, "ADD": 5, "NONE": 10}}
+{"day": "2025-08-03", "items": 5, "cost": {"calls": 58, "prompt_tokens": 60190, "completion_tokens": 2492, "latency": 180.84188769982475, "ADD": 18, "UPDATE": 10}}
+{"day": "2025-08-04", "items": 19, "cost": {"calls": 208, "prompt_tokens": 218294, "completion_tokens": 12562, "latency": 868.4811500003904, "ADD": 60, "UPDATE": 38, "NONE": 50}}
+{"day": "2025-08-05", "items": 22, "cost": {"calls": 104, "prompt_tokens": 112315, "completion_tokens": 6187, "latency": 429.8475530007695, "ADD": 34, "UPDATE": 15, "NONE": 21}}
+{"day": "2025-08-06", "items": 18, "cost": {"calls": 240, "prompt_tokens": 245486, "completion_tokens": 12237, "latency": 837.2867862995545, "UPDATE": 28, "ADD": 87, "NONE": 20}}
+{"day": "2025-08-07", "items": 19, "cost": {"calls": 174, "prompt_tokens": 185580, "completion_tokens": 10562, "latency": 795.6492219008226, "ADD": 54, "UPDATE": 28, "NONE": 40}}
+{"day": "2025-08-08", "items": 12, "cost": {"calls": 98, "prompt_tokens": 104286, "completion_tokens": 5999, "latency": 450.5452787002334, "ADD": 28, "UPDATE": 18, "NONE": 20}}
+{"day": "2025-08-09", "items": 8, "cost": {"calls": 59, "prompt_tokens": 59703, "completion_tokens": 3400, "latency": 254.19962839994585, "ADD": 15, "UPDATE": 13, "NONE": 10}}
+{"day": "2025-08-10", "items": 6, "cost": {"calls": 50, "prompt_tokens": 54094, "completion_tokens": 2852, "latency": 206.1632192994615, "ADD": 14, "UPDATE": 9, "NONE": 11}}
+{"day": "2025-08-11", "items": 15, "cost": {"calls": 125, "prompt_tokens": 130706, "completion_tokens": 6043, "latency": 494.0113011006287, "UPDATE": 20, "ADD": 39, "NONE": 1}}
+{"day": "2025-08-12", "items": 21, "cost": {"calls": 220, "prompt_tokens": 230101, "completion_tokens": 11772, "latency": 865.1460898007971, "ADD": 71, "UPDATE": 33, "NONE": 25}}
+{"day": "2025-08-13", "items": 23, "cost": {"calls": 155, "prompt_tokens": 165161, "completion_tokens": 9391, "latency": 669.0315663006185, "ADD": 53, "UPDATE": 20, "NONE": 30}}
+{"day": "2025-08-14", "items": 12, "cost": {"calls": 95, "prompt_tokens": 102515, "completion_tokens": 4886, "latency": 375.584603300106, "ADD": 26, "UPDATE": 23, "NONE": 1}}
+{"day": "2025-08-15", "items": 11, "cost": {"calls": 94, "prompt_tokens": 96438, "completion_tokens": 5235, "latency": 383.93194200003046, "ADD": 32, "UPDATE": 12, "NONE": 20}}
+{"day": "2025-08-16", "items": 1, "cost": {"calls": 22, "prompt_tokens": 19293, "completion_tokens": 856, "latency": 64.98941699987282, "ADD": 9, "UPDATE": 1}}
+{"day": "2025-08-17", "items": 7, "cost": {"calls": 66, "prompt_tokens": 69498, "completion_tokens": 3196, "latency": 241.86741609938633, "UPDATE": 13, "ADD": 19}}
+{"day": "2025-08-18", "items": 14, "cost": {"calls": 96, "prompt_tokens": 106071, "completion_tokens": 7382, "latency": 503.28141240123045, "ADD": 22, "UPDATE": 22, "NONE": 49}}
+{"day": "2025-08-19", "items": 15, "cost": {"calls": 96, "prompt_tokens": 105438, "completion_tokens": 6007, "latency": 464.86805089926406, "ADD": 31, "UPDATE": 16, "NONE": 20}}
+{"day": "2025-08-20", "items": 22, "cost": {"calls": 180, "prompt_tokens": 189834, "completion_tokens": 11726, "latency": 845.7841033995767, "NONE": 49, "UPDATE": 32, "ADD": 54}}
+{"day": "2025-08-21", "items": 23, "cost": {"calls": 132, "prompt_tokens": 141399, "completion_tokens": 7454, "latency": 555.5591445004121, "NONE": 23, "UPDATE": 23, "ADD": 39}}
+{"day": "2025-08-22", "items": 11, "cost": {"calls": 87, "prompt_tokens": 91609, "completion_tokens": 5094, "latency": 394.34924410024354, "ADD": 25, "UPDATE": 16, "NONE": 21}}
+{"day": "2025-08-23", "items": 2, "cost": {"calls": 40, "prompt_tokens": 40441, "completion_tokens": 2989, "latency": 200.29575210004418, "UPDATE": 9, "ADD": 9, "NONE": 20}}
+{"day": "2025-08-24", "items": 3, "cost": {"calls": 46, "prompt_tokens": 48195, "completion_tokens": 2702, "latency": 184.55626789985348, "ADD": 11, "UPDATE": 10, "NONE": 11}}
+{"day": "2025-08-25", "items": 3, "cost": {"calls": 35, "prompt_tokens": 35959, "completion_tokens": 2717, "latency": 190.36826179999994, "ADD": 8, "NONE": 21, "UPDATE": 7}}
+{"day": "2025-08-26", "items": 15, "cost": {"calls": 146, "prompt_tokens": 157140, "completion_tokens": 11444, "latency": 794.3824676995129, "UPDATE": 28, "ADD": 42, "NONE": 79}}
+{"day": "2025-08-27", "items": 25, "cost": {"calls": 195, "prompt_tokens": 209355, "completion_tokens": 10676, "latency": 807.4940679009644, "ADD": 64, "UPDATE": 27, "NONE": 26}}
+{"day": "2025-08-28", "items": 25, "cost": {"calls": 152, "prompt_tokens": 162901, "completion_tokens": 8313, "latency": 625.353867299102, "ADD": 43, "NONE": 21, "UPDATE": 31}}
+{"day": "2025-08-29", "items": 11, "cost": {"calls": 48, "prompt_tokens": 55149, "completion_tokens": 4716, "latency": 319.91937759963366, "ADD": 15, "UPDATE": 8, "NONE": 41}}
+{"day": "2025-08-30", "items": 3, "cost": {"calls": 38, "prompt_tokens": 38288, "completion_tokens": 1796, "latency": 140.84573970039548, "ADD": 10, "UPDATE": 8}}
+{"day": "2025-08-31", "items": 8, "cost": {"calls": 87, "prompt_tokens": 92656, "completion_tokens": 6365, "latency": 435.27405920009033, "NONE": 41, "UPDATE": 21, "ADD": 20}}
+{"day": "2025-09-01", "items": 19, "cost": {"calls": 142, "prompt_tokens": 148776, "completion_tokens": 6680, "latency": 511.98177400014566, "ADD": 44, "UPDATE": 23, "NONE": 2}}
+{"day": "2025-09-02", "items": 17, "cost": {"calls": 163, "prompt_tokens": 170617, "completion_tokens": 8173, "latency": 615.0312701003427, "UPDATE": 24, "ADD": 53, "NONE": 12}}
+{"day": "2025-09-03", "items": 26, "cost": {"calls": 376, "prompt_tokens": 389457, "completion_tokens": 21307, "latency": 1535.022482700484, "ADD": 124, "UPDATE": 59, "NONE": 69}}
+{"day": "2025-09-04", "items": 22, "cost": {"calls": 156, "prompt_tokens": 171139, "completion_tokens": 11702, "latency": 813.2987536995846, "NONE": 72, "UPDATE": 28, "ADD": 43}}
+{"day": "2025-09-05", "items": 8, "cost": {"calls": 52, "prompt_tokens": 57010, "completion_tokens": 3703, "latency": 260.3310913996878, "ADD": 13, "UPDATE": 11, "NONE": 20}}
+{"day": "2025-09-06", "items": 2, "cost": {"calls": 31, "prompt_tokens": 31809, "completion_tokens": 2126, "latency": 139.0819887996123, "ADD": 8, "UPDATE": 5, "NONE": 13}}
+{"day": "2025-09-07", "items": 8, "cost": {"calls": 52, "prompt_tokens": 54302, "completion_tokens": 2367, "latency": 178.99603359976163, "UPDATE": 8, "ADD": 17}}
+{"day": "2025-09-08", "items": 28, "cost": {"calls": 291, "prompt_tokens": 312181, "completion_tokens": 18796, "latency": 1277.1171894006259, "UPDATE": 48, "ADD": 85, "NONE": 106}}
+{"day": "2025-09-09", "items": 29, "cost": {"calls": 284, "prompt_tokens": 303288, "completion_tokens": 18616, "latency": 1275.247808898296, "UPDATE": 57, "ADD": 74, "NONE": 101, "DELETE": 2}}
+{"day": "2025-09-10", "items": 27, "cost": {"calls": 349, "prompt_tokens": 363228, "completion_tokens": 18578, "latency": 1300.2386843010984, "ADD": 90, "UPDATE": 81, "NONE": 30}}
+{"day": "2025-09-11", "items": 39, "cost": {"calls": 319, "prompt_tokens": 337427, "completion_tokens": 17754, "latency": 1245.2565457018313, "ADD": 94, "UPDATE": 60, "NONE": 54}}
+{"day": "2025-09-12", "items": 22, "cost": {"calls": 158, "prompt_tokens": 172567, "completion_tokens": 9000, "latency": 626.2835451997776, "ADD": 49, "NONE": 33, "UPDATE": 23}}
+{"day": "2025-09-13", "items": 1, "cost": {"calls": 35, "prompt_tokens": 35299, "completion_tokens": 2055, "latency": 134.42227730006712, "ADD": 10, "UPDATE": 6, "NONE": 10}}
+{"day": "2025-09-14", "items": 9, "cost": {"calls": 195, "prompt_tokens": 196310, "completion_tokens": 10064, "latency": 697.0498929014431, "ADD": 62, "UPDATE": 32, "NONE": 20}}
+{"day": "2025-09-15", "items": 25, "cost": {"calls": 242, "prompt_tokens": 259091, "completion_tokens": 15402, "latency": 1060.1408196997975, "ADD": 75, "UPDATE": 42, "NONE": 72, "DELETE": 1}}
+{"day": "2025-09-16", "items": 23, "cost": {"calls": 260, "prompt_tokens": 282877, "completion_tokens": 17841, "latency": 1337.7286294003009, "ADD": 72, "UPDATE": 46, "NONE": 106}}
+{"day": "2025-09-17", "items": 25, "cost": {"calls": 288, "prompt_tokens": 308445, "completion_tokens": 16931, "latency": 1161.9157768995944, "UPDATE": 63, "ADD": 73, "NONE": 54}}
+{"day": "2025-09-18", "items": 34, "cost": {"calls": 255, "prompt_tokens": 271400, "completion_tokens": 14764, "latency": 1007.143717401031, "ADD": 77, "UPDATE": 44, "NONE": 61}}
+{"day": "2025-09-19", "items": 17, "cost": {"calls": 135, "prompt_tokens": 140657, "completion_tokens": 6917, "latency": 486.1458184998453, "ADD": 35, "UPDATE": 28, "DELETE": 1, "NONE": 20}}
+{"day": "2025-09-20", "items": 2, "cost": {"calls": 32, "prompt_tokens": 32537, "completion_tokens": 3046, "latency": 196.4664380001117, "ADD": 7, "UPDATE": 9, "NONE": 27}}
+{"day": "2025-09-21", "items": 13, "cost": {"calls": 93, "prompt_tokens": 100203, "completion_tokens": 5657, "latency": 396.6455967992575, "UPDATE": 18, "ADD": 26, "NONE": 20}}
+{"day": "2025-09-22", "items": 25, "cost": {"calls": 167, "prompt_tokens": 177918, "completion_tokens": 10819, "latency": 741.6616390004571, "UPDATE": 37, "ADD": 43, "NONE": 50}}
+{"day": "2025-09-23", "items": 18, "cost": {"calls": 145, "prompt_tokens": 150511, "completion_tokens": 7069, "latency": 503.13017489968064, "UPDATE": 26, "ADD": 47, "NONE": 1}}
+{"day": "2025-09-24", "items": 26, "cost": {"calls": 184, "prompt_tokens": 197178, "completion_tokens": 9274, "latency": 674.1197247996467, "ADD": 60, "UPDATE": 29, "NONE": 11}}
+{"day": "2025-09-25", "items": 22, "cost": {"calls": 195, "prompt_tokens": 205310, "completion_tokens": 9222, "latency": 659.837913899156, "ADD": 70, "UPDATE": 23, "NONE": 1}}
+{"day": "2025-09-26", "items": 23, "cost": {"calls": 173, "prompt_tokens": 183935, "completion_tokens": 10366, "latency": 712.0975348996359, "ADD": 50, "UPDATE": 33, "NONE": 40}}
+{"day": "2025-09-27", "items": 5, "cost": {"calls": 48, "prompt_tokens": 49702, "completion_tokens": 3510, "latency": 235.8931709003249, "ADD": 12, "NONE": 20, "UPDATE": 11}}
+{"day": "2025-09-28", "items": 6, "cost": {"calls": 38, "prompt_tokens": 39578, "completion_tokens": 1859, "latency": 130.2268725996188, "UPDATE": 4, "ADD": 14}}
+{"day": "2025-09-29", "items": 27, "cost": {"calls": 235, "prompt_tokens": 244783, "completion_tokens": 14483, "latency": 964.0639965000431, "ADD": 78, "UPDATE": 35, "NONE": 59}}
+{"day": "2025-09-30", "items": 25, "cost": {"calls": 141, "prompt_tokens": 146856, "completion_tokens": 8777, "latency": 659.8903346005695, "ADD": 46, "NONE": 40, "UPDATE": 23}}
+{"day": "2025-10-01", "items": 28, "cost": {"calls": 199, "prompt_tokens": 212091, "completion_tokens": 12239, "latency": 841.3884125007928, "ADD": 57, "UPDATE": 36, "NONE": 51}}
+{"day": "2025-10-02", "items": 21, "cost": {"calls": 91, "prompt_tokens": 96604, "completion_tokens": 5047, "latency": 391.3391597001522, "ADD": 29, "UPDATE": 17, "NONE": 10}}
+{"day": "2025-10-03", "items": 22, "cost": {"calls": 119, "prompt_tokens": 124954, "completion_tokens": 6711, "latency": 485.53317590004457, "ADD": 29, "UPDATE": 29, "NONE": 21}}
+{"day": "2025-10-04", "items": 2, "cost": {"calls": 62, "prompt_tokens": 60744, "completion_tokens": 2851, "latency": 195.40989409969004, "ADD": 23, "UPDATE": 7}}
+{"day": "2025-10-05", "items": 4, "cost": {"calls": 36, "prompt_tokens": 35667, "completion_tokens": 1801, "latency": 128.16177480002924, "ADD": 12, "UPDATE": 6}}
+{"day": "2025-10-06", "items": 21, "cost": {"calls": 176, "prompt_tokens": 187865, "completion_tokens": 9989, "latency": 716.0431270992292, "ADD": 60, "UPDATE": 25, "NONE": 20}}
+{"day": "2025-10-07", "items": 21, "cost": {"calls": 169, "prompt_tokens": 178662, "completion_tokens": 11151, "latency": 740.587186100194, "ADD": 57, "UPDATE": 24, "NONE": 60}}
+{"day": "2025-10-08", "items": 22, "cost": {"calls": 304, "prompt_tokens": 313881, "completion_tokens": 16288, "latency": 1204.3709707999992, "ADD": 98, "UPDATE": 48, "NONE": 41}}
+{"day": "2025-10-09", "items": 23, "cost": {"calls": 458, "prompt_tokens": 489844, "completion_tokens": 27495, "latency": 1891.4788468001896, "ADD": 106, "UPDATE": 112, "NONE": 116}}
+{"day": "2025-10-10", "items": 20, "cost": {"calls": 122, "prompt_tokens": 131563, "completion_tokens": 6843, "latency": 481.63931060057143, "ADD": 38, "UPDATE": 19, "NONE": 20}}
+{"day": "2025-10-11", "items": 1, "cost": {"calls": 30, "prompt_tokens": 30168, "completion_tokens": 1959, "latency": 125.5312266000564, "NONE": 11, "ADD": 7, "UPDATE": 6}}
+{"day": "2025-10-12", "items": 15, "cost": {"calls": 120, "prompt_tokens": 126570, "completion_tokens": 6346, "latency": 446.17567530000883, "UPDATE": 29, "ADD": 28, "NONE": 13}}
+{"day": "2025-10-13", "items": 27, "cost": {"calls": 266, "prompt_tokens": 275928, "completion_tokens": 13033, "latency": 904.5184819998711, "ADD": 77, "UPDATE": 52, "NONE": 20}}
+{"day": "2025-10-14", "items": 24, "cost": {"calls": 242, "prompt_tokens": 252972, "completion_tokens": 13251, "latency": 943.0481922991395, "ADD": 73, "UPDATE": 42, "NONE": 31}}
+{"day": "2025-10-15", "items": 32, "cost": {"calls": 288, "prompt_tokens": 302499, "completion_tokens": 15187, "latency": 1073.1115026986417, "ADD": 89, "UPDATE": 52, "NONE": 31}}
+{"day": "2025-10-16", "items": 30, "cost": {"calls": 241, "prompt_tokens": 260098, "completion_tokens": 16073, "latency": 1084.4570187008442, "ADD": 70, "UPDATE": 43, "NONE": 83}}
+{"day": "2025-10-17", "items": 19, "cost": {"calls": 166, "prompt_tokens": 174420, "completion_tokens": 9050, "latency": 637.7136253989895, "ADD": 60, "UPDATE": 19, "NONE": 11}}
+{"day": "2025-10-18", "items": 4, "cost": {"calls": 169, "prompt_tokens": 174010, "completion_tokens": 10815, "latency": 710.8947926993294, "UPDATE": 25, "ADD": 56, "NONE": 51}}
+{"day": "2025-10-19", "items": 4, "cost": {"calls": 42, "prompt_tokens": 42471, "completion_tokens": 2477, "latency": 177.768397800012, "NONE": 11, "UPDATE": 8, "ADD": 11}}
+{"day": "2025-10-20", "items": 16, "cost": {"calls": 181, "prompt_tokens": 197768, "completion_tokens": 9974, "latency": 703.6302478004451, "ADD": 57, "UPDATE": 27, "NONE": 26}}
+{"day": "2025-10-21", "items": 28, "cost": {"calls": 410, "prompt_tokens": 436678, "completion_tokens": 26577, "latency": 1779.0333882009957, "UPDATE": 81, "ADD": 110, "NONE": 131}}
+{"day": "2025-10-22", "items": 32, "cost": {"calls": 257, "prompt_tokens": 271658, "completion_tokens": 14680, "latency": 1016.6783739000205, "ADD": 74, "UPDATE": 49, "NONE": 51}}
+{"day": "2025-10-23", "items": 29, "cost": {"calls": 263, "prompt_tokens": 282271, "completion_tokens": 16805, "latency": 1154.104935998489, "UPDATE": 52, "ADD": 74, "NONE": 81}}
+{"day": "2025-10-24", "items": 19, "cost": {"calls": 151, "prompt_tokens": 158467, "completion_tokens": 7416, "latency": 529.090984300206, "ADD": 48, "UPDATE": 27, "NONE": 11}}
+{"day": "2025-10-25", "items": 2, "cost": {"calls": 42, "prompt_tokens": 41228, "completion_tokens": 2202, "latency": 149.15324870018347, "ADD": 13, "UPDATE": 7}}
+{"day": "2025-10-26", "items": 0, "cost": {"calls": 0, "prompt_tokens": 0, "completion_tokens": 0, "latency": 0.0}}
+{"day": "2025-10-27", "items": 17, "cost": {"calls": 137, "prompt_tokens": 145646, "completion_tokens": 8299, "latency": 573.7866412001483, "ADD": 43, "UPDATE": 25, "NONE": 30}}
+{"day": "2025-10-28", "items": 25, "cost": {"calls": 162, "prompt_tokens": 169793, "completion_tokens": 8140, "latency": 572.1366579005934, "ADD": 55, "NONE": 11, "UPDATE": 22}}
+{"day": "2025-10-29", "items": 18, "cost": {"calls": 241, "prompt_tokens": 246586, "completion_tokens": 12838, "latency": 854.9351749004638, "UPDATE": 29, "ADD": 89, "NONE": 32}}
+{"day": "2025-10-30", "items": 38, "cost": {"calls": 296, "prompt_tokens": 307780, "completion_tokens": 14936, "latency": 1054.3520271011273, "ADD": 102, "UPDATE": 41, "NONE": 21, "DELETE": 1}}
+{"day": "2025-10-31", "items": 19, "cost": {"calls": 172, "prompt_tokens": 186582, "completion_tokens": 13053, "latency": 862.051814201744, "UPDATE": 27, "ADD": 55, "NONE": 81}}
+{"day": "2025-11-01", "items": 3, "cost": {"calls": 49, "prompt_tokens": 51344, "completion_tokens": 2892, "latency": 199.09577810025957, "ADD": 13, "UPDATE": 10, "NONE": 10}}
+{"day": "2025-11-02", "items": 4, "cost": {"calls": 73, "prompt_tokens": 77048, "completion_tokens": 5129, "latency": 338.4207224000513, "ADD": 21, "UPDATE": 12, "NONE": 31}}
+{"day": "2025-11-03", "items": 30, "cost": {"calls": 176, "prompt_tokens": 190528, "completion_tokens": 11546, "latency": 779.0858377996567, "ADD": 57, "UPDATE": 24, "NONE": 62}}
+{"day": "2025-11-04", "items": 26, "cost": {"calls": 220, "prompt_tokens": 231345, "completion_tokens": 11669, "latency": 809.8523136000578, "ADD": 70, "UPDATE": 34, "NONE": 31}}
+{"day": "2025-11-05", "items": 26, "cost": {"calls": 361, "prompt_tokens": 372043, "completion_tokens": 20103, "latency": 1369.613820598247, "ADD": 126, "UPDATE": 50, "NONE": 58}}
+{"day": "2025-11-06", "items": 23, "cost": {"calls": 164, "prompt_tokens": 175920, "completion_tokens": 9620, "latency": 660.2552260996663, "ADD": 51, "UPDATE": 31, "NONE": 30}}
+{"day": "2025-11-07", "items": 19, "cost": {"calls": 157, "prompt_tokens": 163888, "completion_tokens": 9012, "latency": 607.6852248999909, "ADD": 56, "UPDATE": 18, "NONE": 30}}
+{"day": "2025-11-08", "items": 0, "cost": {"calls": 0, "prompt_tokens": 0, "completion_tokens": 0, "latency": 0.0}}
+{"day": "2025-11-09", "items": 4, "cost": {"calls": 28, "prompt_tokens": 30099, "completion_tokens": 1255, "latency": 91.64157869977568, "ADD": 9, "UPDATE": 4}}
+{"day": "2025-11-10", "items": 22, "cost": {"calls": 212, "prompt_tokens": 220495, "completion_tokens": 12188, "latency": 832.0261888998643, "ADD": 64, "UPDATE": 40, "NONE": 41}}
+{"day": "2025-11-11", "items": 27, "cost": {"calls": 172, "prompt_tokens": 181018, "completion_tokens": 9032, "latency": 620.1832766987695, "ADD": 66, "UPDATE": 15, "NONE": 20}}
+{"day": "2025-11-12", "items": 27, "cost": {"calls": 285, "prompt_tokens": 305829, "completion_tokens": 17104, "latency": 1216.1514512004026, "ADD": 83, "UPDATE": 51, "NONE": 64}}
+{"day": "2025-11-13", "items": 34, "cost": {"calls": 303, "prompt_tokens": 320307, "completion_tokens": 17946, "latency": 1232.2574589007995, "ADD": 96, "UPDATE": 48, "NONE": 73}}
+{"day": "2025-11-14", "items": 24, "cost": {"calls": 173, "prompt_tokens": 183406, "completion_tokens": 10403, "latency": 712.900828900372, "ADD": 60, "UPDATE": 22, "NONE": 39}}
+{"day": "2025-11-15", "items": 1, "cost": {"calls": 32, "prompt_tokens": 29073, "completion_tokens": 1277, "latency": 85.00219530028102, "ADD": 10, "UPDATE": 5}}
+{"day": "2025-11-16", "items": 1, "cost": {"calls": 30, "prompt_tokens": 27566, "completion_tokens": 1322, "latency": 85.73362219973093, "ADD": 12, "UPDATE": 2}}
+{"day": "2025-11-17", "items": 21, "cost": {"calls": 153, "prompt_tokens": 166334, "completion_tokens": 9511, "latency": 653.639067299578, "ADD": 40, "NONE": 42, "UPDATE": 35}}
+{"day": "2025-11-18", "items": 31, "cost": {"calls": 359, "prompt_tokens": 377712, "completion_tokens": 17941, "latency": 1265.2943354004592, "UPDATE": 61, "ADD": 110, "NONE": 34}}
+{"day": "2025-11-19", "items": 25, "cost": {"calls": 279, "prompt_tokens": 300932, "completion_tokens": 17778, "latency": 1213.6664109001558, "UPDATE": 52, "ADD": 82, "NONE": 76}}
+{"day": "2025-11-20", "items": 42, "cost": {"calls": 422, "prompt_tokens": 448429, "completion_tokens": 24767, "latency": 1704.685287200878, "ADD": 123, "UPDATE": 80, "NONE": 81, "DELETE": 5}}
+{"day": "2025-11-21", "items": 22, "cost": {"calls": 158, "prompt_tokens": 168010, "completion_tokens": 7987, "latency": 567.4755965001889, "ADD": 50, "UPDATE": 25, "NONE": 11, "DELETE": 1}}
+{"day": "2025-11-22", "items": 7, "cost": {"calls": 80, "prompt_tokens": 80653, "completion_tokens": 3670, "latency": 256.1562669997921, "UPDATE": 15, "ADD": 24}}
+{"day": "2025-11-23", "items": 2, "cost": {"calls": 28, "prompt_tokens": 25874, "completion_tokens": 1188, "latency": 77.09474349991223, "UPDATE": 4, "ADD": 9}}
+{"day": "2025-11-24", "items": 26, "cost": {"calls": 307, "prompt_tokens": 322264, "completion_tokens": 16806, "latency": 1197.9661481014405, "UPDATE": 60, "ADD": 91, "NONE": 43}}
+{"day": "2025-11-25", "items": 26, "cost": {"calls": 252, "prompt_tokens": 270811, "completion_tokens": 15533, "latency": 1059.0957113002733, "ADD": 82, "UPDATE": 38, "NONE": 51}}
+{"day": "2025-11-26", "items": 23, "cost": {"calls": 387, "prompt_tokens": 416297, "completion_tokens": 29249, "latency": 1912.7501866997552, "ADD": 92, "UPDATE": 91, "NONE": 207}}
+{"day": "2025-11-27", "items": 37, "cost": {"calls": 325, "prompt_tokens": 344805, "completion_tokens": 18983, "latency": 1300.2395419012112, "ADD": 96, "UPDATE": 55, "NONE": 65}}
+{"day": "2025-11-28", "items": 15, "cost": {"calls": 124, "prompt_tokens": 134304, "completion_tokens": 7673, "latency": 515.8238776002094, "ADD": 40, "UPDATE": 18, "NONE": 31}}
+{"day": "2025-11-29", "items": 2, "cost": {"calls": 32, "prompt_tokens": 30397, "completion_tokens": 1924, "latency": 123.38152309956256, "ADD": 8, "UPDATE": 7, "NONE": 10}}
+{"day": "2025-11-30", "items": 1, "cost": {"calls": 12, "prompt_tokens": 9837, "completion_tokens": 464, "latency": 29.955131199818563, "ADD": 5}}
+{"day": "2025-12-01", "items": 29, "cost": {"calls": 292, "prompt_tokens": 313964, "completion_tokens": 17940, "latency": 1218.7539413993236, "ADD": 80, "UPDATE": 59, "NONE": 81}}
+{"day": "2025-12-02", "items": 26, "cost": {"calls": 213, "prompt_tokens": 228579, "completion_tokens": 13300, "latency": 898.9269383007851, "ADD": 65, "UPDATE": 37, "NONE": 60, "DELETE": 1}}
+{"day": "2025-12-03", "items": 31, "cost": {"calls": 327, "prompt_tokens": 345729, "completion_tokens": 18395, "latency": 1277.2722186998767, "UPDATE": 50, "ADD": 109, "NONE": 53}}
+{"day": "2025-12-04", "items": 36, "cost": {"calls": 279, "prompt_tokens": 299927, "completion_tokens": 17125, "latency": 1182.805172701645, "UPDATE": 57, "ADD": 76, "NONE": 71}}
+{"day": "2025-12-05", "items": 18, "cost": {"calls": 171, "prompt_tokens": 182779, "completion_tokens": 11289, "latency": 757.7603866006577, "UPDATE": 28, "ADD": 55, "NONE": 61}}
+{"day": "2025-12-06", "items": 3, "cost": {"calls": 57, "prompt_tokens": 58854, "completion_tokens": 3784, "latency": 244.36947869995575, "ADD": 15, "UPDATE": 11, "NONE": 23}}
+{"day": "2025-12-07", "items": 1, "cost": {"calls": 18, "prompt_tokens": 15928, "completion_tokens": 791, "latency": 52.824904900009386, "UPDATE": 6, "ADD": 2}}
+{"day": "2025-12-08", "items": 19, "cost": {"calls": 223, "prompt_tokens": 235823, "completion_tokens": 13420, "latency": 901.5869089991172, "ADD": 63, "UPDATE": 42, "NONE": 62}}
+{"day": "2025-12-09", "items": 33, "cost": {"calls": 309, "prompt_tokens": 331505, "completion_tokens": 18688, "latency": 1289.6812603993408, "ADD": 88, "NONE": 73, "UPDATE": 57}}
+{"day": "2025-12-10", "items": 34, "cost": {"calls": 356, "prompt_tokens": 376245, "completion_tokens": 19855, "latency": 1380.0256283009646, "ADD": 120, "UPDATE": 49, "NONE": 51}}
+{"day": "2025-12-11", "items": 39, "cost": {"calls": 292, "prompt_tokens": 308721, "completion_tokens": 15983, "latency": 1116.43888419965, "ADD": 89, "UPDATE": 49, "NONE": 41, "DELETE": 1}}
+{"day": "2025-12-12", "items": 21, "cost": {"calls": 182, "prompt_tokens": 195028, "completion_tokens": 11853, "latency": 802.2169008986747, "UPDATE": 35, "NONE": 58, "ADD": 51}}
+{"day": "2025-12-13", "items": 1, "cost": {"calls": 14, "prompt_tokens": 12071, "completion_tokens": 575, "latency": 39.85017969981593, "ADD": 2, "UPDATE": 4}}
+{"day": "2025-12-14", "items": 1, "cost": {"calls": 28, "prompt_tokens": 24914, "completion_tokens": 1058, "latency": 69.61817020016701, "UPDATE": 4, "ADD": 9}}
+{"day": "2025-12-15", "items": 37, "cost": {"calls": 366, "prompt_tokens": 392864, "completion_tokens": 21274, "latency": 1441.7547474019168, "ADD": 117, "UPDATE": 55, "NONE": 73}}
+{"day": "2025-12-16", "items": 28, "cost": {"calls": 243, "prompt_tokens": 254801, "completion_tokens": 13579, "latency": 940.2120946998435, "ADD": 71, "UPDATE": 47, "NONE": 41, "DELETE": 1}}
+{"day": "2025-12-17", "items": 42, "cost": {"calls": 387, "prompt_tokens": 411714, "completion_tokens": 20994, "latency": 1433.2627868986776, "UPDATE": 67, "ADD": 115, "NONE": 59}}
+{"day": "2025-12-18", "items": 37, "cost": {"calls": 317, "prompt_tokens": 339618, "completion_tokens": 18299, "latency": 1242.3696368004805, "ADD": 93, "UPDATE": 57, "NONE": 70}}
+{"day": "2025-12-19", "items": 23, "cost": {"calls": 152, "prompt_tokens": 158994, "completion_tokens": 7808, "latency": 534.7163380002198, "ADD": 57, "UPDATE": 16, "NONE": 9}}
+{"day": "2025-12-20", "items": 2, "cost": {"calls": 34, "prompt_tokens": 34180, "completion_tokens": 2408, "latency": 156.07502580010046, "ADD": 11, "NONE": 20, "UPDATE": 4}}
+{"day": "2025-12-21", "items": 2, "cost": {"calls": 51, "prompt_tokens": 48994, "completion_tokens": 2082, "latency": 139.21096569969066, "ADD": 21, "UPDATE": 3}}
+{"day": "2025-12-22", "items": 24, "cost": {"calls": 164, "prompt_tokens": 171987, "completion_tokens": 10625, "latency": 715.3895297999755, "UPDATE": 38, "ADD": 44, "NONE": 49}}
+{"day": "2025-12-23", "items": 17, "cost": {"calls": 102, "prompt_tokens": 108262, "completion_tokens": 5772, "latency": 414.56759960007685, "UPDATE": 18, "ADD": 31, "NONE": 10}}
+{"day": "2025-12-24", "items": 4, "cost": {"calls": 36, "prompt_tokens": 36600, "completion_tokens": 1814, "latency": 133.8129703996964, "UPDATE": 9, "ADD": 8}}
+{"day": "2025-12-25", "items": 0, "cost": {"calls": 0, "prompt_tokens": 0, "completion_tokens": 0, "latency": 0.0}}
+{"day": "2025-12-26", "items": 3, "cost": {"calls": 41, "prompt_tokens": 42707, "completion_tokens": 3600, "latency": 231.3668042001541, "ADD": 5, "UPDATE": 14, "NONE": 30}}
+{"day": "2025-12-27", "items": 3, "cost": {"calls": 42, "prompt_tokens": 41277, "completion_tokens": 1875, "latency": 127.91525240042806, "ADD": 15, "UPDATE": 5}}
+{"day": "2025-12-28", "items": 3, "cost": {"calls": 36, "prompt_tokens": 35034, "completion_tokens": 1876, "latency": 130.37729269967426, "UPDATE": 8, "ADD": 9, "NONE": 1}}
+{"day": "2025-12-29", "items": 16, "cost": {"calls": 170, "prompt_tokens": 179437, "completion_tokens": 10045, "latency": 684.8600765996441, "ADD": 62, "NONE": 42, "UPDATE": 20}}
+{"day": "2025-12-30", "items": 9, "cost": {"calls": 76, "prompt_tokens": 78956, "completion_tokens": 3946, "latency": 267.55878579962507, "ADD": 28, "UPDATE": 8, "NONE": 11}}
+{"day": "2025-12-31", "items": 4, "cost": {"calls": 50, "prompt_tokens": 52292, "completion_tokens": 3575, "latency": 243.37147679968794, "UPDATE": 16, "ADD": 9, "NONE": 20}}
+{"day": "2026-01-01", "items": 3, "cost": {"calls": 45, "prompt_tokens": 44518, "completion_tokens": 2706, "latency": 185.26848099985594, "ADD": 11, "UPDATE": 10, "NONE": 10, "DELETE": 1}}
+{"day": "2026-01-02", "items": 4, "cost": {"calls": 24, "prompt_tokens": 23963, "completion_tokens": 1253, "latency": 90.38221469992419, "ADD": 7, "UPDATE": 4}}
+{"day": "2026-01-03", "items": 4, "cost": {"calls": 46, "prompt_tokens": 43157, "completion_tokens": 1923, "latency": 131.2987120999396, "ADD": 16, "UPDATE": 6}}
+{"day": "2026-01-04", "items": 0, "cost": {"calls": 0, "prompt_tokens": 0, "completion_tokens": 0, "latency": 0.0}}
+{"day": "2026-01-05", "items": 12, "cost": {"calls": 96, "prompt_tokens": 103656, "completion_tokens": 6384, "latency": 445.6880984001482, "NONE": 32, "ADD": 30, "UPDATE": 14}}
+{"day": "2026-01-06", "items": 8, "cost": {"calls": 84, "prompt_tokens": 84300, "completion_tokens": 4274, "latency": 300.802476800508, "ADD": 31, "UPDATE": 9, "NONE": 10}}
+{"day": "2026-01-07", "items": 12, "cost": {"calls": 82, "prompt_tokens": 85230, "completion_tokens": 3892, "latency": 307.0133436997361, "ADD": 26, "UPDATE": 13}}
+{"day": "2026-01-08", "items": 18, "cost": {"calls": 138, "prompt_tokens": 151240, "completion_tokens": 9909, "latency": 676.3110854007309, "UPDATE": 27, "ADD": 35, "NONE": 62}}
+{"day": "2026-01-09", "items": 16, "cost": {"calls": 100, "prompt_tokens": 103549, "completion_tokens": 6252, "latency": 426.4803590009577, "ADD": 31, "UPDATE": 17, "NONE": 21}}
+{"day": "2026-01-10", "items": 0, "cost": {"calls": 0, "prompt_tokens": 0, "completion_tokens": 0, "latency": 0.0}}
+{"day": "2026-01-11", "items": 3, "cost": {"calls": 51, "prompt_tokens": 52220, "completion_tokens": 2371, "latency": 197.45353159996355, "ADD": 17, "UPDATE": 7, "NONE": 1}}
+{"day": "2026-01-12", "items": 20, "cost": {"calls": 157, "prompt_tokens": 166623, "completion_tokens": 9057, "latency": 634.5660165993097, "ADD": 47, "UPDATE": 29, "NONE": 31}}
+{"day": "2026-01-13", "items": 20, "cost": {"calls": 210, "prompt_tokens": 222543, "completion_tokens": 13118, "latency": 875.3752151981973, "UPDATE": 39, "ADD": 58, "NONE": 65}}
+{"day": "2026-01-14", "items": 22, "cost": {"calls": 267, "prompt_tokens": 280166, "completion_tokens": 16302, "latency": 1106.9362654002698, "ADD": 75, "UPDATE": 53, "NONE": 81}}
+{"day": "2026-01-15", "items": 28, "cost": {"calls": 225, "prompt_tokens": 237184, "completion_tokens": 13820, "latency": 940.3525247997809, "ADD": 66, "UPDATE": 40, "NONE": 62}}
+{"day": "2026-01-16", "items": 23, "cost": {"calls": 157, "prompt_tokens": 173823, "completion_tokens": 9721, "latency": 687.3455014994026, "ADD": 44, "UPDATE": 29, "NONE": 41}}
+{"day": "2026-01-17", "items": 5, "cost": {"calls": 32, "prompt_tokens": 34830, "completion_tokens": 1451, "latency": 108.40499170010217, "ADD": 8, "UPDATE": 7}}
+{"day": "2026-01-18", "items": 1, "cost": {"calls": 18, "prompt_tokens": 15570, "completion_tokens": 1259, "latency": 78.20276909984572, "ADD": 3, "UPDATE": 6, "NONE": 9}}
+{"day": "2026-01-19", "items": 23, "cost": {"calls": 647, "prompt_tokens": 659776, "completion_tokens": 38016, "latency": 2581.162288100607, "ADD": 259, "UPDATE": 64, "NONE": 67, "json_errors": 1}}
+{"day": "2026-01-20", "items": 29, "cost": {"calls": 251, "prompt_tokens": 268726, "completion_tokens": 13758, "latency": 997.9387506995217, "UPDATE": 57, "ADD": 68, "NONE": 33}}
+{"day": "2026-01-21", "items": 22, "cost": {"calls": 367, "prompt_tokens": 374609, "completion_tokens": 19506, "latency": 1406.2092193005224, "ADD": 123, "UPDATE": 56, "NONE": 40}}
+{"day": "2026-01-22", "items": 35, "cost": {"calls": 273, "prompt_tokens": 288513, "completion_tokens": 15470, "latency": 1079.1019640993204, "UPDATE": 52, "ADD": 79, "NONE": 52, "DELETE": 1}}
+{"day": "2026-01-23", "items": 18, "cost": {"calls": 155, "prompt_tokens": 161279, "completion_tokens": 9738, "latency": 662.5963016003627, "UPDATE": 27, "ADD": 46, "NONE": 39}}
+{"day": "2026-01-24", "items": 2, "cost": {"calls": 29, "prompt_tokens": 27840, "completion_tokens": 2379, "latency": 153.30217789976516, "ADD": 8, "UPDATE": 5, "NONE": 20}}
+{"day": "2026-01-25", "items": 0, "cost": {"calls": 0, "prompt_tokens": 0, "completion_tokens": 0, "latency": 0.0}}
+{"day": "2026-01-26", "items": 26, "cost": {"calls": 288, "prompt_tokens": 294805, "completion_tokens": 15483, "latency": 1076.3889358001118, "ADD": 92, "UPDATE": 49, "NONE": 43}}
+{"day": "2026-01-27", "items": 28, "cost": {"calls": 251, "prompt_tokens": 267693, "completion_tokens": 14659, "latency": 1049.0856793978548, "UPDATE": 43, "ADD": 76, "NONE": 52}}
+{"day": "2026-01-28", "items": 23, "cost": {"calls": 247, "prompt_tokens": 266181, "completion_tokens": 15843, "latency": 1137.2639037989952, "UPDATE": 39, "ADD": 78, "NONE": 72}}
+{"day": "2026-01-29", "items": 27, "cost": {"calls": 257, "prompt_tokens": 279168, "completion_tokens": 18268, "latency": 1236.5345520003807, "ADD": 75, "UPDATE": 46, "NONE": 102}}
+{"day": "2026-01-30", "items": 18, "cost": {"calls": 147, "prompt_tokens": 154506, "completion_tokens": 8652, "latency": 617.8405148997866, "ADD": 42, "UPDATE": 28, "NONE": 30}}
+{"day": "2026-01-31", "items": 5, "cost": {"calls": 75, "prompt_tokens": 78471, "completion_tokens": 3434, "latency": 274.76956189939165, "ADD": 32, "UPDATE": 4}}
+{"day": "2026-02-01", "items": 2, "cost": {"calls": 28, "prompt_tokens": 25559, "completion_tokens": 1226, "latency": 86.22000460029757, "ADD": 9, "UPDATE": 4}}
+{"day": "2026-02-02", "items": 18, "cost": {"calls": 159, "prompt_tokens": 162977, "completion_tokens": 8562, "latency": 628.2104016990221, "ADD": 44, "UPDATE": 32, "NONE": 20}}
+{"day": "2026-02-03", "items": 33, "cost": {"calls": 262, "prompt_tokens": 282232, "completion_tokens": 17482, "latency": 1219.0198211994439, "ADD": 75, "UPDATE": 48, "NONE": 90}}
+{"day": "2026-02-04", "items": 30, "cost": {"calls": 243, "prompt_tokens": 262784, "completion_tokens": 14208, "latency": 1037.6682086005624, "ADD": 73, "UPDATE": 42, "NONE": 52}}
+{"day": "2026-02-05", "items": 34, "cost": {"calls": 317, "prompt_tokens": 339643, "completion_tokens": 19061, "latency": 1378.303052598193, "ADD": 96, "UPDATE": 55, "NONE": 64, "DELETE": 1}}
+{"day": "2026-02-06", "items": 22, "cost": {"calls": 180, "prompt_tokens": 189605, "completion_tokens": 10007, "latency": 687.4517843993797, "ADD": 62, "UPDATE": 26, "NONE": 24}}
+{"day": "2026-02-07", "items": 2, "cost": {"calls": 39, "prompt_tokens": 39061, "completion_tokens": 2236, "latency": 150.6940914001089, "ADD": 11, "NONE": 10, "UPDATE": 7}}
+{"day": "2026-02-08", "items": 3, "cost": {"calls": 33, "prompt_tokens": 34525, "completion_tokens": 2186, "latency": 167.6957207996013, "ADD": 8, "UPDATE": 7, "NONE": 10}}
+{"day": "2026-02-09", "items": 18, "cost": {"calls": 244, "prompt_tokens": 252754, "completion_tokens": 13597, "latency": 941.0532008996003, "ADD": 83, "UPDATE": 38, "NONE": 30}}
+{"day": "2026-02-10", "items": 21, "cost": {"calls": 203, "prompt_tokens": 215704, "completion_tokens": 13509, "latency": 912.2782138989975, "ADD": 53, "UPDATE": 42, "NONE": 72}}
+{"day": "2026-02-11", "items": 20, "cost": {"calls": 146, "prompt_tokens": 153625, "completion_tokens": 7601, "latency": 519.4520232996359, "ADD": 49, "UPDATE": 21, "NONE": 20}}
+{"day": "2026-02-12", "items": 26, "cost": {"calls": 300, "prompt_tokens": 315505, "completion_tokens": 18155, "latency": 1215.3386694018875, "ADD": 99, "UPDATE": 43, "NONE": 83, "DELETE": 1}}
+{"day": "2026-02-13", "items": 24, "cost": {"calls": 255, "prompt_tokens": 269950, "completion_tokens": 14336, "latency": 1004.9663165983627, "ADD": 70, "UPDATE": 51, "NONE": 43}}
+{"day": "2026-02-14", "items": 6, "cost": {"calls": 43, "prompt_tokens": 46647, "completion_tokens": 2536, "latency": 177.6601276998934, "ADD": 14, "UPDATE": 6, "NONE": 10}}
+{"day": "2026-02-15", "items": 2, "cost": {"calls": 39, "prompt_tokens": 40615, "completion_tokens": 3546, "latency": 229.03867260023625, "ADD": 12, "NONE": 31, "UPDATE": 5}}
+{"day": "2026-02-16", "items": 16, "cost": {"calls": 141, "prompt_tokens": 150310, "completion_tokens": 9002, "latency": 610.1039226989376, "ADD": 46, "NONE": 42, "UPDATE": 20}}
+{"day": "2026-02-17", "items": 14, "cost": {"calls": 125, "prompt_tokens": 133473, "completion_tokens": 7076, "latency": 494.4696884003237, "ADD": 33, "UPDATE": 25, "NONE": 21}}
+{"day": "2026-02-18", "items": 16, "cost": {"calls": 158, "prompt_tokens": 175613, "completion_tokens": 12735, "latency": 830.425700799833, "UPDATE": 27, "ADD": 46, "NONE": 92}}
+{"day": "2026-02-19", "items": 23, "cost": {"calls": 187, "prompt_tokens": 196128, "completion_tokens": 9432, "latency": 674.8339787011307, "ADD": 59, "UPDATE": 30, "NONE": 12, "DELETE": 1}}
+{"day": "2026-02-20", "items": 19, "cost": {"calls": 139, "prompt_tokens": 147248, "completion_tokens": 8197, "latency": 561.2555963994193, "ADD": 51, "UPDATE": 14, "NONE": 30}}
+{"day": "2026-02-21", "items": 1, "cost": {"calls": 30, "prompt_tokens": 32134, "completion_tokens": 3033, "latency": 189.27335230025255, "ADD": 9, "NONE": 31, "UPDATE": 3}}
+{"day": "2026-02-22", "items": 1, "cost": {"calls": 31, "prompt_tokens": 30574, "completion_tokens": 1502, "latency": 115.60375049982936, "UPDATE": 4, "ADD": 10, "NONE": 1}}
+{"day": "2026-02-23", "items": 16, "cost": {"calls": 199, "prompt_tokens": 210069, "completion_tokens": 12448, "latency": 849.0992372004688, "ADD": 57, "UPDATE": 36, "NONE": 51}}
+{"day": "2026-02-24", "items": 37, "cost": {"calls": 317, "prompt_tokens": 349745, "completion_tokens": 24479, "latency": 1616.8458129999708, "ADD": 77, "NONE": 174, "UPDATE": 72}}
+{"day": "2026-02-25", "items": 32, "cost": {"calls": 272, "prompt_tokens": 292191, "completion_tokens": 17061, "latency": 1169.7512864013277, "ADD": 82, "UPDATE": 46, "NONE": 72}}
+{"day": "2026-02-26", "items": 24, "cost": {"calls": 161, "prompt_tokens": 172795, "completion_tokens": 9858, "latency": 689.9989338997674, "ADD": 47, "UPDATE": 29, "NONE": 42}}
+{"day": "2026-02-27", "items": 17, "cost": {"calls": 94, "prompt_tokens": 102644, "completion_tokens": 5563, "latency": 383.7981134000519, "ADD": 31, "UPDATE": 13, "NONE": 20}}
+{"day": "2026-02-28", "items": 6, "cost": {"calls": 39, "prompt_tokens": 39161, "completion_tokens": 2452, "latency": 162.4377847998425, "UPDATE": 4, "NONE": 11, "ADD": 14}}
+{"day": "2026-03-01", "items": 7, "cost": {"calls": 52, "prompt_tokens": 52083, "completion_tokens": 2547, "latency": 176.01960479979692, "UPDATE": 8, "ADD": 17}}
+{"day": "2026-03-02", "items": 24, "cost": {"calls": 164, "prompt_tokens": 173306, "completion_tokens": 9421, "latency": 658.4077026998381, "UPDATE": 26, "ADD": 53, "NONE": 30}}
+{"day": "2026-03-03", "items": 21, "cost": {"calls": 155, "prompt_tokens": 160938, "completion_tokens": 8512, "latency": 599.4162673997065, "ADD": 47, "UPDATE": 31, "NONE": 20}}
+{"day": "2026-03-04", "items": 21, "cost": {"calls": 176, "prompt_tokens": 187031, "completion_tokens": 12465, "latency": 814.6836307998619, "UPDATE": 39, "ADD": 44, "NONE": 78}}
+{"day": "2026-03-05", "items": 44, "cost": {"calls": 769, "prompt_tokens": 814191, "completion_tokens": 42449, "latency": 2889.8634849009445, "ADD": 252, "UPDATE": 122, "NONE": 91}}
+{"day": "2026-03-06", "items": 25, "cost": {"calls": 133, "prompt_tokens": 139589, "completion_tokens": 6609, "latency": 453.37656360002234, "ADD": 47, "UPDATE": 16, "NONE": 10}}
+{"day": "2026-03-07", "items": 5, "cost": {"calls": 66, "prompt_tokens": 67827, "completion_tokens": 4207, "latency": 284.61302530058475, "UPDATE": 19, "ADD": 13, "NONE": 20}}
+{"day": "2026-03-08", "items": 6, "cost": {"calls": 76, "prompt_tokens": 76120, "completion_tokens": 4508, "latency": 292.50417090031027, "UPDATE": 12, "ADD": 25, "NONE": 20}}
+{"day": "2026-03-09", "items": 22, "cost": {"calls": 193, "prompt_tokens": 207321, "completion_tokens": 12996, "latency": 888.841488698764, "UPDATE": 41, "ADD": 50, "NONE": 71}}
+{"day": "2026-03-10", "items": 26, "cost": {"calls": 234, "prompt_tokens": 248225, "completion_tokens": 13259, "latency": 918.7132749993124, "ADD": 64, "UPDATE": 50, "NONE": 40, "DELETE": 1}}
+{"day": "2026-03-11", "items": 31, "cost": {"calls": 205, "prompt_tokens": 214834, "completion_tokens": 11248, "latency": 782.3664088004662, "ADD": 69, "UPDATE": 30, "NONE": 30}}
+{"day": "2026-03-12", "items": 26, "cost": {"calls": 125, "prompt_tokens": 136298, "completion_tokens": 6899, "latency": 474.41996330101085, "UPDATE": 18, "ADD": 44, "NONE": 11}}
+{"day": "2026-03-13", "items": 25, "cost": {"calls": 360, "prompt_tokens": 378254, "completion_tokens": 21891, "latency": 1494.356154599087, "ADD": 99, "UPDATE": 73, "NONE": 103}}
+{"day": "2026-03-14", "items": 1, "cost": {"calls": 24, "prompt_tokens": 23354, "completion_tokens": 1576, "latency": 100.49471510024797, "ADD": 6, "UPDATE": 4, "NONE": 11}}
+{"day": "2026-03-15", "items": 5, "cost": {"calls": 53, "prompt_tokens": 54141, "completion_tokens": 4054, "latency": 253.43888290019655, "ADD": 13, "UPDATE": 12, "NONE": 30}}
+{"day": "2026-03-16", "items": 34, "cost": {"calls": 276, "prompt_tokens": 291406, "completion_tokens": 14289, "latency": 998.1178285020475, "ADD": 76, "UPDATE": 59, "NONE": 20}}
+{"day": "2026-03-17", "items": 30, "cost": {"calls": 576, "prompt_tokens": 608672, "completion_tokens": 44326, "latency": 2927.450755402179, "ADD": 173, "UPDATE": 100, "NONE": 152, "json_errors": 1}}
+{"day": "2026-03-18", "items": 28, "cost": {"calls": 308, "prompt_tokens": 326486, "completion_tokens": 18910, "latency": 1286.2296610013725, "ADD": 80, "NONE": 81, "UPDATE": 65}}
+{"day": "2026-03-19", "items": 45, "cost": {"calls": 1136, "prompt_tokens": 1153321, "completion_tokens": 64623, "latency": 4219.1690768985745, "json_errors": 1, "ADD": 486, "UPDATE": 74, "NONE": 70}}
+{"day": "2026-03-20", "items": 21, "cost": {"calls": 172, "prompt_tokens": 185833, "completion_tokens": 11203, "latency": 745.6255649002959, "ADD": 50, "UPDATE": 31, "NONE": 51}}
+{"day": "2026-03-21", "items": 4, "cost": {"calls": 66, "prompt_tokens": 63829, "completion_tokens": 3025, "latency": 206.81580599984068, "UPDATE": 18, "ADD": 15}}
+{"day": "2026-03-22", "items": 3, "cost": {"calls": 69, "prompt_tokens": 70313, "completion_tokens": 3787, "latency": 260.7931463002409, "ADD": 20, "UPDATE": 14, "NONE": 10}}
+{"day": "2026-03-23", "items": 25, "cost": {"calls": 207, "prompt_tokens": 217229, "completion_tokens": 11696, "latency": 853.0669937006924, "UPDATE": 43, "ADD": 56, "NONE": 33}}
+{"day": "2026-03-24", "items": 30, "cost": {"calls": 308, "prompt_tokens": 335857, "completion_tokens": 24326, "latency": 1577.4790890995314, "UPDATE": 53, "ADD": 87, "NONE": 181}}
+{"day": "2026-03-25", "items": 49, "cost": {"calls": 471, "prompt_tokens": 517579, "completion_tokens": 34254, "latency": 2305.8422583007464, "UPDATE": 88, "ADD": 130, "NONE": 224}}
+{"day": "2026-03-26", "items": 66, "cost": {"calls": 557, "prompt_tokens": 598363, "completion_tokens": 30960, "latency": 2156.157429402111, "ADD": 154, "UPDATE": 109, "NONE": 99}}
+{"day": "2026-03-27", "items": 30, "cost": {"calls": 153, "prompt_tokens": 164854, "completion_tokens": 9451, "latency": 647.7428695005557, "ADD": 41, "UPDATE": 31, "NONE": 39}}
+{"day": "2026-03-28", "items": 2, "cost": {"calls": 46, "prompt_tokens": 44818, "completion_tokens": 2130, "latency": 145.187825399732, "ADD": 11, "UPDATE": 11}}
+{"day": "2026-03-29", "items": 2, "cost": {"calls": 28, "prompt_tokens": 27265, "completion_tokens": 1440, "latency": 103.80432859967138, "ADD": 8, "UPDATE": 5}}
+{"day": "2026-03-30", "items": 26, "cost": {"calls": 231, "prompt_tokens": 250412, "completion_tokens": 12724, "latency": 893.5830653009839, "ADD": 63, "UPDATE": 45, "NONE": 36}}
+{"day": "2026-03-31", "items": 26, "cost": {"calls": 216, "prompt_tokens": 238105, "completion_tokens": 18581, "latency": 1192.9445233008996, "ADD": 50, "UPDATE": 48, "NONE": 142}}
+{"day": "2026-04-01", "items": 37, "cost": {"calls": 208, "prompt_tokens": 220211, "completion_tokens": 11305, "latency": 799.1358348995577, "ADD": 56, "UPDATE": 44, "NONE": 20}}
+{"day": "2026-04-02", "items": 32, "cost": {"calls": 260, "prompt_tokens": 274474, "completion_tokens": 14081, "latency": 992.1709984996864, "UPDATE": 44, "ADD": 80, "NONE": 31}}
+{"day": "2026-04-03", "items": 5, "cost": {"calls": 42, "prompt_tokens": 42795, "completion_tokens": 2175, "latency": 157.3010139994211, "UPDATE": 12, "ADD": 10}}
+{"day": "2026-04-04", "items": 2, "cost": {"calls": 42, "prompt_tokens": 45283, "completion_tokens": 4373, "latency": 273.78616130032304, "UPDATE": 9, "ADD": 9, "NONE": 40}}
+{"day": "2026-04-05", "items": 5, "cost": {"calls": 45, "prompt_tokens": 48892, "completion_tokens": 2792, "latency": 199.1261363001004, "UPDATE": 17, "ADD": 4, "NONE": 10}}
+{"day": "2026-04-06", "items": 2, "cost": {"calls": 26, "prompt_tokens": 25942, "completion_tokens": 1825, "latency": 117.16110049999952, "UPDATE": 4, "ADD": 7, "NONE": 11}}
+{"day": "2026-04-07", "items": 19, "cost": {"calls": 121, "prompt_tokens": 127602, "completion_tokens": 7677, "latency": 513.1488930997583, "ADD": 30, "UPDATE": 31, "NONE": 31}}
+{"day": "2026-04-08", "items": 18, "cost": {"calls": 90, "prompt_tokens": 97890, "completion_tokens": 5624, "latency": 377.97064239980693, "ADD": 28, "UPDATE": 14, "NONE": 30}}
+{"day": "2026-04-09", "items": 27, "cost": {"calls": 298, "prompt_tokens": 314238, "completion_tokens": 20239, "latency": 1347.3889882997764, "ADD": 71, "UPDATE": 72, "NONE": 111}}
+{"day": "2026-04-10", "items": 12, "cost": {"calls": 91, "prompt_tokens": 93653, "completion_tokens": 4408, "latency": 306.7267300002445, "ADD": 31, "UPDATE": 12, "NONE": 1}}
+{"day": "2026-04-11", "items": 4, "cost": {"calls": 100, "prompt_tokens": 102014, "completion_tokens": 5054, "latency": 349.3148540002565, "ADD": 32, "UPDATE": 15, "NONE": 11}}
+{"day": "2026-04-12", "items": 6, "cost": {"calls": 81, "prompt_tokens": 83741, "completion_tokens": 4524, "latency": 314.5749843998692, "UPDATE": 16, "ADD": 23, "NONE": 10}}
+{"day": "2026-04-13", "items": 23, "cost": {"calls": 203, "prompt_tokens": 219048, "completion_tokens": 11214, "latency": 794.7173042002087, "ADD": 56, "UPDATE": 45, "NONE": 22}}
+{"day": "2026-04-14", "items": 25, "cost": {"calls": 223, "prompt_tokens": 235497, "completion_tokens": 12098, "latency": 851.6922609994114, "UPDATE": 39, "ADD": 67, "NONE": 30}}
+{"day": "2026-04-15", "items": 38, "cost": {"calls": 319, "prompt_tokens": 340957, "completion_tokens": 20162, "latency": 1380.602065100018, "ADD": 81, "UPDATE": 73, "NONE": 90}}
+{"day": "2026-04-16", "items": 25, "cost": {"calls": 275, "prompt_tokens": 287905, "completion_tokens": 14919, "latency": 1044.8674954019689, "ADD": 79, "UPDATE": 54, "NONE": 31}}
+{"day": "2026-04-17", "items": 15, "cost": {"calls": 92, "prompt_tokens": 98665, "completion_tokens": 5971, "latency": 424.8888327002786, "UPDATE": 23, "ADD": 21, "NONE": 29}}
+{"day": "2026-04-18", "items": 1, "cost": {"calls": 26, "prompt_tokens": 23643, "completion_tokens": 1059, "latency": 72.14337520011445, "ADD": 9, "UPDATE": 3}}
+{"day": "2026-04-19", "items": 1, "cost": {"calls": 13, "prompt_tokens": 11863, "completion_tokens": 1094, "latency": 67.47008180008338, "ADD": 3, "NONE": 10, "UPDATE": 2}}
+{"day": "2026-04-20", "items": 10, "cost": {"calls": 105, "prompt_tokens": 111562, "completion_tokens": 7533, "latency": 513.6629303997329, "ADD": 25, "UPDATE": 23, "NONE": 50}}
+{"day": "2026-04-21", "items": 15, "cost": {"calls": 189, "prompt_tokens": 196646, "completion_tokens": 10871, "latency": 758.4540602001096, "ADD": 48, "UPDATE": 42, "NONE": 42}}
+{"day": "2026-04-22", "items": 27, "cost": {"calls": 275, "prompt_tokens": 289817, "completion_tokens": 15006, "latency": 1097.3292120999072, "ADD": 83, "UPDATE": 51, "NONE": 32}}
+{"day": "2026-04-23", "items": 26, "cost": {"calls": 175, "prompt_tokens": 186647, "completion_tokens": 9744, "latency": 720.4240456996376, "UPDATE": 32, "NONE": 22, "ADD": 52}}
+{"day": "2026-04-24", "items": 10, "cost": {"calls": 91, "prompt_tokens": 93588, "completion_tokens": 4922, "latency": 359.14903700034887, "ADD": 25, "UPDATE": 18, "NONE": 11}}
+{"day": "2026-04-25", "items": 1, "cost": {"calls": 44, "prompt_tokens": 43121, "completion_tokens": 3187, "latency": 199.76185930007213, "ADD": 14, "NONE": 20, "UPDATE": 6}}
+{"day": "2026-04-26", "items": 1, "cost": {"calls": 17, "prompt_tokens": 15437, "completion_tokens": 1203, "latency": 74.32009109980586, "ADD": 4, "UPDATE": 3, "NONE": 10}}
+{"day": "2026-04-27", "items": 13, "cost": {"calls": 130, "prompt_tokens": 141944, "completion_tokens": 11280, "latency": 731.0091712996478, "UPDATE": 23, "ADD": 37, "NONE": 92}}
+{"day": "2026-04-28", "items": 13, "cost": {"calls": 148, "prompt_tokens": 156340, "completion_tokens": 8712, "latency": 602.8262427000604, "ADD": 43, "UPDATE": 24, "NONE": 33}}
+{"day": "2026-04-29", "items": 17, "cost": {"calls": 193, "prompt_tokens": 204686, "completion_tokens": 10924, "latency": 745.3492134996056, "ADD": 56, "UPDATE": 35, "NONE": 39}}
+{"day": "2026-04-30", "items": 35, "cost": {"calls": 373, "prompt_tokens": 407750, "completion_tokens": 29456, "latency": 1994.0614153997037, "ADD": 96, "UPDATE": 75, "NONE": 210}}
+{"day": "2026-05-01", "items": 14, "cost": {"calls": 110, "prompt_tokens": 112909, "completion_tokens": 6725, "latency": 439.94598739987856, "ADD": 32, "UPDATE": 20, "NONE": 31}}
+{"day": "2026-05-02", "items": 2, "cost": {"calls": 37, "prompt_tokens": 38859, "completion_tokens": 2856, "latency": 186.20313849970722, "UPDATE": 6, "NONE": 22, "ADD": 11}}
+{"day": "2026-05-03", "items": 2, "cost": {"calls": 32, "prompt_tokens": 29307, "completion_tokens": 1309, "latency": 81.06222060007632, "ADD": 9, "UPDATE": 6}}
+{"day": "2026-05-04", "items": 7, "cost": {"calls": 52, "prompt_tokens": 52384, "completion_tokens": 3477, "latency": 229.17452319996255, "ADD": 17, "UPDATE": 10, "NONE": 10}}
+{"day": "2026-05-05", "items": 19, "cost": {"calls": 104, "prompt_tokens": 112789, "completion_tokens": 6920, "latency": 458.41974759973914, "ADD": 30, "UPDATE": 18, "NONE": 41}}
+{"day": "2026-05-06", "items": 11, "cost": {"calls": 58, "prompt_tokens": 60869, "completion_tokens": 2741, "latency": 200.3318220998641, "ADD": 15, "UPDATE": 13}}
+{"day": "2026-05-07", "items": 21, "cost": {"calls": 102, "prompt_tokens": 111070, "completion_tokens": 7253, "latency": 486.1663672006992, "UPDATE": 23, "ADD": 25, "NONE": 40}}
+{"day": "2026-05-08", "items": 23, "cost": {"calls": 196, "prompt_tokens": 206826, "completion_tokens": 10447, "latency": 723.2073801004273, "ADD": 63, "UPDATE": 30, "NONE": 23}}
+{"day": "2026-05-09", "items": 4, "cost": {"calls": 40, "prompt_tokens": 38029, "completion_tokens": 1752, "latency": 118.84615410020763, "UPDATE": 15, "ADD": 4}}
+{"day": "2026-05-10", "items": 3, "cost": {"calls": 60, "prompt_tokens": 58784, "completion_tokens": 2657, "latency": 184.64784470015977, "ADD": 18, "UPDATE": 11}}
+{"day": "2026-05-11", "items": 22, "cost": {"calls": 181, "prompt_tokens": 191264, "completion_tokens": 9277, "latency": 668.6861099990807, "UPDATE": 36, "ADD": 51, "NONE": 11}}
+{"day": "2026-05-12", "items": 31, "cost": {"calls": 266, "prompt_tokens": 277623, "completion_tokens": 14305, "latency": 1052.4586357992423, "ADD": 90, "NONE": 22, "UPDATE": 37}}
+{"day": "2026-05-13", "items": 18, "cost": {"calls": 202, "prompt_tokens": 209006, "completion_tokens": 11260, "latency": 818.1970900989227, "ADD": 56, "UPDATE": 41, "NONE": 42, "DELETE": 1}}
+{"day": "2026-05-14", "items": 32, "cost": {"calls": 326, "prompt_tokens": 338057, "completion_tokens": 19031, "latency": 1283.6485846988012, "ADD": 103, "UPDATE": 54, "NONE": 69}}
+{"day": "2026-05-15", "items": 23, "cost": {"calls": 197, "prompt_tokens": 207406, "completion_tokens": 11338, "latency": 792.0669681991224, "UPDATE": 42, "ADD": 51, "NONE": 50}}
+{"day": "2026-05-16", "items": 2, "cost": {"calls": 42, "prompt_tokens": 45250, "completion_tokens": 4328, "latency": 266.31447730019283, "ADD": 9, "UPDATE": 10, "NONE": 42}}
+{"day": "2026-05-17", "items": 2, "cost": {"calls": 46, "prompt_tokens": 43380, "completion_tokens": 1945, "latency": 130.1813875993557, "ADD": 12, "UPDATE": 10}}
+{"day": "2026-05-18", "items": 26, "cost": {"calls": 269, "prompt_tokens": 289114, "completion_tokens": 17609, "latency": 1184.388950599886, "ADD": 80, "UPDATE": 45, "NONE": 83}}
+{"day": "2026-05-19", "items": 30, "cost": {"calls": 336, "prompt_tokens": 358970, "completion_tokens": 19422, "latency": 1344.6542277993965, "UPDATE": 63, "ADD": 98, "NONE": 53}}
+{"day": "2026-05-20", "items": 42, "cost": {"calls": 388, "prompt_tokens": 407295, "completion_tokens": 20601, "latency": 1463.8995975999228, "ADD": 105, "UPDATE": 81, "NONE": 41}}
+{"day": "2026-05-21", "items": 49, "cost": {"calls": 560, "prompt_tokens": 591719, "completion_tokens": 34566, "latency": 2342.448163399553, "ADD": 161, "UPDATE": 104, "NONE": 142, "DELETE": 1}}
+{"day": "2026-05-22", "items": 21, "cost": {"calls": 207, "prompt_tokens": 211328, "completion_tokens": 10980, "latency": 769.555171299609, "ADD": 69, "UPDATE": 31, "NONE": 20}}
+{"day": "2026-05-23", "items": 3, "cost": {"calls": 39, "prompt_tokens": 42744, "completion_tokens": 4112, "latency": 253.13851750000373, "ADD": 7, "UPDATE": 9, "NONE": 41}}
+{"day": "2026-05-24", "items": 3, "cost": {"calls": 53, "prompt_tokens": 53928, "completion_tokens": 3098, "latency": 206.41506970056585, "ADD": 17, "UPDATE": 10, "NONE": 10}}
+{"day": "2026-05-25", "items": 1, "cost": {"calls": 27, "prompt_tokens": 25693, "completion_tokens": 1689, "latency": 104.65419660009839, "ADD": 7, "UPDATE": 5, "NONE": 10}}
+{"day": "2026-05-26", "items": 18, "cost": {"calls": 152, "prompt_tokens": 157846, "completion_tokens": 8087, "latency": 560.5520930999762, "ADD": 47, "UPDATE": 26, "NONE": 11}}
+{"day": "2026-05-27", "items": 14, "cost": {"calls": 190, "prompt_tokens": 194272, "completion_tokens": 11033, "latency": 791.9034402997357, "ADD": 53, "NONE": 41, "UPDATE": 38}}
+{"day": "2026-05-28", "items": 24, "cost": {"calls": 213, "prompt_tokens": 225455, "completion_tokens": 11781, "latency": 815.8091633990582, "ADD": 58, "UPDATE": 43, "NONE": 30, "DELETE": 1}}
+{"day": "2026-05-29", "items": 15, "cost": {"calls": 109, "prompt_tokens": 115443, "completion_tokens": 5609, "latency": 408.4284622002153, "ADD": 41, "UPDATE": 12, "NONE": 10}}
+{"day": "2026-05-30", "items": 2, "cost": {"calls": 49, "prompt_tokens": 51791, "completion_tokens": 4251, "latency": 293.2586677004279, "ADD": 12, "UPDATE": 11, "NONE": 30}}
+{"day": "2026-05-31", "items": 3, "cost": {"calls": 47, "prompt_tokens": 49230, "completion_tokens": 3330, "latency": 223.7395739997592, "UPDATE": 10, "DELETE": 1, "NONE": 21, "ADD": 11}}
+{"day": "2026-06-01", "items": 12, "cost": {"calls": 157, "prompt_tokens": 163729, "completion_tokens": 9940, "latency": 662.6612173002726, "ADD": 49, "NONE": 52, "UPDATE": 24}}
+{"day": "2026-06-02", "items": 18, "cost": {"calls": 274, "prompt_tokens": 285725, "completion_tokens": 13809, "latency": 946.82832150029, "ADD": 88, "UPDATE": 41, "NONE": 32}}
+{"day": "2026-06-03", "items": 31, "cost": {"calls": 307, "prompt_tokens": 330054, "completion_tokens": 18936, "latency": 1316.842032500969, "UPDATE": 65, "ADD": 78, "NONE": 86}}
+{"day": "2026-06-04", "items": 38, "cost": {"calls": 274, "prompt_tokens": 289153, "completion_tokens": 15683, "latency": 1077.627723599638, "ADD": 81, "UPDATE": 51, "NONE": 51}}
+{"day": "2026-06-05", "items": 12, "cost": {"calls": 103, "prompt_tokens": 109091, "completion_tokens": 6098, "latency": 410.9986439998084, "ADD": 40, "UPDATE": 9, "NONE": 21}}
+{"day": "2026-06-06", "items": 2, "cost": {"calls": 39, "prompt_tokens": 40174, "completion_tokens": 2298, "latency": 160.5178159004673, "UPDATE": 6, "ADD": 12, "NONE": 10}}
+{"day": "2026-06-07", "items": 2, "cost": {"calls": 40, "prompt_tokens": 40566, "completion_tokens": 3003, "latency": 189.89030609969373, "ADD": 11, "UPDATE": 7, "NONE": 20}}
+{"day": "2026-06-08", "items": 32, "cost": {"calls": 330, "prompt_tokens": 347708, "completion_tokens": 18497, "latency": 1276.061530201057, "ADD": 91, "UPDATE": 66, "NONE": 63}}
+{"day": "2026-06-09", "items": 35, "cost": {"calls": 377, "prompt_tokens": 403698, "completion_tokens": 22982, "latency": 1583.3284391997547, "ADD": 102, "UPDATE": 80, "NONE": 92, "DELETE": 1}}
+{"day": "2026-06-10", "items": 31, "cost": {"calls": 314, "prompt_tokens": 331141, "completion_tokens": 17934, "latency": 1243.4699658001975, "ADD": 96, "UPDATE": 53, "NONE": 50}}
+{"day": "2026-06-11", "items": 37, "cost": {"calls": 256, "prompt_tokens": 276090, "completion_tokens": 14257, "latency": 986.2446139005973, "ADD": 79, "UPDATE": 43, "NONE": 33}}
+{"day": "2026-06-12", "items": 33, "cost": {"calls": 311, "prompt_tokens": 323127, "completion_tokens": 17128, "latency": 1173.7536725003931, "ADD": 103, "UPDATE": 46, "NONE": 51}}
+{"day": "2026-06-13", "items": 3, "cost": {"calls": 152, "prompt_tokens": 149099, "completion_tokens": 8031, "latency": 500.03350970052736, "UPDATE": 9, "ADD": 66}}
+{"day": "2026-06-14", "items": 6, "cost": {"calls": 84, "prompt_tokens": 87075, "completion_tokens": 5754, "latency": 372.9218316994514, "ADD": 22, "UPDATE": 16, "NONE": 40}}
+{"day": "2026-06-15", "items": 30, "cost": {"calls": 269, "prompt_tokens": 285688, "completion_tokens": 15922, "latency": 1097.9827798003234, "UPDATE": 49, "ADD": 80, "NONE": 62}}
+{"day": "2026-06-16", "items": 35, "cost": {"calls": 213, "prompt_tokens": 227176, "completion_tokens": 13222, "latency": 919.4471983005607, "UPDATE": 41, "ADD": 60, "NONE": 49}}
+{"day": "2026-06-17", "items": 22, "cost": {"calls": 207, "prompt_tokens": 222074, "completion_tokens": 12083, "latency": 854.3152944002525, "ADD": 61, "UPDATE": 38, "NONE": 30}}
+{"day": "2026-06-18", "items": 33, "cost": {"calls": 267, "prompt_tokens": 280112, "completion_tokens": 14801, "latency": 1019.5029761990179, "ADD": 66, "UPDATE": 60, "NONE": 41}}
+{"day": "2026-06-19", "items": 28, "cost": {"calls": 278, "prompt_tokens": 293745, "completion_tokens": 14698, "latency": 1021.4238791006338, "ADD": 85, "UPDATE": 50, "NONE": 31}}
+{"day": "2026-06-20", "items": 1, "cost": {"calls": 24, "prompt_tokens": 21628, "completion_tokens": 984, "latency": 62.80121910020012, "ADD": 8, "UPDATE": 3}}
+{"day": "2026-06-21", "items": 2, "cost": {"calls": 31, "prompt_tokens": 31376, "completion_tokens": 1971, "latency": 127.79626760004204, "UPDATE": 3, "ADD": 11, "NONE": 10}}
+{"day": "2026-06-22", "items": 19, "cost": {"calls": 218, "prompt_tokens": 228301, "completion_tokens": 13092, "latency": 881.3117108993723, "ADD": 64, "UPDATE": 39, "NONE": 50}}
+{"day": "2026-06-23", "items": 19, "cost": {"calls": 193, "prompt_tokens": 204559, "completion_tokens": 10248, "latency": 717.9550232009615, "ADD": 58, "UPDATE": 35, "NONE": 20}}
+{"day": "2026-06-24", "items": 27, "cost": {"calls": 248, "prompt_tokens": 263780, "completion_tokens": 15157, "latency": 1043.7991193001806, "ADD": 69, "NONE": 51, "UPDATE": 52}}
+{"day": "2026-06-25", "items": 43, "cost": {"calls": 333, "prompt_tokens": 353364, "completion_tokens": 18941, "latency": 1302.8269567988968, "UPDATE": 56, "ADD": 102, "NONE": 62}}
+{"day": "2026-06-26", "items": 23, "cost": {"calls": 214, "prompt_tokens": 230329, "completion_tokens": 14664, "latency": 969.1928798994188, "ADD": 61, "UPDATE": 40, "NONE": 80}}
+{"day": "2026-06-27", "items": 2, "cost": {"calls": 51, "prompt_tokens": 51811, "completion_tokens": 2274, "latency": 159.03418219990502, "ADD": 17, "UPDATE": 7}}
+{"day": "2026-06-28", "items": 3, "cost": {"calls": 36, "prompt_tokens": 36261, "completion_tokens": 1740, "latency": 117.30195029963808, "UPDATE": 4, "ADD": 13}}
+{"day": "2026-06-29", "items": 29, "cost": {"calls": 268, "prompt_tokens": 284013, "completion_tokens": 17891, "latency": 1211.6680538999801, "UPDATE": 58, "ADD": 69, "NONE": 91}}
+{"day": "2026-06-30", "items": 25, "cost": {"calls": 271, "prompt_tokens": 287257, "completion_tokens": 16938, "latency": 1169.4534361997867, "UPDATE": 51, "ADD": 76, "NONE": 80}}
+{"day": "2026-07-01", "items": 26, "cost": {"calls": 248, "prompt_tokens": 269103, "completion_tokens": 17280, "latency": 1142.308291799658, "ADD": 70, "UPDATE": 47, "NONE": 101}}
+{"day": "2026-07-02", "items": 42, "cost": {"calls": 270, "prompt_tokens": 292776, "completion_tokens": 15868, "latency": 1110.3208397006676, "UPDATE": 49, "ADD": 76, "NONE": 53}}
+{"day": "2026-07-03", "items": 23, "cost": {"calls": 174, "prompt_tokens": 187584, "completion_tokens": 9669, "latency": 674.3346784999386, "ADD": 44, "UPDATE": 40, "NONE": 21}}
+{"day": "2026-07-04", "items": 0, "cost": {"calls": 0, "prompt_tokens": 0, "completion_tokens": 0, "latency": 0.0}}
+{"day": "2026-07-05", "items": 3, "cost": {"calls": 36, "prompt_tokens": 35240, "completion_tokens": 1587, "latency": 111.89245090012294, "ADD": 11, "UPDATE": 6}}
+{"day": "2026-07-06", "items": 15, "cost": {"calls": 180, "prompt_tokens": 195280, "completion_tokens": 11776, "latency": 813.9141371994303, "UPDATE": 42, "ADD": 41, "NONE": 63}}
+{"day": "2026-07-07", "items": 37, "cost": {"calls": 307, "prompt_tokens": 323178, "completion_tokens": 18467, "latency": 1239.2486538999829, "UPDATE": 59, "ADD": 86, "NONE": 81}}
+{"day": "2026-07-08", "items": 36, "cost": {"calls": 407, "prompt_tokens": 429177, "completion_tokens": 24338, "latency": 1668.723977200346, "UPDATE": 93, "ADD": 104, "NONE": 95, "DELETE": 1}}
+{"day": "2026-07-09", "items": 29, "cost": {"calls": 251, "prompt_tokens": 263831, "completion_tokens": 14185, "latency": 984.8624103002314, "ADD": 83, "UPDATE": 36, "NONE": 41}}
+{"day": "2026-07-10", "items": 24, "cost": {"calls": 242, "prompt_tokens": 253099, "completion_tokens": 13776, "latency": 942.514322300848, "ADD": 78, "UPDATE": 39, "NONE": 40}}
+{"day": "2026-07-11", "items": 3, "cost": {"calls": 38, "prompt_tokens": 37576, "completion_tokens": 1889, "latency": 129.35313260016855, "ADD": 12, "UPDATE": 6}}
+{"day": "2026-07-12", "items": 3, "cost": {"calls": 38, "prompt_tokens": 36565, "completion_tokens": 2397, "latency": 154.98746949994654, "ADD": 12, "UPDATE": 7, "NONE": 9}}
+{"day": "2026-07-13", "items": 37, "cost": {"calls": 436, "prompt_tokens": 466111, "completion_tokens": 28664, "latency": 1918.995324901649, "ADD": 114, "UPDATE": 89, "NONE": 145}}
+{"day": "2026-07-14", "items": 35, "cost": {"calls": 338, "prompt_tokens": 355923, "completion_tokens": 20827, "latency": 1395.8277375989182, "ADD": 98, "UPDATE": 63, "NONE": 90}}
+{"day": "2026-07-15", "items": 40, "cost": {"calls": 385, "prompt_tokens": 402439, "completion_tokens": 22257, "latency": 1516.6372693992673, "ADD": 114, "UPDATE": 75, "NONE": 71}}
+{"day": "2026-07-16", "items": 44, "cost": {"calls": 386, "prompt_tokens": 403895, "completion_tokens": 22182, "latency": 1526.3673562997035, "ADD": 99, "UPDATE": 97, "NONE": 60}}
+{"day": "2026-07-17", "items": 13, "cost": {"calls": 87, "prompt_tokens": 93196, "completion_tokens": 5414, "latency": 365.9787641013143, "ADD": 21, "UPDATE": 20, "NONE": 22}}
+{"day": "2026-07-18", "items": 0, "cost": {"calls": 0, "prompt_tokens": 0, "completion_tokens": 0, "latency": 0.0}}
+{"day": "2026-07-19", "items": 0, "cost": {"calls": 0, "prompt_tokens": 0, "completion_tokens": 0, "latency": 0.0}}
+{"day": "2026-07-20", "items": 23, "cost": {"calls": 142, "prompt_tokens": 148392, "completion_tokens": 7626, "latency": 540.5968760003832, "ADD": 37, "UPDATE": 31, "NONE": 20, "DELETE": 1}}
+{"day": "2026-07-21", "items": 32, "cost": {"calls": 203, "prompt_tokens": 216949, "completion_tokens": 13038, "latency": 878.2710239001552, "ADD": 55, "UPDATE": 50, "NONE": 51, "DELETE": 3}}
+{"day": "2026-07-22", "items": 24, "cost": {"calls": 275, "prompt_tokens": 292417, "completion_tokens": 18130, "latency": 1214.5840239014328, "ADD": 73, "UPDATE": 56, "NONE": 102}}
+{"day": "2026-07-23", "items": 27, "cost": {"calls": 507, "prompt_tokens": 518058, "completion_tokens": 29162, "latency": 1886.1147335006688, "UPDATE": 92, "DELETE": 1, "ADD": 157, "NONE": 48}}
+{"day": "2026-07-24", "items": 15, "cost": {"calls": 112, "prompt_tokens": 121355, "completion_tokens": 6799, "latency": 469.17662099993504, "UPDATE": 22, "ADD": 31, "NONE": 23}}
+{"day": "2026-07-25", "items": 1, "cost": {"calls": 27, "prompt_tokens": 25810, "completion_tokens": 1808, "latency": 118.79671079992578, "UPDATE": 7, "ADD": 6, "NONE": 10}}
+{"day": "2026-07-26", "items": 0, "cost": {"calls": 0, "prompt_tokens": 0, "completion_tokens": 0, "latency": 0.0}}
+{"day": "2026-07-27", "items": 19, "cost": {"calls": 199, "prompt_tokens": 208494, "completion_tokens": 10270, "latency": 716.0408100998764, "ADD": 57, "UPDATE": 39, "NONE": 12}}
+{"day": "2026-07-28", "items": 23, "cost": {"calls": 177, "prompt_tokens": 185472, "completion_tokens": 8868, "latency": 605.5139608003448, "ADD": 59, "UPDATE": 26, "NONE": 10}}
+{"day": "2026-07-29", "items": 24, "cost": {"calls": 185, "prompt_tokens": 200132, "completion_tokens": 11231, "latency": 777.1045222003432, "ADD": 58, "UPDATE": 29, "NONE": 40}}
+{"day": "2026-07-30", "items": 25, "cost": {"calls": 159, "prompt_tokens": 170114, "completion_tokens": 9096, "latency": 639.033783000685, "UPDATE": 31, "ADD": 44, "NONE": 21}}
+{"day": "2026-07-31", "items": 14, "cost": {"calls": 102, "prompt_tokens": 106941, "completion_tokens": 5855, "latency": 403.3692046994821, "UPDATE": 17, "ADD": 32, "NONE": 20}}
+{"day": "2026-08-01", "items": 2, "cost": {"calls": 34, "prompt_tokens": 31699, "completion_tokens": 1421, "latency": 99.34479909995257, "ADD": 10, "UPDATE": 6}}
+{"day": "2026-08-02", "items": 1, "cost": {"calls": 34, "prompt_tokens": 33911, "completion_tokens": 2544, "latency": 164.76135899983547, "ADD": 8, "UPDATE": 7, "NONE": 20}}
+{"day": "2026-08-03", "items": 11, "cost": {"calls": 104, "prompt_tokens": 106792, "completion_tokens": 5970, "latency": 407.47023439979546, "ADD": 29, "UPDATE": 22, "NONE": 20}}
+{"day": "2026-08-04", "items": 20, "cost": {"calls": 194, "prompt_tokens": 205430, "completion_tokens": 11450, "latency": 776.848573899259, "NONE": 42, "UPDATE": 38, "ADD": 53}}
+{"day": "2026-08-05", "items": 13, "cost": {"calls": 92, "prompt_tokens": 98667, "completion_tokens": 4406, "latency": 313.7214789000006, "ADD": 33, "UPDATE": 11}}
+{"day": "2026-08-06", "items": 16, "cost": {"calls": 85, "prompt_tokens": 91749, "completion_tokens": 4547, "latency": 317.2442483997095, "ADD": 25, "UPDATE": 15, "NONE": 10}}
+{"day": "2026-08-07", "items": 12, "cost": {"calls": 107, "prompt_tokens": 113566, "completion_tokens": 7192, "latency": 473.189879100015, "ADD": 29, "UPDATE": 20, "NONE": 42}}
+{"day": "2026-08-08", "items": 1, "cost": {"calls": 48, "prompt_tokens": 45888, "completion_tokens": 2345, "latency": 155.51691489993075, "ADD": 10, "UPDATE": 13}}
+{"day": "2026-08-09", "items": 1, "cost": {"calls": 30, "prompt_tokens": 28614, "completion_tokens": 1299, "latency": 85.74721619976697, "ADD": 11, "UPDATE": 3}}
+{"day": "2026-08-10", "items": 19, "cost": {"calls": 180, "prompt_tokens": 192348, "completion_tokens": 9298, "latency": 660.0776419001452, "ADD": 47, "UPDATE": 39, "NONE": 11}}
+{"day": "2026-08-11", "items": 15, "cost": {"calls": 93, "prompt_tokens": 101688, "completion_tokens": 6391, "latency": 429.3188730998708, "UPDATE": 17, "ADD": 25, "NONE": 40, "DELETE": 1}}
+{"day": "2026-08-12", "items": 16, "cost": {"calls": 152, "prompt_tokens": 160879, "completion_tokens": 9231, "latency": 627.9680180008288, "ADD": 44, "UPDATE": 28, "NONE": 30}}
+{"day": "2026-08-13", "items": 13, "cost": {"calls": 93, "prompt_tokens": 99200, "completion_tokens": 5988, "latency": 402.3564426997936, "UPDATE": 24, "ADD": 21, "NONE": 32}}
+{"day": "2026-08-14", "items": 14, "cost": {"calls": 117, "prompt_tokens": 123623, "completion_tokens": 6313, "latency": 452.0915237991527, "ADD": 38, "UPDATE": 17, "NONE": 10}}
+{"day": "2026-08-15", "items": 0, "cost": {"calls": 0, "prompt_tokens": 0, "completion_tokens": 0, "latency": 0.0}}
+{"day": "2026-08-16", "items": 1, "cost": {"calls": 29, "prompt_tokens": 28339, "completion_tokens": 1846, "latency": 122.63798940020888, "UPDATE": 5, "ADD": 8, "NONE": 10}}
+{"day": "2026-08-17", "items": 11, "cost": {"calls": 90, "prompt_tokens": 92293, "completion_tokens": 3988, "latency": 281.11770279937616, "ADD": 26, "UPDATE": 17}}
+{"day": "2026-08-18", "items": 12, "cost": {"calls": 101, "prompt_tokens": 107229, "completion_tokens": 5431, "latency": 376.7225939997765, "ADD": 32, "UPDATE": 17, "NONE": 12}}
+{"day": "2026-08-19", "items": 18, "cost": {"calls": 204, "prompt_tokens": 211840, "completion_tokens": 11047, "latency": 767.8946540008143, "ADD": 63, "UPDATE": 42, "NONE": 20}}
+{"day": "2026-08-20", "items": 21, "cost": {"calls": 161, "prompt_tokens": 167989, "completion_tokens": 10714, "latency": 701.8739795997277, "ADD": 44, "UPDATE": 34, "NONE": 58}}
+{"day": "2026-08-21", "items": 14, "cost": {"calls": 106, "prompt_tokens": 108730, "completion_tokens": 4947, "latency": 356.25893940111575, "UPDATE": 20, "ADD": 32}}
+{"day": "2026-08-22", "items": 0, "cost": {"calls": 0, "prompt_tokens": 0, "completion_tokens": 0, "latency": 0.0}}
+{"day": "2026-08-23", "items": 2, "cost": {"calls": 49, "prompt_tokens": 47557, "completion_tokens": 2721, "latency": 194.78780399994224, "UPDATE": 9, "ADD": 14, "NONE": 10}}
+{"day": "2026-08-24", "items": 20, "cost": {"calls": 180, "prompt_tokens": 188784, "completion_tokens": 10530, "latency": 745.3125837999687, "ADD": 50, "UPDATE": 36, "NONE": 33}}
+{"day": "2026-08-25", "items": 14, "cost": {"calls": 167, "prompt_tokens": 171629, "completion_tokens": 9467, "latency": 655.6073102999252, "ADD": 60, "UPDATE": 20, "NONE": 31}}
+{"day": "2026-08-26", "items": 22, "cost": {"calls": 192, "prompt_tokens": 205833, "completion_tokens": 11723, "latency": 805.7414904002846, "NONE": 51, "ADD": 52, "UPDATE": 38}}
+{"day": "2026-08-27", "items": 18, "cost": {"calls": 177, "prompt_tokens": 187133, "completion_tokens": 11892, "latency": 809.0841049993466, "UPDATE": 33, "ADD": 49, "NONE": 62}}
+{"day": "2026-08-28", "items": 18, "cost": {"calls": 157, "prompt_tokens": 163080, "completion_tokens": 9156, "latency": 677.1927917006024, "UPDATE": 27, "ADD": 51, "NONE": 31}}
+{"day": "2026-08-29", "items": 0, "cost": {"calls": 0, "prompt_tokens": 0, "completion_tokens": 0, "latency": 0.0}}
+{"day": "2026-08-30", "items": 1, "cost": {"calls": 24, "prompt_tokens": 22656, "completion_tokens": 1057, "latency": 81.609039100317, "UPDATE": 5, "ADD": 6}}
+{"day": "2026-08-31", "items": 7, "cost": {"calls": 69, "prompt_tokens": 72568, "completion_tokens": 3947, "latency": 278.75788950050276, "ADD": 20, "UPDATE": 12, "NONE": 10}}
+{"day": "2026-09-01", "items": 21, "cost": {"calls": 130, "prompt_tokens": 139934, "completion_tokens": 8371, "latency": 576.8994870004159, "ADD": 36, "UPDATE": 27, "NONE": 29}}
+{"day": "2026-09-02", "items": 17, "cost": {"calls": 114, "prompt_tokens": 123181, "completion_tokens": 7265, "latency": 492.6982803988914, "ADD": 40, "UPDATE": 13, "NONE": 31}}
+{"day": "2026-09-03", "items": 21, "cost": {"calls": 1526, "prompt_tokens": 1559916, "completion_tokens": 90247, "latency": 6028.089673802558, "json_errors": 2, "ADD": 708, "UPDATE": 47, "NONE": 45}}
+{"day": "2026-09-04", "items": 17, "cost": {"calls": 179, "prompt_tokens": 189387, "completion_tokens": 9912, "latency": 694.7157089995171, "NONE": 33, "ADD": 48, "UPDATE": 36}}
+{"day": "2026-09-05", "items": 2, "cost": {"calls": 35, "prompt_tokens": 34275, "completion_tokens": 2249, "latency": 171.75353050006987, "ADD": 9, "UPDATE": 8, "NONE": 10}}
+{"day": "2026-09-06", "items": 1, "cost": {"calls": 29, "prompt_tokens": 27985, "completion_tokens": 1730, "latency": 115.34315370054398, "UPDATE": 6, "NONE": 10, "ADD": 7}}
+{"day": "2026-09-07", "items": 21, "cost": {"calls": 176, "prompt_tokens": 186999, "completion_tokens": 10734, "latency": 730.273647500611, "ADD": 40, "UPDATE": 43, "NONE": 50}}
+{"day": "2026-09-08", "items": 32, "cost": {"calls": 288, "prompt_tokens": 305795, "completion_tokens": 16932, "latency": 1177.749332401499, "UPDATE": 58, "ADD": 78, "NONE": 63, "DELETE": 2}}
+{"day": "2026-09-09", "items": 18, "cost": {"calls": 206, "prompt_tokens": 213613, "completion_tokens": 10996, "latency": 763.2884298005139, "ADD": 72, "UPDATE": 32, "NONE": 30}}
+{"day": "2026-09-10", "items": 25, "cost": {"calls": 309, "prompt_tokens": 326641, "completion_tokens": 19504, "latency": 1330.8971846985205, "UPDATE": 68, "ADD": 82, "NONE": 90, "DELETE": 1}}
+{"day": "2026-09-11", "items": 21, "cost": {"calls": 147, "prompt_tokens": 155349, "completion_tokens": 7581, "latency": 534.7090398013921, "ADD": 43, "UPDATE": 28, "DELETE": 1, "NONE": 10}}
+{"day": "2026-09-12", "items": 2, "cost": {"calls": 36, "prompt_tokens": 35051, "completion_tokens": 1702, "latency": 114.13687900006346, "ADD": 14, "UPDATE": 3}}
+{"day": "2026-09-13", "items": 3, "cost": {"calls": 41, "prompt_tokens": 42294, "completion_tokens": 2560, "latency": 175.43544820022177, "UPDATE": 7, "ADD": 12, "NONE": 10}}
+{"day": "2026-09-14", "items": 17, "cost": {"calls": 206, "prompt_tokens": 217797, "completion_tokens": 11448, "latency": 797.924731999313, "ADD": 60, "UPDATE": 38, "NONE": 33}}
+{"day": "2026-09-15", "items": 20, "cost": {"calls": 258, "prompt_tokens": 265463, "completion_tokens": 13601, "latency": 998.0415295002068, "ADD": 69, "UPDATE": 57, "NONE": 29, "DELETE": 1}}
+{"day": "2026-09-16", "items": 30, "cost": {"calls": 318, "prompt_tokens": 341130, "completion_tokens": 19859, "latency": 1376.347591698829, "UPDATE": 60, "ADD": 91, "NONE": 81}}
+{"day": "2026-09-17", "items": 34, "cost": {"calls": 268, "prompt_tokens": 288931, "completion_tokens": 14682, "latency": 1024.9859782989763, "ADD": 74, "UPDATE": 53, "NONE": 31}}
+{"day": "2026-09-18", "items": 16, "cost": {"calls": 117, "prompt_tokens": 124175, "completion_tokens": 5874, "latency": 418.5910400998809, "ADD": 32, "NONE": 12, "UPDATE": 24}}
+{"day": "2026-09-19", "items": 1, "cost": {"calls": 33, "prompt_tokens": 32390, "completion_tokens": 2071, "latency": 135.36880809986855, "ADD": 6, "UPDATE": 9, "NONE": 10}}
+{"day": "2026-09-20", "items": 2, "cost": {"calls": 52, "prompt_tokens": 51771, "completion_tokens": 2905, "latency": 191.2285528004787, "UPDATE": 8, "ADD": 16, "NONE": 11}}
+{"day": "2026-09-21", "items": 26, "cost": {"calls": 262, "prompt_tokens": 278679, "completion_tokens": 15663, "latency": 1043.8643407994998, "UPDATE": 34, "NONE": 52, "ADD": 91}}
+{"day": "2026-09-22", "items": 25, "cost": {"calls": 218, "prompt_tokens": 232638, "completion_tokens": 14282, "latency": 986.0026722980194, "ADD": 59, "UPDATE": 46, "NONE": 62, "DELETE": 1}}
+{"day": "2026-09-23", "items": 28, "cost": {"calls": 352, "prompt_tokens": 367587, "completion_tokens": 19937, "latency": 1396.3638642001044, "ADD": 93, "UPDATE": 74, "NONE": 73, "DELETE": 1}}
+{"day": "2026-09-24", "items": 43, "cost": {"calls": 306, "prompt_tokens": 324348, "completion_tokens": 17665, "latency": 1239.9003410006992, "ADD": 94, "UPDATE": 56, "NONE": 43}}
+{"day": "2026-09-25", "items": 16, "cost": {"calls": 172, "prompt_tokens": 180254, "completion_tokens": 10398, "latency": 721.7803709005843, "ADD": 40, "UPDATE": 43, "NONE": 42}}
+{"day": "2026-09-26", "items": 3, "cost": {"calls": 38, "prompt_tokens": 36290, "completion_tokens": 1799, "latency": 120.4096716000988, "UPDATE": 5, "ADD": 13}}
+{"day": "2026-09-27", "items": 7, "cost": {"calls": 56, "prompt_tokens": 57620, "completion_tokens": 2590, "latency": 187.78712369974838, "ADD": 18, "UPDATE": 9}}
+{"day": "2026-09-28", "items": 20, "cost": {"calls": 192, "prompt_tokens": 203174, "completion_tokens": 14687, "latency": 973.9307679994803, "ADD": 54, "UPDATE": 34, "NONE": 101}}
+{"day": "2026-09-29", "items": 19, "cost": {"calls": 138, "prompt_tokens": 140803, "completion_tokens": 6289, "latency": 483.00514359967883, "ADD": 35, "UPDATE": 33}}
+{"day": "2026-09-30", "items": 28, "cost": {"calls": 223, "prompt_tokens": 233313, "completion_tokens": 11982, "latency": 873.1332484013786, "ADD": 68, "UPDATE": 38, "NONE": 21}}
