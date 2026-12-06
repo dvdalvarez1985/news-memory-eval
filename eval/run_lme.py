@@ -14,6 +14,7 @@ from build.lme import to_items
 from build.questions import long_date
 from eval.memory.oracle import Oracle
 from eval.memory.mem0 import Mem0Memory
+from eval.memory.mem0_add import Mem0AddMemory
 from eval.run import STRATEGIES
 from harness.llm import Client
 from paths import LME_PATH, PROMPTS_READER_LME_PATH, QUESTIONS_DIR, RESULTS_DIR
@@ -71,8 +72,8 @@ def main():
             # una memoria nueva por pregunta. el oráculo lee las evidencias de f"{RUN_LME}.jsonl" por eso hay que pasarle el nombre
             if condition == Oracle.name:
                 memory = Oracle(RUN_LME)
-            elif condition == Mem0Memory.name:
-                memory = Mem0Memory(extract_prompt="mem0_extract_lme.txt")
+            elif condition in (Mem0Memory.name, Mem0AddMemory.name):
+                memory = STRATEGIES[condition](extract_prompt="mem0_extract_lme.txt")
             else:
                 memory = STRATEGIES[condition]()
             # es importante llevar al mismo formato para reutilizar todo lo que se pueda
@@ -101,7 +102,7 @@ def main():
                 "prompt": prompt,
             }
             # memoria que ha visto la pregunta (solo texto, sin vectores), como las fotos de las noticias
-            if condition == Mem0Memory.name:
+            if condition in (Mem0Memory.name, Mem0AddMemory.name):
                 snapshots_dir = out_dir / f"{condition}_snapshots"
                 snapshots_dir.mkdir(exist_ok=True)
                 records = [record for record, vector in memory.get_state()]

@@ -8,7 +8,7 @@ import csv
 from paths import RESULTS_DIR, QUESTIONS_DIR
 from settings import RUN_LME
 
-CONDITIONS = ["no_memory", "recent", "rag", "mem0", "oracle"]
+CONDITIONS = ["no_memory", "recent", "rag", "mem0", "mem0_add", "oracle"]
 
 def read_jsonl(path) -> list[dict]:
     with path.open(encoding="utf-8") as f:

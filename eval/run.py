@@ -20,10 +20,11 @@ from eval.memory.oracle import Oracle
 from eval.memory.recent import RecentMemory
 from eval.memory.rag import RagMemory
 from eval.memory.mem0 import Mem0Memory
+from eval.memory.mem0_add import Mem0AddMemory
 
 STRATEGIES = {NoMemory.name: NoMemory, Oracle.name: Oracle,
               RecentMemory.name: RecentMemory, RagMemory.name: RagMemory,
-              Mem0Memory.name: Mem0Memory}
+              Mem0Memory.name: Mem0Memory, Mem0AddMemory.name: Mem0AddMemory}
 
 ANSWER_FORMAT = {
     "novelty": 'Reply with only "yes" or "no".',
