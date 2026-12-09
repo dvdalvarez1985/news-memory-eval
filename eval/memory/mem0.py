@@ -1,5 +1,17 @@
 """Memoria gestionada al estilo de Mem0.
 
+update_message adapta get_update_memory_messages de mem0
+https://github.com/mem0ai/mem0/blob/94c3fe9f238f3dbf29c9ce98643bd71eb13077cd/mem0/configs/prompts.py#L406-L460
+mem0 tiene licencia Apache 2.0. Ver LICENSES/mem0-Apache-2.0.txt
+Cambios: 
+Se quitan las dos instrucciones que solo tienen sentido si la respuesta es
+la memoria entera porque en esta versión se piden solo los cambios
+(Return only the elements whose event is ADD, UPDATE or DELETE)
+El borrado se marca con DELETE. Además, se trata un solo hecho
+por mensaje, como en el Algoritmo 1 del artículo
+No se escribe la plantilla de respuesta porque el esquema EVENTS
+se pasa a ollama (sin old_memory porque el código ya lo conoce)
+
 Los recuerdos se guardan en un VectorDB, cada uno como {"text", "date", "item_ids"}.
 """
 import json

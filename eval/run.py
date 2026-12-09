@@ -146,11 +146,11 @@ def main():
                 out.write(json.dumps(row, ensure_ascii=False) + "\n")
                 out.flush()   # si se interrumpe, lo ya respondido queda escrito
                 answered += 1
-                print(f"{answered}/{len(questions)} {day} {question['question_id']} llm_response: {reader_response['content']!r} answer: {question["answer"]}")
+                print(f"{answered}/{len(questions)} {day} {question['question_id']} respuesta_llm: {reader_response['content']!r} respuesta: {question["answer"]!r}")
 
             # Foto de la memoria que han visto las preguntas del día (solo texto, sin vectores),
             # para separar en los fallos "no se guardó" de "no se recuperó"
-            if day_questions and condition == Mem0Memory.name:
+            if day_questions and condition in (Mem0Memory.name, Mem0AddMemory.name):
                 snapshots_dir = out_dir / f"{condition}_snapshots"
                 snapshots_dir.mkdir(exist_ok=True)
                 records = [record for record, vector in memory.get_state()]

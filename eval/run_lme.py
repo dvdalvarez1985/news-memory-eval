@@ -68,6 +68,7 @@ def main():
     with out_path.open("a", encoding="utf-8") as out:
         for n, question in enumerate(questions, 1):
             if question["question_id"] in done:
+                print("Ya hecho", question["question_id"])
                 continue # parchecito para saltarme los ya hechos
             # una memoria nueva por pregunta. el oráculo lee las evidencias de f"{RUN_LME}.jsonl" por eso hay que pasarle el nombre
             if condition == Oracle.name:
@@ -110,7 +111,7 @@ def main():
                     json.dump(records, f, ensure_ascii=False)
             out.write(json.dumps(row, ensure_ascii=False) + "\n")
             out.flush()
-            print(f"{n}/{len(questions)} {question['question_id']} {reader_response['content']!r} answer: {question['answer']}")
+            print(f"{n}/{len(questions)} {question['question_id']} respuesta_llm: {reader_response['content']!r} respuesta: {question['answer']!r}")
 
     print(f"Escrito {out_path}")
 
