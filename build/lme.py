@@ -12,8 +12,11 @@ from settings import RUN_LME
 def fully_annotated(instance: dict) -> bool:
     """True si todas las sesiones de evidencia tienen algún turno marcado con has_answer."""
     for session_id, session in zip(instance["haystack_session_ids"], instance["haystack_sessions"]):
+        # es una sesión de evidencia
         if session_id in instance["answer_session_ids"]:
+            # ningún turno está marcado
             if not any(turn.get("has_answer") for turn in session):
+                # se descarta la pregunta
                 return False
     return True
 
@@ -36,8 +39,10 @@ def to_items(instance: dict) -> list[dict]:
 
 def main():
     data = json.loads(LME_PATH.read_text(encoding="utf-8"))
+    # Cada pregunta tiene que cumplir tres condiciones a la vez ser del tipo correcto, que su id no termine en _abs y que fully_annotated sea True
     updates = [d for d in data if d["question_type"] == "knowledge-update" and not d["question_id"].endswith("_abs") and fully_annotated(d)]
     temporal = [d for d in data if d["question_type"] == "temporal-reasoning" and not d["question_id"].endswith("_abs") and fully_annotated(d)]
+    # todas las update y 60 temporal-reasoning
     selected = updates + random.Random(0).sample(temporal, 60)
 
     with (QUESTIONS_DIR / f"{RUN_LME}.jsonl").open("w", encoding="utf-8") as out:
