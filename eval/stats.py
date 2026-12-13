@@ -112,57 +112,72 @@ def calc_bootstrap(a_hits: list[int], b_hits: list[int], totals: list[int]) -> t
     return result.confidence_interval.low, result.confidence_interval.high
 
 
+def print_holm(names: list[str], pvalues: list[float]):
+    '''
+    Corrige con Holm los valores p de una familia.
+    names dice a qué prueba corresponde cada uno.
+    '''
+    _, p_adjusted, _, _ = multipletests(pvalues, alpha=0.05, method="holm")
+    for name, p_value in zip(names, p_adjusted):
+        print(f"- {name}: p = {p_value:.2g}")
+
+
+def calc_conditions(scores: dict, ids: list[str]) -> dict[str, list[int]]:
+    '''
+    Imprime la exactitud de cada condición con su intervalo de Wilson.
+    Devuelve condición -> lista de aciertos (1 o 0) en el orden de ids.
+    '''
+    tests = {}
+    for condition in scores:
+        test = [1 if scores[condition][i]["label"] == "correct" else 0 for i in ids]
+        low, high = calc_wilson(sum(test), len(test))
+        print(f"- {condition}: {sum(test)}/{len(test)}, {sum(test) / len(test):.1%} [{low:.1%}, {high:.1%}]")
+        tests[condition] = test
+    return tests
+
+def compare_by_fact(tests: dict, pairs: list[tuple], facts: list[str]) -> list[float]:
+    '''
+    Compara cada par en noticias. Devuelve los valores p de la permutación por cargo.
+    '''
+    pvalues = []
+    for a, b in pairs:
+        a_hits, b_hits, totals = group_by_fact(tests[a], tests[b], facts)
+        p_permutation = calc_permutation(a_hits, b_hits)
+        low, high = calc_bootstrap(a_hits, b_hits, totals)
+        difference = accuracy_difference(a_hits, b_hits, totals)
+        # McNemar supone preguntas independientes y las de un mismo cargo no lo son.
+        # Por eso se da solo como referencia y en Holm entra la permutación por cargo.
+        p_mcnemar, only_a, only_b = calc_mcnemar(tests[a], tests[b])
+        pvalues.append(p_permutation)
+        print(f"Comparación entre {a} y {b}:")
+        print(f"- diferencia: {100 * difference:+.1f} puntos porcentuales [{100 * low:+.1f}, {100 * high:+.1f}]")
+        print(f"- solo {a}: {only_a}, solo {b}: {only_b}")
+        print(f"- permutación por cargo: p = {p_permutation:.2g} (McNemar: p = {p_mcnemar:.2g})")
+    return pvalues
+
 def main():
     news = read_scores("final")
     reference = news["no_memory"]
+
+    # se quitan las preguntas que el lector acierta sin memoria (11 de 204)
+    news_ids = [i for i in sorted(reference) if reference[i]["known_without_memory"] != "1"]
+    facts = [reference[i]["fact_id"] for i in news_ids]
+
     news_all = sorted(reference)
     # ids de las preguntas que fueron respondidas correctamente sin memoria
     known = [i for i in news_all if reference[i]["known_without_memory"] == "1"]
     # ids que no fueron respondidas correctamente sin memoria (no_memory)
     unknown_news = [i for i in news_all if i not in known]
 
-    # Calcular estadísticas por condición en prueba principal
-    print("Estadísticas por condición en prueba principal:")
-    condition_stats = {}
-    for condition in news:
-        condition_stats[condition] = {"accuracy": 0, "test": [], "ic": (0, 0), "total": 0, "correct": 0, "facts": []}
-        # ids que no fueron respondidas correctamente sin memoria
-        for question_id in unknown_news:
-            row = news[condition][question_id]
-            condition_stats[condition]["total"] += 1
-            condition_stats[condition]["facts"].append(reference[question_id]["fact_id"])
-            if row["label"] == "correct":
-                condition_stats[condition]["correct"] += 1
-                condition_stats[condition]["test"].append(1)
-            else:
-                condition_stats[condition]["test"].append(0)
-        condition_stats[condition]["ic"] = calc_wilson(condition_stats[condition]["correct"], condition_stats[condition]["total"])
-        condition_stats[condition]["accuracy"] = condition_stats[condition]["correct"] / condition_stats[condition]["total"]
-        print(f"Condition: {condition}, Accuracy: {condition_stats[condition]['accuracy']:.2%}, Intervalo de Confianza: {condition_stats[condition]['ic'][0]:.2%} - {condition_stats[condition]['ic'][1]:.2%}")
+    main_names = [f"{a} y {b}" for a, b in MAIN_TEST_PAIRS]
 
-    print("\nComparaciones entre condiciones:")
-    pvalues = []
-    for pair in MAIN_TEST_PAIRS:
-        a, b = pair
-        a_hits, b_hits, totals = group_by_fact(condition_stats[a]["test"], condition_stats[b]["test"], condition_stats[a]["facts"])
-        p_permutation = calc_permutation(a_hits, b_hits)
-        pvalues.append(p_permutation)
-        low, high = calc_bootstrap(a_hits, b_hits, totals)
-        print(f"Comparación entre {a} y {b}:")
-        print(f"- permutación por cargo: p-value = {p_permutation:.2g}")
-        print(f"- bootstrap por cargo: {100 * low:+.1f} a {100 * high:+.1f} puntos")
-        difference = accuracy_difference(a_hits, b_hits, totals)
-        print(f"- diferencia: {100 * difference:+.1f} puntos")
-        
-        # McNemar supone preguntas independientes y las de un mismo cargo no lo son
-        # Por eso se da solo como referencia y en Holm entra la permutación por cargo
-        p_mcnemar, only_a, only_b = calc_mcnemar(condition_stats[a]["test"], condition_stats[b]["test"])
-        print(f"- solo {a}: {only_a}, solo {b}: {only_b}, McNemar: p = {p_mcnemar:.2g}")
+    print("Noticias, exactitud por condición:")
+    news_tests = calc_conditions(news, news_ids)
 
-    _, p_adjusted, _, _ = multipletests(pvalues, alpha=0.05, method="holm")
+    p_news = compare_by_fact(news_tests, MAIN_TEST_PAIRS, facts)
+
     print("Valor p de la permutación con Holm:")
-    for (a, b), p_value in zip(MAIN_TEST_PAIRS, p_adjusted):
-        print(f"- {a} y {b}: p = {p_value:.2g}")
+    print_holm(main_names, p_news)
 
     # Reparto de fallos con las 193 preguntas 
     # quitando las 11 que fueron respondidas correctamente sin memoria
