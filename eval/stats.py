@@ -12,6 +12,7 @@ from paths import RESULTS_DIR
 
 
 MAIN_TEST_PAIRS = [("recent", "rag"), ("recent", "mem0"), ("rag", "mem0")]
+ABLATION_PAIRS = [("mem0", "mem0_add"), ("rag", "mem0_add")]
 
 
 def read_scores(run: str) -> dict[str, dict[str, dict]]:
@@ -185,6 +186,7 @@ def main():
     lme_ids = sorted(lme["no_memory"])
 
     main_names = [f"{a} y {b}" for a, b in MAIN_TEST_PAIRS]
+    ablation_names = [f"{a} y {b}" for a, b in ABLATION_PAIRS]
 
     print("Noticias, exactitud por condición:")
     news_tests = calc_conditions(news, news_ids)
@@ -202,6 +204,17 @@ def main():
     p_lme = compare_by_question(lme_tests, MAIN_TEST_PAIRS)
     print("Valor p de McNemar con Holm:")
     print_holm(main_names, p_lme)
+
+    print("\n=== Familia C, ablación ===")
+    print("Noticias:")
+    p_news = compare_by_fact(news_tests, ABLATION_PAIRS, facts)
+    print("LongMemEval:")
+    p_lme = compare_by_question(lme_tests, ABLATION_PAIRS)
+    # un solo Holm sobre las cuatro pruebas
+    print("Valor p con Holm:")
+    names = [f"noticias, {name}" for name in ablation_names] + [f"LongMemEval, {name}" for name in ablation_names]
+    print_holm(names, p_news + p_lme)
+
 
     # Reparto de fallos con las 193 preguntas 
     # quitando las 11 que fueron respondidas correctamente sin memoria
