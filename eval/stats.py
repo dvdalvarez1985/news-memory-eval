@@ -155,6 +155,23 @@ def compare_by_fact(tests: dict, pairs: list[tuple], facts: list[str]) -> list[f
         print(f"- permutación por cargo: p = {p_permutation:.2g} (McNemar: p = {p_mcnemar:.2g})")
     return pvalues
 
+
+def compare_by_question(tests: dict, pairs: list[tuple]) -> list[float]:
+    '''
+    Compara cada par y devuelve los valores p de McNemar.
+    '''
+    pvalues = []
+    for a, b in pairs:
+        p_mcnemar, only_a, only_b = calc_mcnemar(tests[a], tests[b])
+        difference = (sum(tests[b]) - sum(tests[a])) / len(tests[a])
+        pvalues.append(p_mcnemar)
+        print(f"Comparación entre {a} y {b}:")
+        print(f"- diferencia: {100 * difference:+.1f} puntos porcentuales")
+        print(f"- solo {a}: {only_a}, solo {b}: {only_b}")
+        print(f"- McNemar: p = {p_mcnemar:.2g}")
+    return pvalues
+
+
 def main():
     news = read_scores("final")
     reference = news["no_memory"]
@@ -163,27 +180,34 @@ def main():
     news_ids = [i for i in sorted(reference) if reference[i]["known_without_memory"] != "1"]
     facts = [reference[i]["fact_id"] for i in news_ids]
 
-    news_all = sorted(reference)
-    # ids de las preguntas que fueron respondidas correctamente sin memoria
-    known = [i for i in news_all if reference[i]["known_without_memory"] == "1"]
-    # ids que no fueron respondidas correctamente sin memoria (no_memory)
-    unknown_news = [i for i in news_all if i not in known]
+    lme = read_scores("final_lme")
+    # sin memoria no acierta ninguna, así que entran las 130
+    lme_ids = sorted(lme["no_memory"])
 
     main_names = [f"{a} y {b}" for a, b in MAIN_TEST_PAIRS]
 
     print("Noticias, exactitud por condición:")
     news_tests = calc_conditions(news, news_ids)
+    print("\nLongMemEval, exactitud por condición:")
+    lme_tests = calc_conditions(lme, lme_ids)
 
+    print("\n=== Familia A, noticias ===")
     p_news = compare_by_fact(news_tests, MAIN_TEST_PAIRS, facts)
-
     print("Valor p de la permutación con Holm:")
     print_holm(main_names, p_news)
+
+    # En LongMemEval, cada pregunta tiene su propio historial
+    # y su propia memoria, así que son independientes.
+    print("\n=== Familia B, LongMemEval ===")
+    p_lme = compare_by_question(lme_tests, MAIN_TEST_PAIRS)
+    print("Valor p de McNemar con Holm:")
+    print_holm(main_names, p_lme)
 
     # Reparto de fallos con las 193 preguntas 
     # quitando las 11 que fueron respondidas correctamente sin memoria
     print("\nReparto de los fallos:")
     for condition in news:
-        labels = Counter(news[condition][i]["label"] for i in unknown_news)
+        labels = Counter(news[condition][i]["label"] for i in news_ids)
         print(f"- {condition}: desactualizada {labels['stale']}, errónea {labels['wrong']}, abstención {labels['abstained']}")
 
 
