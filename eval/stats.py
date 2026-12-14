@@ -216,6 +216,13 @@ def main():
     names = [f"noticias, {name}" for name in ablation_names] + [f"LongMemEval, {name}" for name in ablation_names]
     print_holm(names, p_news + p_lme)
 
+    print("\n=== Noticias las 204 preguntas ===")
+    all_ids = sorted(reference)
+    all_tests = calc_conditions(news, all_ids)
+    facts = [reference[i]["fact_id"] for i in all_ids]
+    pvalues = compare_by_fact(all_tests, MAIN_TEST_PAIRS, facts)
+    print("Valor p de la permutación con Holm:")
+    print_holm(main_names, pvalues)
 
     # Reparto de fallos con las 193 preguntas 
     # quitando las 11 que fueron respondidas correctamente sin memoria
@@ -223,6 +230,23 @@ def main():
     for condition in news:
         labels = Counter(news[condition][i]["label"] for i in news_ids)
         print(f"- {condition}: desactualizada {labels['stale']}, errónea {labels['wrong']}, abstención {labels['abstained']}")
+
+
+    print("\n=== Desglose por tipo de preguntas ===")
+    # Noticias
+    for question_type in ["novelty", "current_state", "chronology"]:
+        print(f"\nNoticias, {question_type}:")
+        calc_conditions(news, [i for i in news_ids if reference[i]["question_type"] == question_type])
+    # LongMemEval
+    for question_type in ["knowledge-update", "temporal-reasoning"]:
+        print(f"\nLongMemEval, {question_type}:")
+        calc_conditions(lme, [i for i in lme_ids if lme["no_memory"][i]["question_type"] == question_type])
+
+    print("\nDesactualizadas en estado actual:")
+    for condition in news:
+        stale = sum(news[condition][i]["label"] == "stale" for i in news_ids
+                    if reference[i]["question_type"] == "current_state")
+        print(f"- {condition}: {stale}")
 
 
     print("\n=== Final del periodo ===")
