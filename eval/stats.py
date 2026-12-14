@@ -174,6 +174,38 @@ def compare_by_question(tests: dict, pairs: list[tuple]) -> list[float]:
     return pvalues
 
 
+def read_tokens(run: str) -> dict[str, dict[str, dict]]:
+    '''
+    condición -> medida -> fila de tokens.csv (lo escribe eval/tokens.py)
+    '''
+    tokens = {}
+    with (RESULTS_DIR / run / "tokens.csv").open(encoding="utf-8") as f:
+        for row in csv.DictReader(f):
+            tokens.setdefault(row["condition"], {})[row["measure"]] = row
+    return tokens
+
+
+def print_tokens(run: str):
+    '''
+    Imprime lo que recibe el lector en cada estrategia (medianas) y la diferencia con rag.
+    '''
+    tokens = read_tokens(run)
+    rag_tokens = float(tokens["rag"]["prompt_tokens"]["median"])
+    rag_chars = float(tokens["rag"]["contexto_car"]["median"])
+    for condition in tokens:
+        # los controles no entregan una memoria
+        if condition in ("no_memory", "oracle"):
+            continue
+        prompt = tokens[condition]["prompt_tokens"]
+        median = float(prompt["median"])
+        chars = float(tokens[condition]["contexto_car"]["median"])
+        chars_per_token = float(tokens[condition]["car_por_token"]["median"])
+        print(f"- {condition} ({prompt['n']} preguntas, {prompt['truncated']} truncadas):")
+        print(f"  tokens del prompt: {median:.1f} [{float(prompt['q1']):.0f}, {float(prompt['q3']):.0f}], {median / rag_tokens - 1:+.1%} respecto a rag")
+        print(f"  caracteres del contexto: {chars:.0f}, {chars / rag_chars - 1:+.1%} respecto a rag")
+        print(f"  caracteres por token: {chars_per_token:.2f}")
+
+
 def main():
     news = read_scores("final")
     reference = news["no_memory"]
@@ -258,6 +290,11 @@ def main():
     p_end = compare_by_fact(end_tests, END_PAIRS, end_facts)
     print("Valor p con Holm:")
     print_holm(end_names, p_end)
+
+    print("\n=== Tokens y caracteres que recibe el lector ===")
+    for name, run in [("Noticias", "final"), ("LongMemEval", "final_lme"), ("Final del periodo", "final_end")]:
+        print(f"\n{name}:")
+        print_tokens(run)
 
 
 if __name__ == "__main__":
