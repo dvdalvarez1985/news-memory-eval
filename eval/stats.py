@@ -13,6 +13,7 @@ from paths import RESULTS_DIR
 
 MAIN_TEST_PAIRS = [("recent", "rag"), ("recent", "mem0"), ("rag", "mem0")]
 ABLATION_PAIRS = [("mem0", "mem0_add"), ("rag", "mem0_add")]
+END_PAIRS = [("rag", "mem0"), ("rag", "mem0_equal"), ("mem0", "mem0_equal")]
 
 
 def read_scores(run: str) -> dict[str, dict[str, dict]]:
@@ -223,6 +224,16 @@ def main():
         labels = Counter(news[condition][i]["label"] for i in news_ids)
         print(f"- {condition}: desactualizada {labels['stale']}, errónea {labels['wrong']}, abstención {labels['abstained']}")
 
+
+    print("\n=== Final del periodo ===")
+    end_names = [f"{a} y {b}" for a, b in END_PAIRS]
+    end = read_scores("final_end")
+    end_ids = sorted(end["no_memory"])
+    end_tests = calc_conditions(end, end_ids)
+    end_facts = [end["no_memory"][i]["fact_id"] for i in end_ids]
+    p_end = compare_by_fact(end_tests, END_PAIRS, end_facts)
+    print("Valor p con Holm:")
+    print_holm(end_names, p_end)
 
 
 if __name__ == "__main__":
