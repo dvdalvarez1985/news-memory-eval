@@ -7,7 +7,7 @@ from statsmodels.stats.multitest import multipletests
 import scipy.stats as stats
 import numpy as np
 
-
+from eval.score import read_jsonl
 from paths import RESULTS_DIR
 
 
@@ -206,6 +206,32 @@ def print_tokens(run: str):
         print(f"  caracteres por token: {chars_per_token:.2f}")
 
 
+def print_cost(run: str):
+    '''
+    Imprime el coste de escribir la memoria (total) y de responder (mediana por pregunta).
+    '''
+    for condition in ["recent", "rag", "mem0", "mem0_add"]:
+        answers = read_jsonl(RESULTS_DIR / run / f"{condition}.jsonl")
+        if run == "final":
+            # en noticias la memoria se escribe por días, en un fichero aparte
+            writes = [row["cost"] for row in read_jsonl(RESULTS_DIR / run / f"{condition}_writes.jsonl")]
+        else:
+            # en LongMemEval se escribe una memoria por pregunta
+            writes = [row["write_cost"] for row in answers]
+
+        hours = sum(cost["latency"] for cost in writes) / 3600
+        calls = sum(cost["calls"] for cost in writes)
+        # solo mem0 y mem0_add tienen eventos, en el resto salen a 0
+        events = {event: sum(cost.get(event, 0) for cost in writes) for event in ["ADD", "UPDATE", "DELETE", "NONE"]}
+        read = np.median([row["memory_cost"]["latency"] for row in answers])
+        reader = np.median([row["latency"] for row in answers])
+
+        print(f"- {condition}:")
+        print(f"  escritura: {hours:.1f} h, {calls} llamadas")
+        print(f"  eventos: ADD {events['ADD']}, UPDATE {events['UPDATE']}, DELETE {events['DELETE']}, NONE {events['NONE']}")
+        print(f"  lectura de la memoria: {read:.2f} s, lector: {reader:.1f} s")
+
+
 def main():
     news = read_scores("final")
     reference = news["no_memory"]
@@ -286,15 +312,24 @@ def main():
     end = read_scores("final_end")
     end_ids = sorted(end["no_memory"])
     end_tests = calc_conditions(end, end_ids)
+    for question_type in ["novelty", "chronology"]:
+        print(f"\nFinal del periodo, {question_type}:")
+        calc_conditions(end, [i for i in end_ids if end["no_memory"][i]["question_type"] == question_type])
     end_facts = [end["no_memory"][i]["fact_id"] for i in end_ids]
     p_end = compare_by_fact(end_tests, END_PAIRS, end_facts)
-    print("Valor p con Holm:")
+    
+    print("\nValor p con Holm:")
     print_holm(end_names, p_end)
 
     print("\n=== Tokens y caracteres que recibe el lector ===")
     for name, run in [("Noticias", "final"), ("LongMemEval", "final_lme"), ("Final del periodo", "final_end")]:
         print(f"\n{name}:")
         print_tokens(run)
+
+    print("\n=== Coste ===")
+    for name, run in [("Noticias", "final"), ("LongMemEval", "final_lme")]:
+        print(f"\n{name}:")
+        print_cost(run)
 
 
 if __name__ == "__main__":
