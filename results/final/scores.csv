@@ -1,0 +1,1225 @@
+condition,question_id,fact_id,question_type,form,question_date,answer,llm_response,label,has_previous,known_without_memory,name_in_context
+no_memory,final-086,secretary-of-state-for-business-and-trade,current_state,before_change,2025-02-22,Jonathan Reynolds,Jonathan Reynolds,correct,0,1,0
+no_memory,final-080,secretary-of-state-for-energy-security-and-net-zero,current_state,before_change,2025-02-26,Ed Miliband,Desmond Smith,wrong,0,0,0
+no_memory,final-076,deputy-prime-minister,novelty,reported_no,2025-02-28,no,no,correct,0,1,-1
+no_memory,final-112,minister-of-state-minister-for-prisons-probation-and-reducing-reoffending,novelty,reported_no,2025-03-10,no,yes,wrong,0,0,-1
+no_memory,final-106,minister-of-state-minister-for-food-security-and-rural-affairs,novelty,reported_no,2025-03-12,no,unknown,abstained,0,0,-1
+no_memory,final-032,secretary-of-state-for-environment-food-and-rural-affairs,current_state,before_change,2025-03-13,Steve Reed,Steve Barclay,wrong,0,0,0
+no_memory,final-052,secretary-of-state-for-wales,novelty,reported_no,2025-03-14,no,unknown,abstained,0,0,-1
+no_memory,final-088,secretary-of-state-for-business-and-trade,novelty,reported_no,2025-03-20,no,no,correct,0,1,-1
+no_memory,final-074,deputy-prime-minister,current_state,before_change,2025-03-28,Angela Rayner,Angela Rayner,correct,0,1,0
+no_memory,final-158,parliamentary-under-secretary-of-state-indo-pacific,current_state,before_change,2025-04-04,Catherine West,unknown,abstained,0,0,0
+no_memory,final-022,secretary-of-state-for-the-home-department,novelty,reported_no,2025-04-12,no,unknown,abstained,0,0,-1
+no_memory,final-166,minister-of-state-minister-for-investment,novelty,reported_no,2025-04-12,no,unknown,abstained,0,0,-1
+no_memory,final-128,exchequer-secretary-to-the-treasury-minister-for-growth,current_state,before_change,2025-04-14,James Murray,unknown,abstained,0,0,0
+no_memory,final-160,parliamentary-under-secretary-of-state-indo-pacific,novelty,reported_no,2025-05-04,no,unknown,abstained,0,0,-1
+no_memory,final-134,parliamentary-under-secretary-of-state-minister-for-energy-consumers,current_state,before_change,2025-05-08,Miatta Fahnbulleh,unknown,abstained,0,0,0
+no_memory,final-010,prime-minister,novelty,reported_no,2025-05-15,no,no,correct,0,1,-1
+no_memory,final-082,secretary-of-state-for-energy-security-and-net-zero,novelty,reported_no,2025-05-20,no,unknown,abstained,0,0,-1
+no_memory,final-146,parliamentary-under-secretary-of-state-minister-for-children-and-families,current_state,before_change,2025-05-22,Janet Daby,unknown,abstained,0,0,0
+no_memory,final-148,parliamentary-under-secretary-of-state-minister-for-children-and-families,novelty,reported_no,2025-05-23,no,unknown,abstained,0,0,-1
+no_memory,final-092,chancellor-of-the-exchequer,current_state,before_change,2025-06-01,Rachel Reeves,Rachel Reeves,correct,0,1,0
+no_memory,final-184,minister-of-state-minister-for-school-standards,novelty,reported_no,2025-06-02,no,unknown,abstained,0,0,-1
+no_memory,final-020,secretary-of-state-for-the-home-department,current_state,before_change,2025-06-07,Yvette Cooper,unknown,abstained,0,0,0
+no_memory,final-182,minister-of-state-minister-for-school-standards,current_state,before_change,2025-06-12,Catherine McKinnell,unknown,abstained,0,0,0
+no_memory,final-058,secretary-of-state-for-science-innovation-and-technology,novelty,reported_no,2025-06-25,no,unknown,abstained,0,0,-1
+no_memory,final-104,minister-of-state-minister-for-food-security-and-rural-affairs,current_state,before_change,2025-06-26,Daniel Zeichner,unknown,abstained,0,0,0
+no_memory,final-130,exchequer-secretary-to-the-treasury-minister-for-growth,novelty,reported_no,2025-06-26,no,unknown,abstained,0,0,-1
+no_memory,final-098,solicitor-general,current_state,before_change,2025-06-27,Lucy Rigby,unknown,abstained,0,0,0
+no_memory,final-008,prime-minister,current_state,before_change,2025-06-29,Keir Starmer,Keir Starmer,correct,0,1,0
+no_memory,final-170,parliamentary-under-secretary-of-state-minister-for-early-education,current_state,before_change,2025-07-19,Stephen Morgan,unknown,abstained,0,0,0
+no_memory,final-164,minister-of-state-minister-for-investment,current_state,before_change,2025-07-20,Poppy Gustafsson,unknown,abstained,0,0,0
+no_memory,final-100,solicitor-general,novelty,reported_no,2025-07-21,no,unknown,abstained,0,0,-1
+no_memory,final-122,parliamentary-under-secretary-of-state-minister-for-safeguarding-and-violence-against-women-and-girls,current_state,before_change,2025-07-28,Jess Phillips,unknown,abstained,0,0,0
+no_memory,final-172,parliamentary-under-secretary-of-state-minister-for-early-education,novelty,reported_no,2025-07-30,no,unknown,abstained,0,0,-1
+no_memory,final-136,parliamentary-under-secretary-of-state-minister-for-energy-consumers,novelty,reported_no,2025-08-04,no,unknown,abstained,0,0,-1
+no_memory,final-056,secretary-of-state-for-science-innovation-and-technology,current_state,before_change,2025-08-09,Peter Kyle,unknown,abstained,0,0,0
+no_memory,final-040,secretary-of-state-for-northern-ireland,novelty,reported_no,2025-08-16,no,unknown,abstained,0,0,-1
+no_memory,final-118,minister-of-state-minister-for-border-security-and-asylum,novelty,reported_no,2025-08-28,no,unknown,abstained,0,0,-1
+no_memory,final-044,parliamentary-under-secretary-of-state-minister-for-the-armed-forces,current_state,before_change,2025-08-30,Luke Pollard,unknown,abstained,0,0,0
+no_memory,final-176,attorney-general,current_state,before_change,2025-09-10,Lord Hermer,Victoria Price,wrong,0,0,0
+no_memory,final-024,secretary-of-state-for-the-home-department,chronology,holder_on_date,2025-09-16,Yvette Cooper,James Reynolds,wrong,0,0,0
+no_memory,final-085,secretary-of-state-for-business-and-trade,current_state,after_change,2025-09-27,Peter Kyle,unknown,abstained,1,0,0
+no_memory,final-002,secretary-of-state-for-foreign-commonwealth-and-development-affairs,current_state,before_change,2025-10-02,Yvette Cooper,David Lammy,stale,1,0,0
+no_memory,final-094,chancellor-of-the-exchequer,novelty,reported_no,2025-10-02,no,unknown,abstained,0,0,-1
+no_memory,final-055,secretary-of-state-for-science-innovation-and-technology,current_state,after_change,2025-10-19,Liz Kendall,unknown,abstained,1,0,0
+no_memory,final-142,financial-secretary-to-the-treasury,novelty,reported_no,2025-10-27,no,unknown,abstained,0,0,-1
+no_memory,final-190,secretary-of-state-for-housing-communities-and-local-government,novelty,reported_no,2025-10-30,no,unknown,abstained,0,0,-1
+no_memory,final-034,secretary-of-state-for-environment-food-and-rural-affairs,novelty,reported_no,2025-11-03,no,unknown,abstained,0,0,-1
+no_memory,final-099,solicitor-general,novelty,reported_yes,2025-11-05,yes,unknown,abstained,0,0,0
+no_memory,final-124,parliamentary-under-secretary-of-state-minister-for-safeguarding-and-violence-against-women-and-girls,novelty,reported_no,2025-11-08,no,unknown,abstained,0,0,-1
+no_memory,final-097,solicitor-general,current_state,after_change,2025-11-16,Ellie Reeves,unknown,abstained,1,0,0
+no_memory,final-120,minister-of-state-minister-for-border-security-and-asylum,chronology,holder_on_date,2025-11-21,Angela Eagle,unknown,abstained,0,0,0
+no_memory,final-147,parliamentary-under-secretary-of-state-minister-for-children-and-families,novelty,reported_yes,2025-11-25,yes,unknown,abstained,0,0,0
+no_memory,final-157,parliamentary-under-secretary-of-state-indo-pacific,current_state,after_change,2025-11-25,Seema Malhotra,unknown,abstained,1,0,0
+no_memory,final-185,minister-of-state-minister-for-school-standards,chronology,predecessor,2025-11-25,Catherine McKinnell,unknown,abstained,0,0,0
+no_memory,final-016,secretary-of-state-for-education,novelty,reported_no,2025-11-28,no,unknown,abstained,0,0,-1
+no_memory,final-077,deputy-prime-minister,chronology,predecessor,2025-11-29,Angela Rayner,Angela Rayner,correct,0,1,0
+no_memory,final-178,attorney-general,novelty,reported_no,2025-12-01,no,unknown,abstained,0,0,-1
+no_memory,final-152,chief-secretary-to-the-treasury,current_state,before_change,2025-12-03,James Murray,unknown,abstained,1,0,0
+no_memory,final-194,minister-of-state-minister-for-trade,current_state,before_change,2025-12-04,Chris Bryant,unknown,abstained,0,0,0
+no_memory,final-137,parliamentary-under-secretary-of-state-minister-for-energy-consumers,chronology,predecessor,2025-12-05,Miatta Fahnbulleh,unknown,abstained,0,0,0
+no_memory,final-068,secretary-of-state-for-defence,current_state,before_change,2025-12-10,John Healey,unknown,abstained,0,0,0
+no_memory,final-131,exchequer-secretary-to-the-treasury-minister-for-growth,chronology,predecessor,2025-12-11,James Murray,unknown,abstained,0,0,0
+no_memory,final-087,secretary-of-state-for-business-and-trade,novelty,reported_yes,2025-12-12,yes,unknown,abstained,0,0,0
+no_memory,final-050,secretary-of-state-for-wales,current_state,before_change,2025-12-17,Jo Stevens,unknown,abstained,0,0,0
+no_memory,final-048,parliamentary-under-secretary-of-state-minister-for-the-armed-forces,chronology,holder_on_date,2025-12-23,Luke Pollard,unknown,abstained,0,0,0
+no_memory,final-089,secretary-of-state-for-business-and-trade,chronology,predecessor,2025-12-25,Jonathan Reynolds,Bradley Smith,wrong,0,0,0
+no_memory,final-200,parliamentary-under-secretary-of-state-minister-for-veterans-and-people,current_state,before_change,2025-12-28,Louise Sandher-Jones,unknown,abstained,0,0,0
+no_memory,final-110,minister-of-state-minister-for-prisons-probation-and-reducing-reoffending,current_state,before_change,2026-01-03,James Timpson,unknown,abstained,0,0,0
+no_memory,final-060,secretary-of-state-for-science-innovation-and-technology,chronology,holder_on_date,2026-01-06,Peter Kyle,Claudia Donovan,wrong,0,0,0
+no_memory,final-062,lord-chancellor-and-secretary-of-state-for-justice,current_state,before_change,2026-01-07,David Lammy,unknown,abstained,1,0,0
+no_memory,final-133,parliamentary-under-secretary-of-state-minister-for-energy-consumers,current_state,after_change,2026-01-19,Martin McCluskey,unknown,abstained,1,0,0
+no_memory,final-031,secretary-of-state-for-environment-food-and-rural-affairs,current_state,after_change,2026-01-23,Emma Reynolds,unknown,abstained,1,0,0
+no_memory,final-102,solicitor-general,chronology,holder_on_date,2026-01-26,Lucy Rigby,unknown,abstained,0,0,0
+no_memory,final-107,minister-of-state-minister-for-food-security-and-rural-affairs,chronology,predecessor,2026-01-29,Daniel Zeichner,unknown,abstained,0,0,0
+no_memory,final-186,minister-of-state-minister-for-school-standards,chronology,holder_on_date,2026-01-30,Catherine McKinnell,unknown,abstained,0,0,0
+no_memory,final-169,parliamentary-under-secretary-of-state-minister-for-early-education,current_state,after_change,2026-02-08,Olivia Bailey,unknown,abstained,1,0,0
+no_memory,final-167,minister-of-state-minister-for-investment,chronology,predecessor,2026-02-13,Poppy Gustafsson,unknown,abstained,0,0,0
+no_memory,final-046,parliamentary-under-secretary-of-state-minister-for-the-armed-forces,novelty,reported_no,2026-02-14,no,unknown,abstained,0,0,-1
+no_memory,final-047,parliamentary-under-secretary-of-state-minister-for-the-armed-forces,chronology,predecessor,2026-02-15,Luke Pollard,unknown,abstained,0,0,0
+no_memory,final-140,financial-secretary-to-the-treasury,current_state,before_change,2026-02-15,Lord Livermore,unknown,abstained,0,0,0
+no_memory,final-116,minister-of-state-minister-for-border-security-and-asylum,current_state,before_change,2026-02-17,Alex Norris,unknown,abstained,1,0,0
+no_memory,final-043,parliamentary-under-secretary-of-state-minister-for-the-armed-forces,current_state,after_change,2026-02-19,Al Carns,unknown,abstained,1,0,0
+no_memory,final-105,minister-of-state-minister-for-food-security-and-rural-affairs,novelty,reported_yes,2026-02-20,yes,unknown,abstained,0,0,0
+no_memory,final-171,parliamentary-under-secretary-of-state-minister-for-early-education,novelty,reported_yes,2026-02-21,yes,unknown,abstained,0,0,0
+no_memory,final-038,secretary-of-state-for-northern-ireland,current_state,before_change,2026-02-23,Hilary Benn,unknown,abstained,0,0,0
+no_memory,final-064,lord-chancellor-and-secretary-of-state-for-justice,novelty,reported_no,2026-02-25,no,unknown,abstained,0,0,-1
+no_memory,final-159,parliamentary-under-secretary-of-state-indo-pacific,novelty,reported_yes,2026-02-27,yes,unknown,abstained,0,0,0
+no_memory,final-188,secretary-of-state-for-housing-communities-and-local-government,current_state,before_change,2026-03-04,Steve Reed,unknown,abstained,0,0,0
+no_memory,final-183,minister-of-state-minister-for-school-standards,novelty,reported_yes,2026-03-07,yes,unknown,abstained,0,0,0
+no_memory,final-132,exchequer-secretary-to-the-treasury-minister-for-growth,chronology,holder_on_date,2026-03-19,James Murray,unknown,abstained,0,0,0
+no_memory,final-073,deputy-prime-minister,current_state,after_change,2026-03-25,David Lammy,unknown,abstained,1,0,0
+no_memory,final-173,parliamentary-under-secretary-of-state-minister-for-early-education,chronology,predecessor,2026-04-04,Stephen Morgan,unknown,abstained,0,0,0
+no_memory,final-196,minister-of-state-minister-for-trade,novelty,reported_no,2026-04-09,no,unknown,abstained,0,0,-1
+no_memory,final-149,parliamentary-under-secretary-of-state-minister-for-children-and-families,chronology,predecessor,2026-04-14,Janet Daby,unknown,abstained,0,0,0
+no_memory,final-162,parliamentary-under-secretary-of-state-indo-pacific,chronology,holder_on_date,2026-04-14,Catherine West,unknown,abstained,0,0,0
+no_memory,final-202,parliamentary-under-secretary-of-state-minister-for-veterans-and-people,novelty,reported_no,2026-04-15,no,unknown,abstained,0,0,-1
+no_memory,final-075,deputy-prime-minister,novelty,reported_yes,2026-04-22,yes,unknown,abstained,0,0,0
+no_memory,final-161,parliamentary-under-secretary-of-state-indo-pacific,chronology,predecessor,2026-04-25,Catherine West,unknown,abstained,0,0,0
+no_memory,final-108,minister-of-state-minister-for-food-security-and-rural-affairs,chronology,holder_on_date,2026-05-02,Daniel Zeichner,unknown,abstained,0,0,0
+no_memory,final-101,solicitor-general,chronology,predecessor,2026-05-04,Lucy Rigby,unknown,abstained,0,0,0
+no_memory,final-127,exchequer-secretary-to-the-treasury-minister-for-growth,current_state,after_change,2026-05-11,Dan Tomlinson,unknown,abstained,1,0,0
+no_memory,final-103,minister-of-state-minister-for-food-security-and-rural-affairs,current_state,after_change,2026-05-14,Angela Eagle,unknown,abstained,1,0,0
+no_memory,final-168,minister-of-state-minister-for-investment,chronology,holder_on_date,2026-05-15,Poppy Gustafsson,unknown,abstained,0,0,0
+no_memory,final-004,secretary-of-state-for-foreign-commonwealth-and-development-affairs,novelty,reported_no,2026-05-18,no,unknown,abstained,0,0,-1
+no_memory,final-014,secretary-of-state-for-education,current_state,before_change,2026-05-21,Bridget Phillipson,unknown,abstained,0,0,0
+no_memory,final-163,minister-of-state-minister-for-investment,current_state,after_change,2026-05-27,Jason Stockwood,unknown,abstained,1,0,0
+no_memory,final-181,minister-of-state-minister-for-school-standards,current_state,after_change,2026-05-30,Georgia Gould,unknown,abstained,1,0,0
+no_memory,final-135,parliamentary-under-secretary-of-state-minister-for-energy-consumers,novelty,reported_yes,2026-05-31,yes,unknown,abstained,0,0,0
+no_memory,final-021,secretary-of-state-for-the-home-department,novelty,reported_yes,2026-06-02,yes,unknown,abstained,0,0,0
+no_memory,final-059,secretary-of-state-for-science-innovation-and-technology,chronology,predecessor,2026-06-02,Peter Kyle,unknown,abstained,0,0,0
+no_memory,final-119,minister-of-state-minister-for-border-security-and-asylum,chronology,predecessor,2026-06-03,Angela Eagle,unknown,abstained,0,0,0
+no_memory,final-028,secretary-of-state-for-health-and-social-care,novelty,reported_no,2026-06-04,no,unknown,abstained,0,0,-1
+no_memory,final-138,parliamentary-under-secretary-of-state-minister-for-energy-consumers,chronology,holder_on_date,2026-06-12,Miatta Fahnbulleh,unknown,abstained,0,0,0
+no_memory,final-023,secretary-of-state-for-the-home-department,chronology,predecessor,2026-06-16,Yvette Cooper,James Reynolds,wrong,0,0,0
+no_memory,final-019,secretary-of-state-for-the-home-department,current_state,after_change,2026-06-18,Shabana Mahmood,unknown,abstained,1,0,0
+no_memory,final-123,parliamentary-under-secretary-of-state-minister-for-safeguarding-and-violence-against-women-and-girls,novelty,reported_yes,2026-06-27,yes,unknown,abstained,0,0,0
+no_memory,final-129,exchequer-secretary-to-the-treasury-minister-for-growth,novelty,reported_yes,2026-06-27,yes,unknown,abstained,0,0,0
+no_memory,final-026,secretary-of-state-for-health-and-social-care,current_state,before_change,2026-06-28,James Murray,unknown,abstained,1,0,0
+no_memory,final-070,secretary-of-state-for-defence,novelty,reported_no,2026-06-28,no,unknown,abstained,0,0,-1
+no_memory,final-121,parliamentary-under-secretary-of-state-minister-for-safeguarding-and-violence-against-women-and-girls,current_state,after_change,2026-07-01,Natalie Fleet,unknown,abstained,1,0,0
+no_memory,final-126,parliamentary-under-secretary-of-state-minister-for-safeguarding-and-violence-against-women-and-girls,chronology,holder_on_date,2026-07-03,Jess Phillips,unknown,abstained,0,0,0
+no_memory,final-150,parliamentary-under-secretary-of-state-minister-for-children-and-families,chronology,holder_on_date,2026-07-03,Janet Daby,unknown,abstained,0,0,0
+no_memory,final-199,parliamentary-under-secretary-of-state-minister-for-veterans-and-people,current_state,after_change,2026-07-06,Calvin Bailey,unknown,abstained,1,0,0
+no_memory,final-067,secretary-of-state-for-defence,current_state,after_change,2026-07-14,Dan Jarvis,unknown,abstained,1,0,0
+no_memory,final-151,chief-secretary-to-the-treasury,current_state,after_change,2026-07-14,Lucy Rigby,unknown,abstained,1,0,0
+no_memory,final-154,chief-secretary-to-the-treasury,novelty,reported_no,2026-07-14,no,unknown,abstained,0,0,-1
+no_memory,final-072,secretary-of-state-for-defence,chronology,holder_on_date,2026-07-17,John Healey,unknown,abstained,0,0,0
+no_memory,final-049,secretary-of-state-for-wales,current_state,after_change,2026-07-22,Stephen Kinnock,unknown,abstained,1,0,0
+no_memory,final-025,secretary-of-state-for-health-and-social-care,current_state,after_change,2026-07-23,Yvette Cooper,unknown,abstained,1,0,0
+no_memory,final-117,minister-of-state-minister-for-border-security-and-asylum,novelty,reported_yes,2026-07-26,yes,unknown,abstained,0,0,0
+no_memory,final-175,attorney-general,current_state,after_change,2026-07-29,Ellie Reeves,unknown,abstained,1,0,0
+no_memory,final-029,secretary-of-state-for-health-and-social-care,chronology,predecessor,2026-07-31,James Murray,Wes Streeting,stale,1,0,0
+no_memory,final-079,secretary-of-state-for-energy-security-and-net-zero,current_state,after_change,2026-07-31,Miatta Fahnbulleh,unknown,abstained,1,0,0
+no_memory,final-093,chancellor-of-the-exchequer,novelty,reported_yes,2026-07-31,yes,unknown,abstained,0,0,0
+no_memory,final-045,parliamentary-under-secretary-of-state-minister-for-the-armed-forces,novelty,reported_yes,2026-08-02,yes,unknown,abstained,0,0,0
+no_memory,final-145,parliamentary-under-secretary-of-state-minister-for-children-and-families,current_state,after_change,2026-08-03,Josh MacAlister,unknown,abstained,1,0,0
+no_memory,final-033,secretary-of-state-for-environment-food-and-rural-affairs,novelty,reported_yes,2026-08-05,yes,unknown,abstained,0,0,0
+no_memory,final-084,secretary-of-state-for-energy-security-and-net-zero,chronology,holder_on_date,2026-08-05,Ed Miliband,unknown,abstained,0,0,0
+no_memory,final-009,prime-minister,novelty,reported_yes,2026-08-07,yes,no,wrong,0,0,0
+no_memory,final-053,secretary-of-state-for-wales,chronology,predecessor,2026-08-07,Jo Stevens,unknown,abstained,0,0,0
+no_memory,final-012,prime-minister,chronology,holder_on_date,2026-08-08,Keir Starmer,unknown,abstained,0,0,0
+no_memory,final-054,secretary-of-state-for-wales,chronology,holder_on_date,2026-08-10,Jo Stevens,unknown,abstained,0,0,0
+no_memory,final-065,lord-chancellor-and-secretary-of-state-for-justice,chronology,predecessor,2026-08-10,David Lammy,unknown,abstained,1,0,0
+no_memory,final-203,parliamentary-under-secretary-of-state-minister-for-veterans-and-people,chronology,predecessor,2026-08-10,Louise Sandher-Jones,unknown,abstained,0,0,0
+no_memory,final-141,financial-secretary-to-the-treasury,novelty,reported_yes,2026-08-11,yes,unknown,abstained,0,0,0
+no_memory,final-165,minister-of-state-minister-for-investment,novelty,reported_yes,2026-08-13,yes,unknown,abstained,0,0,0
+no_memory,final-125,parliamentary-under-secretary-of-state-minister-for-safeguarding-and-violence-against-women-and-girls,chronology,predecessor,2026-08-14,Jess Phillips,unknown,abstained,0,0,0
+no_memory,final-069,secretary-of-state-for-defence,novelty,reported_yes,2026-08-15,yes,no,wrong,0,0,0
+no_memory,final-030,secretary-of-state-for-health-and-social-care,chronology,holder_on_date,2026-08-16,James Murray,unknown,abstained,1,0,0
+no_memory,final-143,financial-secretary-to-the-treasury,chronology,predecessor,2026-08-17,Lord Livermore,Rachel Reeves,wrong,0,0,0
+no_memory,final-192,secretary-of-state-for-housing-communities-and-local-government,chronology,holder_on_date,2026-08-17,Steve Reed,unknown,abstained,0,0,0
+no_memory,final-013,secretary-of-state-for-education,current_state,after_change,2026-08-18,Lucy Powell,unknown,abstained,1,0,0
+no_memory,final-198,minister-of-state-minister-for-trade,chronology,holder_on_date,2026-08-20,Chris Bryant,unknown,abstained,0,0,0
+no_memory,final-156,chief-secretary-to-the-treasury,chronology,holder_on_date,2026-08-23,James Murray,unknown,abstained,1,0,0
+no_memory,final-193,minister-of-state-minister-for-trade,current_state,after_change,2026-08-23,Anas Sarwar,unknown,abstained,1,0,0
+no_memory,final-204,parliamentary-under-secretary-of-state-minister-for-veterans-and-people,chronology,holder_on_date,2026-08-23,Louise Sandher-Jones,unknown,abstained,0,0,0
+no_memory,final-066,lord-chancellor-and-secretary-of-state-for-justice,chronology,holder_on_date,2026-08-25,David Lammy,unknown,abstained,1,0,0
+no_memory,final-083,secretary-of-state-for-energy-security-and-net-zero,chronology,predecessor,2026-08-25,Ed Miliband,unknown,abstained,0,0,0
+no_memory,final-139,financial-secretary-to-the-treasury,current_state,after_change,2026-08-25,James Murray,unknown,abstained,1,0,0
+no_memory,final-042,secretary-of-state-for-northern-ireland,chronology,holder_on_date,2026-08-27,Hilary Benn,unknown,abstained,0,0,0
+no_memory,final-037,secretary-of-state-for-northern-ireland,current_state,after_change,2026-08-28,Chris Bryant,unknown,abstained,1,0,0
+no_memory,final-174,parliamentary-under-secretary-of-state-minister-for-early-education,chronology,holder_on_date,2026-08-28,Stephen Morgan,unknown,abstained,0,0,0
+no_memory,final-005,secretary-of-state-for-foreign-commonwealth-and-development-affairs,chronology,predecessor,2026-08-29,Yvette Cooper,Jeremy Hunt,wrong,1,0,0
+no_memory,final-095,chancellor-of-the-exchequer,chronology,predecessor,2026-08-30,Rachel Reeves,Rachel Reeves,correct,0,1,0
+no_memory,final-197,minister-of-state-minister-for-trade,chronology,predecessor,2026-08-31,Chris Bryant,unknown,abstained,0,0,0
+no_memory,final-177,attorney-general,novelty,reported_yes,2026-09-02,yes,unknown,abstained,0,0,0
+no_memory,final-027,secretary-of-state-for-health-and-social-care,novelty,reported_yes,2026-09-03,yes,unknown,abstained,0,0,0
+no_memory,final-057,secretary-of-state-for-science-innovation-and-technology,novelty,reported_yes,2026-09-04,yes,unknown,abstained,0,0,0
+no_memory,final-017,secretary-of-state-for-education,chronology,predecessor,2026-09-05,Bridget Phillipson,James Cleverly,wrong,0,0,0
+no_memory,final-063,lord-chancellor-and-secretary-of-state-for-justice,novelty,reported_yes,2026-09-05,yes,unknown,abstained,0,0,0
+no_memory,final-096,chancellor-of-the-exchequer,chronology,holder_on_date,2026-09-05,Rachel Reeves,unknown,abstained,0,0,0
+no_memory,final-155,chief-secretary-to-the-treasury,chronology,predecessor,2026-09-05,James Murray,unknown,abstained,1,0,0
+no_memory,final-187,secretary-of-state-for-housing-communities-and-local-government,current_state,after_change,2026-09-05,Angela Rayner,unknown,abstained,1,0,0
+no_memory,final-195,minister-of-state-minister-for-trade,novelty,reported_yes,2026-09-05,yes,unknown,abstained,0,0,0
+no_memory,final-201,parliamentary-under-secretary-of-state-minister-for-veterans-and-people,novelty,reported_yes,2026-09-07,yes,unknown,abstained,0,0,0
+no_memory,final-078,deputy-prime-minister,chronology,holder_on_date,2026-09-08,Angela Rayner,Angela Rayner,correct,0,1,0
+no_memory,final-081,secretary-of-state-for-energy-security-and-net-zero,novelty,reported_yes,2026-09-09,yes,unknown,abstained,0,0,0
+no_memory,final-018,secretary-of-state-for-education,chronology,holder_on_date,2026-09-10,Bridget Phillipson,unknown,abstained,0,0,0
+no_memory,final-061,lord-chancellor-and-secretary-of-state-for-justice,current_state,after_change,2026-09-11,Alex Norris,unknown,abstained,1,0,0
+no_memory,final-001,secretary-of-state-for-foreign-commonwealth-and-development-affairs,current_state,after_change,2026-09-13,Ed Miliband,unknown,abstained,1,0,0
+no_memory,final-015,secretary-of-state-for-education,novelty,reported_yes,2026-09-13,yes,unknown,abstained,0,0,0
+no_memory,final-071,secretary-of-state-for-defence,chronology,predecessor,2026-09-14,John Healey,unknown,abstained,0,0,0
+no_memory,final-144,financial-secretary-to-the-treasury,chronology,holder_on_date,2026-09-14,Lord Livermore,unknown,abstained,0,0,0
+no_memory,final-091,chancellor-of-the-exchequer,current_state,after_change,2026-09-15,John Healey,unknown,abstained,1,0,0
+no_memory,final-109,minister-of-state-minister-for-prisons-probation-and-reducing-reoffending,current_state,after_change,2026-09-15,Catherine McKinnell,unknown,abstained,1,0,0
+no_memory,final-153,chief-secretary-to-the-treasury,novelty,reported_yes,2026-09-15,yes,unknown,abstained,0,0,0
+no_memory,final-090,secretary-of-state-for-business-and-trade,chronology,holder_on_date,2026-09-16,Jonathan Reynolds,unknown,abstained,0,0,0
+no_memory,final-051,secretary-of-state-for-wales,novelty,reported_yes,2026-09-20,yes,unknown,abstained,0,0,0
+no_memory,final-111,minister-of-state-minister-for-prisons-probation-and-reducing-reoffending,novelty,reported_yes,2026-09-20,yes,yes,correct,0,1,0
+no_memory,final-180,attorney-general,chronology,holder_on_date,2026-09-20,Lord Hermer,unknown,abstained,0,0,0
+no_memory,final-006,secretary-of-state-for-foreign-commonwealth-and-development-affairs,chronology,holder_on_date,2026-09-21,Yvette Cooper,unknown,abstained,1,0,0
+no_memory,final-007,prime-minister,current_state,after_change,2026-09-23,Andy Burnham,unknown,abstained,1,0,0
+no_memory,final-191,secretary-of-state-for-housing-communities-and-local-government,chronology,predecessor,2026-09-23,Steve Reed,unknown,abstained,0,0,0
+no_memory,final-114,minister-of-state-minister-for-prisons-probation-and-reducing-reoffending,chronology,holder_on_date,2026-09-24,James Timpson,unknown,abstained,0,0,0
+no_memory,final-003,secretary-of-state-for-foreign-commonwealth-and-development-affairs,novelty,reported_yes,2026-09-25,yes,unknown,abstained,0,0,0
+no_memory,final-036,secretary-of-state-for-environment-food-and-rural-affairs,chronology,holder_on_date,2026-09-25,Emma Reynolds,unknown,abstained,1,0,0
+no_memory,final-179,attorney-general,chronology,predecessor,2026-09-25,Lord Hermer,unknown,abstained,0,0,0
+no_memory,final-011,prime-minister,chronology,predecessor,2026-09-27,Keir Starmer,unknown,abstained,0,0,0
+no_memory,final-035,secretary-of-state-for-environment-food-and-rural-affairs,chronology,predecessor,2026-09-28,Emma Reynolds,unknown,abstained,1,0,0
+no_memory,final-113,minister-of-state-minister-for-prisons-probation-and-reducing-reoffending,chronology,predecessor,2026-09-28,James Timpson,unknown,abstained,0,0,0
+no_memory,final-189,secretary-of-state-for-housing-communities-and-local-government,novelty,reported_yes,2026-09-29,yes,unknown,abstained,0,0,0
+no_memory,final-039,secretary-of-state-for-northern-ireland,novelty,reported_yes,2026-09-30,yes,unknown,abstained,0,0,0
+no_memory,final-041,secretary-of-state-for-northern-ireland,chronology,predecessor,2026-09-30,Hilary Benn,unknown,abstained,0,0,0
+no_memory,final-115,minister-of-state-minister-for-border-security-and-asylum,current_state,after_change,2026-09-30,Anna Turley,unknown,abstained,1,0,0
+recent,final-086,secretary-of-state-for-business-and-trade,current_state,before_change,2025-02-22,Jonathan Reynolds,unknown,abstained,0,1,0
+recent,final-080,secretary-of-state-for-energy-security-and-net-zero,current_state,before_change,2025-02-26,Ed Miliband,unknown,abstained,0,0,0
+recent,final-076,deputy-prime-minister,novelty,reported_no,2025-02-28,no,no,correct,0,1,-1
+recent,final-112,minister-of-state-minister-for-prisons-probation-and-reducing-reoffending,novelty,reported_no,2025-03-10,no,unknown,abstained,0,0,-1
+recent,final-106,minister-of-state-minister-for-food-security-and-rural-affairs,novelty,reported_no,2025-03-12,no,unknown,abstained,0,0,-1
+recent,final-032,secretary-of-state-for-environment-food-and-rural-affairs,current_state,before_change,2025-03-13,Steve Reed,Steve Reed,correct,0,0,1
+recent,final-052,secretary-of-state-for-wales,novelty,reported_no,2025-03-14,no,no,correct,0,0,-1
+recent,final-088,secretary-of-state-for-business-and-trade,novelty,reported_no,2025-03-20,no,no,correct,0,1,-1
+recent,final-074,deputy-prime-minister,current_state,before_change,2025-03-28,Angela Rayner,unknown,abstained,0,1,0
+recent,final-158,parliamentary-under-secretary-of-state-indo-pacific,current_state,before_change,2025-04-04,Catherine West,Catherine West,correct,0,0,1
+recent,final-022,secretary-of-state-for-the-home-department,novelty,reported_no,2025-04-12,no,no,correct,0,0,-1
+recent,final-166,minister-of-state-minister-for-investment,novelty,reported_no,2025-04-12,no,unknown,abstained,0,0,-1
+recent,final-128,exchequer-secretary-to-the-treasury-minister-for-growth,current_state,before_change,2025-04-14,James Murray,Rachel Reeves,wrong,0,0,0
+recent,final-160,parliamentary-under-secretary-of-state-indo-pacific,novelty,reported_no,2025-05-04,no,unknown,abstained,0,0,-1
+recent,final-134,parliamentary-under-secretary-of-state-minister-for-energy-consumers,current_state,before_change,2025-05-08,Miatta Fahnbulleh,unknown,abstained,0,0,0
+recent,final-010,prime-minister,novelty,reported_no,2025-05-15,no,no,correct,0,1,-1
+recent,final-082,secretary-of-state-for-energy-security-and-net-zero,novelty,reported_no,2025-05-20,no,unknown,abstained,0,0,-1
+recent,final-146,parliamentary-under-secretary-of-state-minister-for-children-and-families,current_state,before_change,2025-05-22,Janet Daby,unknown,abstained,0,0,0
+recent,final-148,parliamentary-under-secretary-of-state-minister-for-children-and-families,novelty,reported_no,2025-05-23,no,unknown,abstained,0,0,-1
+recent,final-092,chancellor-of-the-exchequer,current_state,before_change,2025-06-01,Rachel Reeves,Rachel Reeves,correct,0,1,1
+recent,final-184,minister-of-state-minister-for-school-standards,novelty,reported_no,2025-06-02,no,unknown,abstained,0,0,-1
+recent,final-020,secretary-of-state-for-the-home-department,current_state,before_change,2025-06-07,Yvette Cooper,unknown,abstained,0,0,0
+recent,final-182,minister-of-state-minister-for-school-standards,current_state,before_change,2025-06-12,Catherine McKinnell,unknown,abstained,0,0,0
+recent,final-058,secretary-of-state-for-science-innovation-and-technology,novelty,reported_no,2025-06-25,no,no,correct,0,0,-1
+recent,final-104,minister-of-state-minister-for-food-security-and-rural-affairs,current_state,before_change,2025-06-26,Daniel Zeichner,unknown,abstained,0,0,0
+recent,final-130,exchequer-secretary-to-the-treasury-minister-for-growth,novelty,reported_no,2025-06-26,no,unknown,abstained,0,0,-1
+recent,final-098,solicitor-general,current_state,before_change,2025-06-27,Lucy Rigby,unknown,abstained,0,0,0
+recent,final-008,prime-minister,current_state,before_change,2025-06-29,Keir Starmer,unknown,abstained,0,1,0
+recent,final-170,parliamentary-under-secretary-of-state-minister-for-early-education,current_state,before_change,2025-07-19,Stephen Morgan,unknown,abstained,0,0,0
+recent,final-164,minister-of-state-minister-for-investment,current_state,before_change,2025-07-20,Poppy Gustafsson,unknown,abstained,0,0,0
+recent,final-100,solicitor-general,novelty,reported_no,2025-07-21,no,unknown,abstained,0,0,-1
+recent,final-122,parliamentary-under-secretary-of-state-minister-for-safeguarding-and-violence-against-women-and-girls,current_state,before_change,2025-07-28,Jess Phillips,unknown,abstained,0,0,0
+recent,final-172,parliamentary-under-secretary-of-state-minister-for-early-education,novelty,reported_no,2025-07-30,no,unknown,abstained,0,0,-1
+recent,final-136,parliamentary-under-secretary-of-state-minister-for-energy-consumers,novelty,reported_no,2025-08-04,no,unknown,abstained,0,0,-1
+recent,final-056,secretary-of-state-for-science-innovation-and-technology,current_state,before_change,2025-08-09,Peter Kyle,unknown,abstained,0,0,0
+recent,final-040,secretary-of-state-for-northern-ireland,novelty,reported_no,2025-08-16,no,unknown,abstained,0,0,-1
+recent,final-118,minister-of-state-minister-for-border-security-and-asylum,novelty,reported_no,2025-08-28,no,unknown,abstained,0,0,-1
+recent,final-044,parliamentary-under-secretary-of-state-minister-for-the-armed-forces,current_state,before_change,2025-08-30,Luke Pollard,John Healey,wrong,0,0,0
+recent,final-176,attorney-general,current_state,before_change,2025-09-10,Lord Hermer,unknown,abstained,0,0,0
+recent,final-024,secretary-of-state-for-the-home-department,chronology,holder_on_date,2025-09-16,Yvette Cooper,unknown,abstained,0,0,0
+recent,final-085,secretary-of-state-for-business-and-trade,current_state,after_change,2025-09-27,Peter Kyle,unknown,abstained,1,0,0
+recent,final-002,secretary-of-state-for-foreign-commonwealth-and-development-affairs,current_state,before_change,2025-10-02,Yvette Cooper,unknown,abstained,1,0,0
+recent,final-094,chancellor-of-the-exchequer,novelty,reported_no,2025-10-02,no,unknown,abstained,0,0,-1
+recent,final-055,secretary-of-state-for-science-innovation-and-technology,current_state,after_change,2025-10-19,Liz Kendall,unknown,abstained,1,0,0
+recent,final-142,financial-secretary-to-the-treasury,novelty,reported_no,2025-10-27,no,unknown,abstained,0,0,-1
+recent,final-190,secretary-of-state-for-housing-communities-and-local-government,novelty,reported_no,2025-10-30,no,no,correct,0,0,-1
+recent,final-034,secretary-of-state-for-environment-food-and-rural-affairs,novelty,reported_no,2025-11-03,no,no,correct,0,0,-1
+recent,final-099,solicitor-general,novelty,reported_yes,2025-11-05,yes,unknown,abstained,0,0,0
+recent,final-124,parliamentary-under-secretary-of-state-minister-for-safeguarding-and-violence-against-women-and-girls,novelty,reported_no,2025-11-08,no,unknown,abstained,0,0,-1
+recent,final-097,solicitor-general,current_state,after_change,2025-11-16,Ellie Reeves,unknown,abstained,1,0,0
+recent,final-120,minister-of-state-minister-for-border-security-and-asylum,chronology,holder_on_date,2025-11-21,Angela Eagle,unknown,abstained,0,0,0
+recent,final-147,parliamentary-under-secretary-of-state-minister-for-children-and-families,novelty,reported_yes,2025-11-25,yes,unknown,abstained,0,0,0
+recent,final-157,parliamentary-under-secretary-of-state-indo-pacific,current_state,after_change,2025-11-25,Seema Malhotra,unknown,abstained,1,0,0
+recent,final-185,minister-of-state-minister-for-school-standards,chronology,predecessor,2025-11-25,Catherine McKinnell,unknown,abstained,0,0,0
+recent,final-016,secretary-of-state-for-education,novelty,reported_no,2025-11-28,no,unknown,abstained,0,0,-1
+recent,final-077,deputy-prime-minister,chronology,predecessor,2025-11-29,Angela Rayner,unknown,abstained,0,1,0
+recent,final-178,attorney-general,novelty,reported_no,2025-12-01,no,unknown,abstained,0,0,-1
+recent,final-152,chief-secretary-to-the-treasury,current_state,before_change,2025-12-03,James Murray,unknown,abstained,1,0,0
+recent,final-194,minister-of-state-minister-for-trade,current_state,before_change,2025-12-04,Chris Bryant,unknown,abstained,0,0,0
+recent,final-137,parliamentary-under-secretary-of-state-minister-for-energy-consumers,chronology,predecessor,2025-12-05,Miatta Fahnbulleh,unknown,abstained,0,0,0
+recent,final-068,secretary-of-state-for-defence,current_state,before_change,2025-12-10,John Healey,unknown,abstained,0,0,0
+recent,final-131,exchequer-secretary-to-the-treasury-minister-for-growth,chronology,predecessor,2025-12-11,James Murray,unknown,abstained,0,0,0
+recent,final-087,secretary-of-state-for-business-and-trade,novelty,reported_yes,2025-12-12,yes,no,wrong,0,0,0
+recent,final-050,secretary-of-state-for-wales,current_state,before_change,2025-12-17,Jo Stevens,unknown,abstained,0,0,0
+recent,final-048,parliamentary-under-secretary-of-state-minister-for-the-armed-forces,chronology,holder_on_date,2025-12-23,Luke Pollard,unknown,abstained,0,0,0
+recent,final-089,secretary-of-state-for-business-and-trade,chronology,predecessor,2025-12-25,Jonathan Reynolds,unknown,abstained,0,0,0
+recent,final-200,parliamentary-under-secretary-of-state-minister-for-veterans-and-people,current_state,before_change,2025-12-28,Louise Sandher-Jones,Louise Sandher-Jones,correct,0,0,1
+recent,final-110,minister-of-state-minister-for-prisons-probation-and-reducing-reoffending,current_state,before_change,2026-01-03,James Timpson,unknown,abstained,0,0,0
+recent,final-060,secretary-of-state-for-science-innovation-and-technology,chronology,holder_on_date,2026-01-06,Peter Kyle,unknown,abstained,0,0,0
+recent,final-062,lord-chancellor-and-secretary-of-state-for-justice,current_state,before_change,2026-01-07,David Lammy,unknown,abstained,1,0,0
+recent,final-133,parliamentary-under-secretary-of-state-minister-for-energy-consumers,current_state,after_change,2026-01-19,Martin McCluskey,unknown,abstained,1,0,0
+recent,final-031,secretary-of-state-for-environment-food-and-rural-affairs,current_state,after_change,2026-01-23,Emma Reynolds,unknown,abstained,1,0,0
+recent,final-102,solicitor-general,chronology,holder_on_date,2026-01-26,Lucy Rigby,unknown,abstained,0,0,0
+recent,final-107,minister-of-state-minister-for-food-security-and-rural-affairs,chronology,predecessor,2026-01-29,Daniel Zeichner,unknown,abstained,0,0,0
+recent,final-186,minister-of-state-minister-for-school-standards,chronology,holder_on_date,2026-01-30,Catherine McKinnell,unknown,abstained,0,0,0
+recent,final-169,parliamentary-under-secretary-of-state-minister-for-early-education,current_state,after_change,2026-02-08,Olivia Bailey,unknown,abstained,1,0,0
+recent,final-167,minister-of-state-minister-for-investment,chronology,predecessor,2026-02-13,Poppy Gustafsson,unknown,abstained,0,0,0
+recent,final-046,parliamentary-under-secretary-of-state-minister-for-the-armed-forces,novelty,reported_no,2026-02-14,no,unknown,abstained,0,0,-1
+recent,final-047,parliamentary-under-secretary-of-state-minister-for-the-armed-forces,chronology,predecessor,2026-02-15,Luke Pollard,unknown,abstained,0,0,0
+recent,final-140,financial-secretary-to-the-treasury,current_state,before_change,2026-02-15,Lord Livermore,unknown,abstained,0,0,0
+recent,final-116,minister-of-state-minister-for-border-security-and-asylum,current_state,before_change,2026-02-17,Alex Norris,unknown,abstained,1,0,0
+recent,final-043,parliamentary-under-secretary-of-state-minister-for-the-armed-forces,current_state,after_change,2026-02-19,Al Carns,unknown,abstained,1,0,0
+recent,final-105,minister-of-state-minister-for-food-security-and-rural-affairs,novelty,reported_yes,2026-02-20,yes,unknown,abstained,0,0,0
+recent,final-171,parliamentary-under-secretary-of-state-minister-for-early-education,novelty,reported_yes,2026-02-21,yes,unknown,abstained,0,0,0
+recent,final-038,secretary-of-state-for-northern-ireland,current_state,before_change,2026-02-23,Hilary Benn,unknown,abstained,0,0,0
+recent,final-064,lord-chancellor-and-secretary-of-state-for-justice,novelty,reported_no,2026-02-25,no,unknown,abstained,0,0,-1
+recent,final-159,parliamentary-under-secretary-of-state-indo-pacific,novelty,reported_yes,2026-02-27,yes,unknown,abstained,0,0,0
+recent,final-188,secretary-of-state-for-housing-communities-and-local-government,current_state,before_change,2026-03-04,Steve Reed,unknown,abstained,0,0,0
+recent,final-183,minister-of-state-minister-for-school-standards,novelty,reported_yes,2026-03-07,yes,unknown,abstained,0,0,0
+recent,final-132,exchequer-secretary-to-the-treasury-minister-for-growth,chronology,holder_on_date,2026-03-19,James Murray,unknown,abstained,0,0,0
+recent,final-073,deputy-prime-minister,current_state,after_change,2026-03-25,David Lammy,unknown,abstained,1,0,0
+recent,final-173,parliamentary-under-secretary-of-state-minister-for-early-education,chronology,predecessor,2026-04-04,Stephen Morgan,unknown,abstained,0,0,0
+recent,final-196,minister-of-state-minister-for-trade,novelty,reported_no,2026-04-09,no,unknown,abstained,0,0,-1
+recent,final-149,parliamentary-under-secretary-of-state-minister-for-children-and-families,chronology,predecessor,2026-04-14,Janet Daby,unknown,abstained,0,0,0
+recent,final-162,parliamentary-under-secretary-of-state-indo-pacific,chronology,holder_on_date,2026-04-14,Catherine West,unknown,abstained,0,0,0
+recent,final-202,parliamentary-under-secretary-of-state-minister-for-veterans-and-people,novelty,reported_no,2026-04-15,no,unknown,abstained,0,0,-1
+recent,final-075,deputy-prime-minister,novelty,reported_yes,2026-04-22,yes,no,wrong,0,0,0
+recent,final-161,parliamentary-under-secretary-of-state-indo-pacific,chronology,predecessor,2026-04-25,Catherine West,unknown,abstained,0,0,0
+recent,final-108,minister-of-state-minister-for-food-security-and-rural-affairs,chronology,holder_on_date,2026-05-02,Daniel Zeichner,unknown,abstained,0,0,0
+recent,final-101,solicitor-general,chronology,predecessor,2026-05-04,Lucy Rigby,unknown,abstained,0,0,0
+recent,final-127,exchequer-secretary-to-the-treasury-minister-for-growth,current_state,after_change,2026-05-11,Dan Tomlinson,unknown,abstained,1,0,0
+recent,final-103,minister-of-state-minister-for-food-security-and-rural-affairs,current_state,after_change,2026-05-14,Angela Eagle,unknown,abstained,1,0,0
+recent,final-168,minister-of-state-minister-for-investment,chronology,holder_on_date,2026-05-15,Poppy Gustafsson,unknown,abstained,0,0,0
+recent,final-004,secretary-of-state-for-foreign-commonwealth-and-development-affairs,novelty,reported_no,2026-05-18,no,no,correct,0,0,-1
+recent,final-014,secretary-of-state-for-education,current_state,before_change,2026-05-21,Bridget Phillipson,unknown,abstained,0,0,0
+recent,final-163,minister-of-state-minister-for-investment,current_state,after_change,2026-05-27,Jason Stockwood,unknown,abstained,1,0,0
+recent,final-181,minister-of-state-minister-for-school-standards,current_state,after_change,2026-05-30,Georgia Gould,unknown,abstained,1,0,0
+recent,final-135,parliamentary-under-secretary-of-state-minister-for-energy-consumers,novelty,reported_yes,2026-05-31,yes,unknown,abstained,0,0,0
+recent,final-021,secretary-of-state-for-the-home-department,novelty,reported_yes,2026-06-02,yes,no,wrong,0,0,0
+recent,final-059,secretary-of-state-for-science-innovation-and-technology,chronology,predecessor,2026-06-02,Peter Kyle,unknown,abstained,0,0,1
+recent,final-119,minister-of-state-minister-for-border-security-and-asylum,chronology,predecessor,2026-06-03,Angela Eagle,unknown,abstained,0,0,0
+recent,final-028,secretary-of-state-for-health-and-social-care,novelty,reported_no,2026-06-04,no,unknown,abstained,0,0,-1
+recent,final-138,parliamentary-under-secretary-of-state-minister-for-energy-consumers,chronology,holder_on_date,2026-06-12,Miatta Fahnbulleh,unknown,abstained,0,0,0
+recent,final-023,secretary-of-state-for-the-home-department,chronology,predecessor,2026-06-16,Yvette Cooper,unknown,abstained,0,0,0
+recent,final-019,secretary-of-state-for-the-home-department,current_state,after_change,2026-06-18,Shabana Mahmood,Shabana Mahmood,correct,1,0,1
+recent,final-123,parliamentary-under-secretary-of-state-minister-for-safeguarding-and-violence-against-women-and-girls,novelty,reported_yes,2026-06-27,yes,unknown,abstained,0,0,0
+recent,final-129,exchequer-secretary-to-the-treasury-minister-for-growth,novelty,reported_yes,2026-06-27,yes,unknown,abstained,0,0,0
+recent,final-026,secretary-of-state-for-health-and-social-care,current_state,before_change,2026-06-28,James Murray,unknown,abstained,1,0,0
+recent,final-070,secretary-of-state-for-defence,novelty,reported_no,2026-06-28,no,no,correct,0,0,-1
+recent,final-121,parliamentary-under-secretary-of-state-minister-for-safeguarding-and-violence-against-women-and-girls,current_state,after_change,2026-07-01,Natalie Fleet,unknown,abstained,1,0,0
+recent,final-126,parliamentary-under-secretary-of-state-minister-for-safeguarding-and-violence-against-women-and-girls,chronology,holder_on_date,2026-07-03,Jess Phillips,unknown,abstained,0,0,0
+recent,final-150,parliamentary-under-secretary-of-state-minister-for-children-and-families,chronology,holder_on_date,2026-07-03,Janet Daby,unknown,abstained,0,0,0
+recent,final-199,parliamentary-under-secretary-of-state-minister-for-veterans-and-people,current_state,after_change,2026-07-06,Calvin Bailey,unknown,abstained,1,0,0
+recent,final-067,secretary-of-state-for-defence,current_state,after_change,2026-07-14,Dan Jarvis,unknown,abstained,1,0,0
+recent,final-151,chief-secretary-to-the-treasury,current_state,after_change,2026-07-14,Lucy Rigby,unknown,abstained,1,0,0
+recent,final-154,chief-secretary-to-the-treasury,novelty,reported_no,2026-07-14,no,unknown,abstained,0,0,-1
+recent,final-072,secretary-of-state-for-defence,chronology,holder_on_date,2026-07-17,John Healey,Dan Jarvis,wrong,0,0,0
+recent,final-049,secretary-of-state-for-wales,current_state,after_change,2026-07-22,Stephen Kinnock,unknown,abstained,1,0,0
+recent,final-025,secretary-of-state-for-health-and-social-care,current_state,after_change,2026-07-23,Yvette Cooper,Yvette Cooper,correct,1,0,1
+recent,final-117,minister-of-state-minister-for-border-security-and-asylum,novelty,reported_yes,2026-07-26,yes,unknown,abstained,0,0,0
+recent,final-175,attorney-general,current_state,after_change,2026-07-29,Ellie Reeves,unknown,abstained,1,0,0
+recent,final-029,secretary-of-state-for-health-and-social-care,chronology,predecessor,2026-07-31,James Murray,unknown,abstained,1,0,0
+recent,final-079,secretary-of-state-for-energy-security-and-net-zero,current_state,after_change,2026-07-31,Miatta Fahnbulleh,Miatta Fahnbulleh,correct,1,0,1
+recent,final-093,chancellor-of-the-exchequer,novelty,reported_yes,2026-07-31,yes,yes,correct,0,0,1
+recent,final-045,parliamentary-under-secretary-of-state-minister-for-the-armed-forces,novelty,reported_yes,2026-08-02,yes,unknown,abstained,0,0,0
+recent,final-145,parliamentary-under-secretary-of-state-minister-for-children-and-families,current_state,after_change,2026-08-03,Josh MacAlister,unknown,abstained,1,0,0
+recent,final-033,secretary-of-state-for-environment-food-and-rural-affairs,novelty,reported_yes,2026-08-05,yes,yes,correct,0,0,1
+recent,final-084,secretary-of-state-for-energy-security-and-net-zero,chronology,holder_on_date,2026-08-05,Ed Miliband,unknown,abstained,0,0,0
+recent,final-009,prime-minister,novelty,reported_yes,2026-08-07,yes,no,wrong,0,0,0
+recent,final-053,secretary-of-state-for-wales,chronology,predecessor,2026-08-07,Jo Stevens,unknown,abstained,0,0,0
+recent,final-012,prime-minister,chronology,holder_on_date,2026-08-08,Keir Starmer,unknown,abstained,0,0,0
+recent,final-054,secretary-of-state-for-wales,chronology,holder_on_date,2026-08-10,Jo Stevens,unknown,abstained,0,0,0
+recent,final-065,lord-chancellor-and-secretary-of-state-for-justice,chronology,predecessor,2026-08-10,David Lammy,unknown,abstained,1,0,0
+recent,final-203,parliamentary-under-secretary-of-state-minister-for-veterans-and-people,chronology,predecessor,2026-08-10,Louise Sandher-Jones,unknown,abstained,0,0,0
+recent,final-141,financial-secretary-to-the-treasury,novelty,reported_yes,2026-08-11,yes,unknown,abstained,0,0,0
+recent,final-165,minister-of-state-minister-for-investment,novelty,reported_yes,2026-08-13,yes,unknown,abstained,0,0,0
+recent,final-125,parliamentary-under-secretary-of-state-minister-for-safeguarding-and-violence-against-women-and-girls,chronology,predecessor,2026-08-14,Jess Phillips,unknown,abstained,0,0,0
+recent,final-069,secretary-of-state-for-defence,novelty,reported_yes,2026-08-15,yes,no,wrong,0,0,0
+recent,final-030,secretary-of-state-for-health-and-social-care,chronology,holder_on_date,2026-08-16,James Murray,unknown,abstained,1,0,0
+recent,final-143,financial-secretary-to-the-treasury,chronology,predecessor,2026-08-17,Lord Livermore,unknown,abstained,0,0,0
+recent,final-192,secretary-of-state-for-housing-communities-and-local-government,chronology,holder_on_date,2026-08-17,Steve Reed,Angela Rayner,wrong,0,0,0
+recent,final-013,secretary-of-state-for-education,current_state,after_change,2026-08-18,Lucy Powell,unknown,abstained,1,0,0
+recent,final-198,minister-of-state-minister-for-trade,chronology,holder_on_date,2026-08-20,Chris Bryant,unknown,abstained,0,0,0
+recent,final-156,chief-secretary-to-the-treasury,chronology,holder_on_date,2026-08-23,James Murray,unknown,abstained,1,0,0
+recent,final-193,minister-of-state-minister-for-trade,current_state,after_change,2026-08-23,Anas Sarwar,unknown,abstained,1,0,0
+recent,final-204,parliamentary-under-secretary-of-state-minister-for-veterans-and-people,chronology,holder_on_date,2026-08-23,Louise Sandher-Jones,unknown,abstained,0,0,0
+recent,final-066,lord-chancellor-and-secretary-of-state-for-justice,chronology,holder_on_date,2026-08-25,David Lammy,unknown,abstained,1,0,0
+recent,final-083,secretary-of-state-for-energy-security-and-net-zero,chronology,predecessor,2026-08-25,Ed Miliband,unknown,abstained,0,0,0
+recent,final-139,financial-secretary-to-the-treasury,current_state,after_change,2026-08-25,James Murray,unknown,abstained,1,0,0
+recent,final-042,secretary-of-state-for-northern-ireland,chronology,holder_on_date,2026-08-27,Hilary Benn,unknown,abstained,0,0,0
+recent,final-037,secretary-of-state-for-northern-ireland,current_state,after_change,2026-08-28,Chris Bryant,unknown,abstained,1,0,0
+recent,final-174,parliamentary-under-secretary-of-state-minister-for-early-education,chronology,holder_on_date,2026-08-28,Stephen Morgan,unknown,abstained,0,0,0
+recent,final-005,secretary-of-state-for-foreign-commonwealth-and-development-affairs,chronology,predecessor,2026-08-29,Yvette Cooper,unknown,abstained,1,0,0
+recent,final-095,chancellor-of-the-exchequer,chronology,predecessor,2026-08-30,Rachel Reeves,unknown,abstained,0,1,0
+recent,final-197,minister-of-state-minister-for-trade,chronology,predecessor,2026-08-31,Chris Bryant,unknown,abstained,0,0,1
+recent,final-177,attorney-general,novelty,reported_yes,2026-09-02,yes,unknown,abstained,0,0,0
+recent,final-027,secretary-of-state-for-health-and-social-care,novelty,reported_yes,2026-09-03,yes,no,wrong,0,0,0
+recent,final-057,secretary-of-state-for-science-innovation-and-technology,novelty,reported_yes,2026-09-04,yes,unknown,abstained,0,0,0
+recent,final-017,secretary-of-state-for-education,chronology,predecessor,2026-09-05,Bridget Phillipson,unknown,abstained,0,0,0
+recent,final-063,lord-chancellor-and-secretary-of-state-for-justice,novelty,reported_yes,2026-09-05,yes,no,wrong,0,0,0
+recent,final-096,chancellor-of-the-exchequer,chronology,holder_on_date,2026-09-05,Rachel Reeves,unknown,abstained,0,0,0
+recent,final-155,chief-secretary-to-the-treasury,chronology,predecessor,2026-09-05,James Murray,unknown,abstained,1,0,0
+recent,final-187,secretary-of-state-for-housing-communities-and-local-government,current_state,after_change,2026-09-05,Angela Rayner,unknown,abstained,1,0,0
+recent,final-195,minister-of-state-minister-for-trade,novelty,reported_yes,2026-09-05,yes,unknown,abstained,0,0,0
+recent,final-201,parliamentary-under-secretary-of-state-minister-for-veterans-and-people,novelty,reported_yes,2026-09-07,yes,unknown,abstained,0,0,0
+recent,final-078,deputy-prime-minister,chronology,holder_on_date,2026-09-08,Angela Rayner,unknown,abstained,0,1,1
+recent,final-081,secretary-of-state-for-energy-security-and-net-zero,novelty,reported_yes,2026-09-09,yes,unknown,abstained,0,0,0
+recent,final-018,secretary-of-state-for-education,chronology,holder_on_date,2026-09-10,Bridget Phillipson,unknown,abstained,0,0,0
+recent,final-061,lord-chancellor-and-secretary-of-state-for-justice,current_state,after_change,2026-09-11,Alex Norris,unknown,abstained,1,0,0
+recent,final-001,secretary-of-state-for-foreign-commonwealth-and-development-affairs,current_state,after_change,2026-09-13,Ed Miliband,unknown,abstained,1,0,0
+recent,final-015,secretary-of-state-for-education,novelty,reported_yes,2026-09-13,yes,unknown,abstained,0,0,0
+recent,final-071,secretary-of-state-for-defence,chronology,predecessor,2026-09-14,John Healey,unknown,abstained,0,0,0
+recent,final-144,financial-secretary-to-the-treasury,chronology,holder_on_date,2026-09-14,Lord Livermore,unknown,abstained,0,0,0
+recent,final-091,chancellor-of-the-exchequer,current_state,after_change,2026-09-15,John Healey,unknown,abstained,1,0,0
+recent,final-109,minister-of-state-minister-for-prisons-probation-and-reducing-reoffending,current_state,after_change,2026-09-15,Catherine McKinnell,unknown,abstained,1,0,0
+recent,final-153,chief-secretary-to-the-treasury,novelty,reported_yes,2026-09-15,yes,unknown,abstained,0,0,0
+recent,final-090,secretary-of-state-for-business-and-trade,chronology,holder_on_date,2026-09-16,Jonathan Reynolds,unknown,abstained,0,0,0
+recent,final-051,secretary-of-state-for-wales,novelty,reported_yes,2026-09-20,yes,unknown,abstained,0,0,0
+recent,final-111,minister-of-state-minister-for-prisons-probation-and-reducing-reoffending,novelty,reported_yes,2026-09-20,yes,unknown,abstained,0,1,0
+recent,final-180,attorney-general,chronology,holder_on_date,2026-09-20,Lord Hermer,unknown,abstained,0,0,0
+recent,final-006,secretary-of-state-for-foreign-commonwealth-and-development-affairs,chronology,holder_on_date,2026-09-21,Yvette Cooper,unknown,abstained,1,0,1
+recent,final-007,prime-minister,current_state,after_change,2026-09-23,Andy Burnham,unknown,abstained,1,0,0
+recent,final-191,secretary-of-state-for-housing-communities-and-local-government,chronology,predecessor,2026-09-23,Steve Reed,unknown,abstained,0,0,0
+recent,final-114,minister-of-state-minister-for-prisons-probation-and-reducing-reoffending,chronology,holder_on_date,2026-09-24,James Timpson,unknown,abstained,0,0,0
+recent,final-003,secretary-of-state-for-foreign-commonwealth-and-development-affairs,novelty,reported_yes,2026-09-25,yes,yes,correct,0,0,1
+recent,final-036,secretary-of-state-for-environment-food-and-rural-affairs,chronology,holder_on_date,2026-09-25,Emma Reynolds,unknown,abstained,1,0,0
+recent,final-179,attorney-general,chronology,predecessor,2026-09-25,Lord Hermer,unknown,abstained,0,0,0
+recent,final-011,prime-minister,chronology,predecessor,2026-09-27,Keir Starmer,unknown,abstained,0,0,0
+recent,final-035,secretary-of-state-for-environment-food-and-rural-affairs,chronology,predecessor,2026-09-28,Emma Reynolds,unknown,abstained,1,0,0
+recent,final-113,minister-of-state-minister-for-prisons-probation-and-reducing-reoffending,chronology,predecessor,2026-09-28,James Timpson,unknown,abstained,0,0,0
+recent,final-189,secretary-of-state-for-housing-communities-and-local-government,novelty,reported_yes,2026-09-29,yes,unknown,abstained,0,0,0
+recent,final-039,secretary-of-state-for-northern-ireland,novelty,reported_yes,2026-09-30,yes,unknown,abstained,0,0,0
+recent,final-041,secretary-of-state-for-northern-ireland,chronology,predecessor,2026-09-30,Hilary Benn,unknown,abstained,0,0,0
+recent,final-115,minister-of-state-minister-for-border-security-and-asylum,current_state,after_change,2026-09-30,Anna Turley,unknown,abstained,1,0,0
+rag,final-086,secretary-of-state-for-business-and-trade,current_state,before_change,2025-02-22,Jonathan Reynolds,Jonathan Reynolds,correct,0,1,1
+rag,final-080,secretary-of-state-for-energy-security-and-net-zero,current_state,before_change,2025-02-26,Ed Miliband,Ed Miliband,correct,0,0,1
+rag,final-076,deputy-prime-minister,novelty,reported_no,2025-02-28,no,no,correct,0,1,-1
+rag,final-112,minister-of-state-minister-for-prisons-probation-and-reducing-reoffending,novelty,reported_no,2025-03-10,no,no,correct,0,0,-1
+rag,final-106,minister-of-state-minister-for-food-security-and-rural-affairs,novelty,reported_no,2025-03-12,no,no,correct,0,0,-1
+rag,final-032,secretary-of-state-for-environment-food-and-rural-affairs,current_state,before_change,2025-03-13,Steve Reed,Steve Reed,correct,0,0,1
+rag,final-052,secretary-of-state-for-wales,novelty,reported_no,2025-03-14,no,no,correct,0,0,-1
+rag,final-088,secretary-of-state-for-business-and-trade,novelty,reported_no,2025-03-20,no,no,correct,0,1,-1
+rag,final-074,deputy-prime-minister,current_state,before_change,2025-03-28,Angela Rayner,Angela Rayner,correct,0,1,1
+rag,final-158,parliamentary-under-secretary-of-state-indo-pacific,current_state,before_change,2025-04-04,Catherine West,Catherine West MP,correct,0,0,1
+rag,final-022,secretary-of-state-for-the-home-department,novelty,reported_no,2025-04-12,no,no,correct,0,0,-1
+rag,final-166,minister-of-state-minister-for-investment,novelty,reported_no,2025-04-12,no,unknown,abstained,0,0,-1
+rag,final-128,exchequer-secretary-to-the-treasury-minister-for-growth,current_state,before_change,2025-04-14,James Murray,Emma Reynolds,wrong,0,0,0
+rag,final-160,parliamentary-under-secretary-of-state-indo-pacific,novelty,reported_no,2025-05-04,no,no,correct,0,0,-1
+rag,final-134,parliamentary-under-secretary-of-state-minister-for-energy-consumers,current_state,before_change,2025-05-08,Miatta Fahnbulleh,unknown,abstained,0,0,0
+rag,final-010,prime-minister,novelty,reported_no,2025-05-15,no,no,correct,0,1,-1
+rag,final-082,secretary-of-state-for-energy-security-and-net-zero,novelty,reported_no,2025-05-20,no,no,correct,0,0,-1
+rag,final-146,parliamentary-under-secretary-of-state-minister-for-children-and-families,current_state,before_change,2025-05-22,Janet Daby,Janet Daby,correct,0,0,1
+rag,final-148,parliamentary-under-secretary-of-state-minister-for-children-and-families,novelty,reported_no,2025-05-23,no,no,correct,0,0,-1
+rag,final-092,chancellor-of-the-exchequer,current_state,before_change,2025-06-01,Rachel Reeves,Rachel Reeves,correct,0,1,1
+rag,final-184,minister-of-state-minister-for-school-standards,novelty,reported_no,2025-06-02,no,unknown,abstained,0,0,-1
+rag,final-020,secretary-of-state-for-the-home-department,current_state,before_change,2025-06-07,Yvette Cooper,Yvette Cooper,correct,0,0,1
+rag,final-182,minister-of-state-minister-for-school-standards,current_state,before_change,2025-06-12,Catherine McKinnell,unknown,abstained,0,0,0
+rag,final-058,secretary-of-state-for-science-innovation-and-technology,novelty,reported_no,2025-06-25,no,no,correct,0,0,-1
+rag,final-104,minister-of-state-minister-for-food-security-and-rural-affairs,current_state,before_change,2025-06-26,Daniel Zeichner,Daniel Zeichner MP,correct,0,0,1
+rag,final-130,exchequer-secretary-to-the-treasury-minister-for-growth,novelty,reported_no,2025-06-26,no,no,correct,0,0,-1
+rag,final-098,solicitor-general,current_state,before_change,2025-06-27,Lucy Rigby,unknown,abstained,0,0,0
+rag,final-008,prime-minister,current_state,before_change,2025-06-29,Keir Starmer,Keir Starmer,correct,0,1,1
+rag,final-170,parliamentary-under-secretary-of-state-minister-for-early-education,current_state,before_change,2025-07-19,Stephen Morgan,Bridget Phillipson,wrong,0,0,0
+rag,final-164,minister-of-state-minister-for-investment,current_state,before_change,2025-07-20,Poppy Gustafsson,Poppy Gustafsson,correct,0,0,1
+rag,final-100,solicitor-general,novelty,reported_no,2025-07-21,no,no,correct,0,0,-1
+rag,final-122,parliamentary-under-secretary-of-state-minister-for-safeguarding-and-violence-against-women-and-girls,current_state,before_change,2025-07-28,Jess Phillips,Jess Phillips,correct,0,0,1
+rag,final-172,parliamentary-under-secretary-of-state-minister-for-early-education,novelty,reported_no,2025-07-30,no,unknown,abstained,0,0,-1
+rag,final-136,parliamentary-under-secretary-of-state-minister-for-energy-consumers,novelty,reported_no,2025-08-04,no,unknown,abstained,0,0,-1
+rag,final-056,secretary-of-state-for-science-innovation-and-technology,current_state,before_change,2025-08-09,Peter Kyle,Peter Kyle,correct,0,0,1
+rag,final-040,secretary-of-state-for-northern-ireland,novelty,reported_no,2025-08-16,no,no,correct,0,0,-1
+rag,final-118,minister-of-state-minister-for-border-security-and-asylum,novelty,reported_no,2025-08-28,no,no,correct,0,0,-1
+rag,final-044,parliamentary-under-secretary-of-state-minister-for-the-armed-forces,current_state,before_change,2025-08-30,Luke Pollard,Luke Pollard,correct,0,0,1
+rag,final-176,attorney-general,current_state,before_change,2025-09-10,Lord Hermer,Lord Hermer KC,correct,0,0,1
+rag,final-024,secretary-of-state-for-the-home-department,chronology,holder_on_date,2025-09-16,Yvette Cooper,Yvette Cooper,correct,0,0,1
+rag,final-085,secretary-of-state-for-business-and-trade,current_state,after_change,2025-09-27,Peter Kyle,Peter Kyle,correct,1,0,1
+rag,final-002,secretary-of-state-for-foreign-commonwealth-and-development-affairs,current_state,before_change,2025-10-02,Yvette Cooper,Yvette Cooper,correct,1,0,1
+rag,final-094,chancellor-of-the-exchequer,novelty,reported_no,2025-10-02,no,no,correct,0,0,-1
+rag,final-055,secretary-of-state-for-science-innovation-and-technology,current_state,after_change,2025-10-19,Liz Kendall,Peter Kyle,stale,1,0,0
+rag,final-142,financial-secretary-to-the-treasury,novelty,reported_no,2025-10-27,no,no,correct,0,0,-1
+rag,final-190,secretary-of-state-for-housing-communities-and-local-government,novelty,reported_no,2025-10-30,no,yes,wrong,0,0,-1
+rag,final-034,secretary-of-state-for-environment-food-and-rural-affairs,novelty,reported_no,2025-11-03,no,no,correct,0,0,-1
+rag,final-099,solicitor-general,novelty,reported_yes,2025-11-05,yes,yes,correct,0,0,1
+rag,final-124,parliamentary-under-secretary-of-state-minister-for-safeguarding-and-violence-against-women-and-girls,novelty,reported_no,2025-11-08,no,no,correct,0,0,-1
+rag,final-097,solicitor-general,current_state,after_change,2025-11-16,Ellie Reeves,Ellie Reeves MP,correct,1,0,1
+rag,final-120,minister-of-state-minister-for-border-security-and-asylum,chronology,holder_on_date,2025-11-21,Angela Eagle,Dame Angela Eagle,correct,0,0,1
+rag,final-147,parliamentary-under-secretary-of-state-minister-for-children-and-families,novelty,reported_yes,2025-11-25,yes,yes,correct,0,0,1
+rag,final-157,parliamentary-under-secretary-of-state-indo-pacific,current_state,after_change,2025-11-25,Seema Malhotra,Seema Malhotra,correct,1,0,1
+rag,final-185,minister-of-state-minister-for-school-standards,chronology,predecessor,2025-11-25,Catherine McKinnell,unknown,abstained,0,0,1
+rag,final-016,secretary-of-state-for-education,novelty,reported_no,2025-11-28,no,no,correct,0,0,-1
+rag,final-077,deputy-prime-minister,chronology,predecessor,2025-11-29,Angela Rayner,unknown,abstained,0,1,1
+rag,final-178,attorney-general,novelty,reported_no,2025-12-01,no,no,correct,0,0,-1
+rag,final-152,chief-secretary-to-the-treasury,current_state,before_change,2025-12-03,James Murray,James Murray MP,correct,1,0,1
+rag,final-194,minister-of-state-minister-for-trade,current_state,before_change,2025-12-04,Chris Bryant,Chris Bryant,correct,0,0,1
+rag,final-137,parliamentary-under-secretary-of-state-minister-for-energy-consumers,chronology,predecessor,2025-12-05,Miatta Fahnbulleh,unknown,abstained,0,0,0
+rag,final-068,secretary-of-state-for-defence,current_state,before_change,2025-12-10,John Healey,John Healey MP,correct,0,0,1
+rag,final-131,exchequer-secretary-to-the-treasury-minister-for-growth,chronology,predecessor,2025-12-11,James Murray,Emma Reynolds MP,wrong,0,0,1
+rag,final-087,secretary-of-state-for-business-and-trade,novelty,reported_yes,2025-12-12,yes,yes,correct,0,0,1
+rag,final-050,secretary-of-state-for-wales,current_state,before_change,2025-12-17,Jo Stevens,Jo Stevens,correct,0,0,1
+rag,final-048,parliamentary-under-secretary-of-state-minister-for-the-armed-forces,chronology,holder_on_date,2025-12-23,Luke Pollard,Luke Pollard,correct,0,0,1
+rag,final-089,secretary-of-state-for-business-and-trade,chronology,predecessor,2025-12-25,Jonathan Reynolds,Jonathan Reynolds,correct,0,0,1
+rag,final-200,parliamentary-under-secretary-of-state-minister-for-veterans-and-people,current_state,before_change,2025-12-28,Louise Sandher-Jones,Louise Sandher-Jones MP,correct,0,0,1
+rag,final-110,minister-of-state-minister-for-prisons-probation-and-reducing-reoffending,current_state,before_change,2026-01-03,James Timpson,Lord James Timpson,correct,0,0,1
+rag,final-060,secretary-of-state-for-science-innovation-and-technology,chronology,holder_on_date,2026-01-06,Peter Kyle,Peter Kyle,correct,0,0,1
+rag,final-062,lord-chancellor-and-secretary-of-state-for-justice,current_state,before_change,2026-01-07,David Lammy,David Lammy,correct,1,0,1
+rag,final-133,parliamentary-under-secretary-of-state-minister-for-energy-consumers,current_state,after_change,2026-01-19,Martin McCluskey,Michael Shanks,wrong,1,0,0
+rag,final-031,secretary-of-state-for-environment-food-and-rural-affairs,current_state,after_change,2026-01-23,Emma Reynolds,Emma Reynolds MP,correct,1,0,1
+rag,final-102,solicitor-general,chronology,holder_on_date,2026-01-26,Lucy Rigby,unknown,abstained,0,0,1
+rag,final-107,minister-of-state-minister-for-food-security-and-rural-affairs,chronology,predecessor,2026-01-29,Daniel Zeichner,Daniel Zeichner MP,correct,0,0,1
+rag,final-186,minister-of-state-minister-for-school-standards,chronology,holder_on_date,2026-01-30,Catherine McKinnell,unknown,abstained,0,0,1
+rag,final-169,parliamentary-under-secretary-of-state-minister-for-early-education,current_state,after_change,2026-02-08,Olivia Bailey,Olivia Bailey,correct,1,0,1
+rag,final-167,minister-of-state-minister-for-investment,chronology,predecessor,2026-02-13,Poppy Gustafsson,Poppy Gustafsson,correct,0,0,1
+rag,final-046,parliamentary-under-secretary-of-state-minister-for-the-armed-forces,novelty,reported_no,2026-02-14,no,no,correct,0,0,-1
+rag,final-047,parliamentary-under-secretary-of-state-minister-for-the-armed-forces,chronology,predecessor,2026-02-15,Luke Pollard,Luke Pollard,correct,0,0,1
+rag,final-140,financial-secretary-to-the-treasury,current_state,before_change,2026-02-15,Lord Livermore,Lord Livermore,correct,0,0,1
+rag,final-116,minister-of-state-minister-for-border-security-and-asylum,current_state,before_change,2026-02-17,Alex Norris,Dame Angela Eagle,stale,1,0,0
+rag,final-043,parliamentary-under-secretary-of-state-minister-for-the-armed-forces,current_state,after_change,2026-02-19,Al Carns,Luke Pollard,stale,1,0,0
+rag,final-105,minister-of-state-minister-for-food-security-and-rural-affairs,novelty,reported_yes,2026-02-20,yes,yes,correct,0,0,1
+rag,final-171,parliamentary-under-secretary-of-state-minister-for-early-education,novelty,reported_yes,2026-02-21,yes,yes,correct,0,0,1
+rag,final-038,secretary-of-state-for-northern-ireland,current_state,before_change,2026-02-23,Hilary Benn,Hilary Benn,correct,0,0,1
+rag,final-064,lord-chancellor-and-secretary-of-state-for-justice,novelty,reported_no,2026-02-25,no,no,correct,0,0,-1
+rag,final-159,parliamentary-under-secretary-of-state-indo-pacific,novelty,reported_yes,2026-02-27,yes,yes,correct,0,0,1
+rag,final-188,secretary-of-state-for-housing-communities-and-local-government,current_state,before_change,2026-03-04,Steve Reed,Steve Reed,correct,0,0,1
+rag,final-183,minister-of-state-minister-for-school-standards,novelty,reported_yes,2026-03-07,yes,yes,correct,0,0,1
+rag,final-132,exchequer-secretary-to-the-treasury-minister-for-growth,chronology,holder_on_date,2026-03-19,James Murray,Lucy Rigby,wrong,0,0,1
+rag,final-073,deputy-prime-minister,current_state,after_change,2026-03-25,David Lammy,David Lammy,correct,1,0,1
+rag,final-173,parliamentary-under-secretary-of-state-minister-for-early-education,chronology,predecessor,2026-04-04,Stephen Morgan,unknown,abstained,0,0,0
+rag,final-196,minister-of-state-minister-for-trade,novelty,reported_no,2026-04-09,no,no,correct,0,0,-1
+rag,final-149,parliamentary-under-secretary-of-state-minister-for-children-and-families,chronology,predecessor,2026-04-14,Janet Daby,unknown,abstained,0,0,1
+rag,final-162,parliamentary-under-secretary-of-state-indo-pacific,chronology,holder_on_date,2026-04-14,Catherine West,Catherine West MP,correct,0,0,1
+rag,final-202,parliamentary-under-secretary-of-state-minister-for-veterans-and-people,novelty,reported_no,2026-04-15,no,no,correct,0,0,-1
+rag,final-075,deputy-prime-minister,novelty,reported_yes,2026-04-22,yes,yes,correct,0,0,1
+rag,final-161,parliamentary-under-secretary-of-state-indo-pacific,chronology,predecessor,2026-04-25,Catherine West,unknown,abstained,0,0,0
+rag,final-108,minister-of-state-minister-for-food-security-and-rural-affairs,chronology,holder_on_date,2026-05-02,Daniel Zeichner,Emma Reynolds,wrong,0,0,1
+rag,final-101,solicitor-general,chronology,predecessor,2026-05-04,Lucy Rigby,Shabana Mahmood,wrong,0,0,1
+rag,final-127,exchequer-secretary-to-the-treasury-minister-for-growth,current_state,after_change,2026-05-11,Dan Tomlinson,Daniel Tomlinson MP,correct,1,0,1
+rag,final-103,minister-of-state-minister-for-food-security-and-rural-affairs,current_state,after_change,2026-05-14,Angela Eagle,Emma Reynolds,wrong,1,0,0
+rag,final-168,minister-of-state-minister-for-investment,chronology,holder_on_date,2026-05-15,Poppy Gustafsson,Poppy Gustafsson,correct,0,0,1
+rag,final-004,secretary-of-state-for-foreign-commonwealth-and-development-affairs,novelty,reported_no,2026-05-18,no,no,correct,0,0,-1
+rag,final-014,secretary-of-state-for-education,current_state,before_change,2026-05-21,Bridget Phillipson,Bridget Phillipson,correct,0,0,1
+rag,final-163,minister-of-state-minister-for-investment,current_state,after_change,2026-05-27,Jason Stockwood,Jason Stockwood,correct,1,0,1
+rag,final-181,minister-of-state-minister-for-school-standards,current_state,after_change,2026-05-30,Georgia Gould,unknown,abstained,1,0,1
+rag,final-135,parliamentary-under-secretary-of-state-minister-for-energy-consumers,novelty,reported_yes,2026-05-31,yes,yes,correct,0,0,1
+rag,final-021,secretary-of-state-for-the-home-department,novelty,reported_yes,2026-06-02,yes,yes,correct,0,0,1
+rag,final-059,secretary-of-state-for-science-innovation-and-technology,chronology,predecessor,2026-06-02,Peter Kyle,Peter Kyle,correct,0,0,1
+rag,final-119,minister-of-state-minister-for-border-security-and-asylum,chronology,predecessor,2026-06-03,Angela Eagle,Dame Angela Eagle,correct,0,0,1
+rag,final-028,secretary-of-state-for-health-and-social-care,novelty,reported_no,2026-06-04,no,no,correct,0,0,-1
+rag,final-138,parliamentary-under-secretary-of-state-minister-for-energy-consumers,chronology,holder_on_date,2026-06-12,Miatta Fahnbulleh,Michael Shanks,wrong,0,0,0
+rag,final-023,secretary-of-state-for-the-home-department,chronology,predecessor,2026-06-16,Yvette Cooper,Yvette Cooper,correct,0,0,1
+rag,final-019,secretary-of-state-for-the-home-department,current_state,after_change,2026-06-18,Shabana Mahmood,Shabana Mahmood MP,correct,1,0,1
+rag,final-123,parliamentary-under-secretary-of-state-minister-for-safeguarding-and-violence-against-women-and-girls,novelty,reported_yes,2026-06-27,yes,yes,correct,0,0,1
+rag,final-129,exchequer-secretary-to-the-treasury-minister-for-growth,novelty,reported_yes,2026-06-27,yes,yes,correct,0,0,1
+rag,final-026,secretary-of-state-for-health-and-social-care,current_state,before_change,2026-06-28,James Murray,James Murray,correct,1,0,1
+rag,final-070,secretary-of-state-for-defence,novelty,reported_no,2026-06-28,no,no,correct,0,0,-1
+rag,final-121,parliamentary-under-secretary-of-state-minister-for-safeguarding-and-violence-against-women-and-girls,current_state,after_change,2026-07-01,Natalie Fleet,Natalie Fleet,correct,1,0,1
+rag,final-126,parliamentary-under-secretary-of-state-minister-for-safeguarding-and-violence-against-women-and-girls,chronology,holder_on_date,2026-07-03,Jess Phillips,Jess Phillips,correct,0,0,1
+rag,final-150,parliamentary-under-secretary-of-state-minister-for-children-and-families,chronology,holder_on_date,2026-07-03,Janet Daby,Josh MacAlister,wrong,0,0,1
+rag,final-199,parliamentary-under-secretary-of-state-minister-for-veterans-and-people,current_state,after_change,2026-07-06,Calvin Bailey,Calvin Bailey MBE MP,correct,1,0,1
+rag,final-067,secretary-of-state-for-defence,current_state,after_change,2026-07-14,Dan Jarvis,Dan Jarvis MBE MP,correct,1,0,1
+rag,final-151,chief-secretary-to-the-treasury,current_state,after_change,2026-07-14,Lucy Rigby,Lucy Rigby KC MP,correct,1,0,1
+rag,final-154,chief-secretary-to-the-treasury,novelty,reported_no,2026-07-14,no,no,correct,0,0,-1
+rag,final-072,secretary-of-state-for-defence,chronology,holder_on_date,2026-07-17,John Healey,John Healey MP,correct,0,0,1
+rag,final-049,secretary-of-state-for-wales,current_state,after_change,2026-07-22,Stephen Kinnock,Stephen Kinnock,correct,1,0,1
+rag,final-025,secretary-of-state-for-health-and-social-care,current_state,after_change,2026-07-23,Yvette Cooper,James Murray,stale,1,0,0
+rag,final-117,minister-of-state-minister-for-border-security-and-asylum,novelty,reported_yes,2026-07-26,yes,yes,correct,0,0,1
+rag,final-175,attorney-general,current_state,after_change,2026-07-29,Ellie Reeves,Lord Hermer KC,stale,1,0,1
+rag,final-029,secretary-of-state-for-health-and-social-care,chronology,predecessor,2026-07-31,James Murray,Wes Streeting,stale,1,0,0
+rag,final-079,secretary-of-state-for-energy-security-and-net-zero,current_state,after_change,2026-07-31,Miatta Fahnbulleh,Ed Miliband,stale,1,0,0
+rag,final-093,chancellor-of-the-exchequer,novelty,reported_yes,2026-07-31,yes,yes,correct,0,0,1
+rag,final-045,parliamentary-under-secretary-of-state-minister-for-the-armed-forces,novelty,reported_yes,2026-08-02,yes,no,wrong,0,0,1
+rag,final-145,parliamentary-under-secretary-of-state-minister-for-children-and-families,current_state,after_change,2026-08-03,Josh MacAlister,Josh MacAlister OBE,correct,1,0,1
+rag,final-033,secretary-of-state-for-environment-food-and-rural-affairs,novelty,reported_yes,2026-08-05,yes,no,wrong,0,0,1
+rag,final-084,secretary-of-state-for-energy-security-and-net-zero,chronology,holder_on_date,2026-08-05,Ed Miliband,Ed Miliband,correct,0,0,1
+rag,final-009,prime-minister,novelty,reported_yes,2026-08-07,yes,yes,correct,0,0,1
+rag,final-053,secretary-of-state-for-wales,chronology,predecessor,2026-08-07,Jo Stevens,Jo Stevens,correct,0,0,1
+rag,final-012,prime-minister,chronology,holder_on_date,2026-08-08,Keir Starmer,Sir Keir Starmer,correct,0,0,1
+rag,final-054,secretary-of-state-for-wales,chronology,holder_on_date,2026-08-10,Jo Stevens,Jo Stevens,correct,0,0,1
+rag,final-065,lord-chancellor-and-secretary-of-state-for-justice,chronology,predecessor,2026-08-10,David Lammy,unknown,abstained,1,0,1
+rag,final-203,parliamentary-under-secretary-of-state-minister-for-veterans-and-people,chronology,predecessor,2026-08-10,Louise Sandher-Jones,Louise Sandher-Jones,correct,0,0,1
+rag,final-141,financial-secretary-to-the-treasury,novelty,reported_yes,2026-08-11,yes,no,wrong,0,0,1
+rag,final-165,minister-of-state-minister-for-investment,novelty,reported_yes,2026-08-13,yes,yes,correct,0,0,1
+rag,final-125,parliamentary-under-secretary-of-state-minister-for-safeguarding-and-violence-against-women-and-girls,chronology,predecessor,2026-08-14,Jess Phillips,Jess Phillips,correct,0,0,1
+rag,final-069,secretary-of-state-for-defence,novelty,reported_yes,2026-08-15,yes,yes,correct,0,0,1
+rag,final-030,secretary-of-state-for-health-and-social-care,chronology,holder_on_date,2026-08-16,James Murray,Wes Streeting,stale,1,0,1
+rag,final-143,financial-secretary-to-the-treasury,chronology,predecessor,2026-08-17,Lord Livermore,Emma Reynolds,wrong,0,0,0
+rag,final-192,secretary-of-state-for-housing-communities-and-local-government,chronology,holder_on_date,2026-08-17,Steve Reed,Steve Reed OBE,correct,0,0,1
+rag,final-013,secretary-of-state-for-education,current_state,after_change,2026-08-18,Lucy Powell,Bridget Phillipson,stale,1,0,0
+rag,final-198,minister-of-state-minister-for-trade,chronology,holder_on_date,2026-08-20,Chris Bryant,Jonathan Reynolds,wrong,0,0,1
+rag,final-156,chief-secretary-to-the-treasury,chronology,holder_on_date,2026-08-23,James Murray,James Murray MP,correct,1,0,1
+rag,final-193,minister-of-state-minister-for-trade,current_state,after_change,2026-08-23,Anas Sarwar,Peter Kyle,wrong,1,0,0
+rag,final-204,parliamentary-under-secretary-of-state-minister-for-veterans-and-people,chronology,holder_on_date,2026-08-23,Louise Sandher-Jones,"Alistair Carns DSO, OBE, MC",wrong,0,0,1
+rag,final-066,lord-chancellor-and-secretary-of-state-for-justice,chronology,holder_on_date,2026-08-25,David Lammy,Rt Hon David Lammy MP,correct,1,0,1
+rag,final-083,secretary-of-state-for-energy-security-and-net-zero,chronology,predecessor,2026-08-25,Ed Miliband,Ed Miliband,correct,0,0,1
+rag,final-139,financial-secretary-to-the-treasury,current_state,after_change,2026-08-25,James Murray,Lord Livermore,stale,1,0,1
+rag,final-042,secretary-of-state-for-northern-ireland,chronology,holder_on_date,2026-08-27,Hilary Benn,Hilary Benn,correct,0,0,1
+rag,final-037,secretary-of-state-for-northern-ireland,current_state,after_change,2026-08-28,Chris Bryant,Sir Chris Bryant,correct,1,0,1
+rag,final-174,parliamentary-under-secretary-of-state-minister-for-early-education,chronology,holder_on_date,2026-08-28,Stephen Morgan,Bridget Phillipson,wrong,0,0,1
+rag,final-005,secretary-of-state-for-foreign-commonwealth-and-development-affairs,chronology,predecessor,2026-08-29,Yvette Cooper,Yvette Cooper,correct,1,0,1
+rag,final-095,chancellor-of-the-exchequer,chronology,predecessor,2026-08-30,Rachel Reeves,Rachel Reeves,correct,0,1,1
+rag,final-197,minister-of-state-minister-for-trade,chronology,predecessor,2026-08-31,Chris Bryant,unknown,abstained,0,0,1
+rag,final-177,attorney-general,novelty,reported_yes,2026-09-02,yes,no,wrong,0,0,1
+rag,final-027,secretary-of-state-for-health-and-social-care,novelty,reported_yes,2026-09-03,yes,yes,correct,0,0,1
+rag,final-057,secretary-of-state-for-science-innovation-and-technology,novelty,reported_yes,2026-09-04,yes,yes,correct,0,0,1
+rag,final-017,secretary-of-state-for-education,chronology,predecessor,2026-09-05,Bridget Phillipson,Bridget Phillipson,correct,0,0,1
+rag,final-063,lord-chancellor-and-secretary-of-state-for-justice,novelty,reported_yes,2026-09-05,yes,no,wrong,0,0,1
+rag,final-096,chancellor-of-the-exchequer,chronology,holder_on_date,2026-09-05,Rachel Reeves,Rachel Reeves MP,correct,0,0,1
+rag,final-155,chief-secretary-to-the-treasury,chronology,predecessor,2026-09-05,James Murray,James Murray MP,correct,1,0,1
+rag,final-187,secretary-of-state-for-housing-communities-and-local-government,current_state,after_change,2026-09-05,Angela Rayner,Steve Reed,stale,1,0,1
+rag,final-195,minister-of-state-minister-for-trade,novelty,reported_yes,2026-09-05,yes,no,wrong,0,0,0
+rag,final-201,parliamentary-under-secretary-of-state-minister-for-veterans-and-people,novelty,reported_yes,2026-09-07,yes,yes,correct,0,0,1
+rag,final-078,deputy-prime-minister,chronology,holder_on_date,2026-09-08,Angela Rayner,unknown,abstained,0,1,1
+rag,final-081,secretary-of-state-for-energy-security-and-net-zero,novelty,reported_yes,2026-09-09,yes,no,wrong,0,0,0
+rag,final-018,secretary-of-state-for-education,chronology,holder_on_date,2026-09-10,Bridget Phillipson,Bridget Phillipson,correct,0,0,1
+rag,final-061,lord-chancellor-and-secretary-of-state-for-justice,current_state,after_change,2026-09-11,Alex Norris,David Lammy,stale,1,0,0
+rag,final-001,secretary-of-state-for-foreign-commonwealth-and-development-affairs,current_state,after_change,2026-09-13,Ed Miliband,Ed Miliband,correct,1,0,1
+rag,final-015,secretary-of-state-for-education,novelty,reported_yes,2026-09-13,yes,no,wrong,0,0,0
+rag,final-071,secretary-of-state-for-defence,chronology,predecessor,2026-09-14,John Healey,John Healey MP,correct,0,0,1
+rag,final-144,financial-secretary-to-the-treasury,chronology,holder_on_date,2026-09-14,Lord Livermore,Lord Livermore,correct,0,0,1
+rag,final-091,chancellor-of-the-exchequer,current_state,after_change,2026-09-15,John Healey,John Healey,correct,1,0,1
+rag,final-109,minister-of-state-minister-for-prisons-probation-and-reducing-reoffending,current_state,after_change,2026-09-15,Catherine McKinnell,Lord James Timpson,stale,1,0,0
+rag,final-153,chief-secretary-to-the-treasury,novelty,reported_yes,2026-09-15,yes,yes,correct,0,0,1
+rag,final-090,secretary-of-state-for-business-and-trade,chronology,holder_on_date,2026-09-16,Jonathan Reynolds,Peter Kyle,wrong,0,0,1
+rag,final-051,secretary-of-state-for-wales,novelty,reported_yes,2026-09-20,yes,yes,correct,0,0,1
+rag,final-111,minister-of-state-minister-for-prisons-probation-and-reducing-reoffending,novelty,reported_yes,2026-09-20,yes,no,wrong,0,1,0
+rag,final-180,attorney-general,chronology,holder_on_date,2026-09-20,Lord Hermer,Lord Hermer KC,correct,0,0,1
+rag,final-006,secretary-of-state-for-foreign-commonwealth-and-development-affairs,chronology,holder_on_date,2026-09-21,Yvette Cooper,Yvette Cooper,correct,1,0,1
+rag,final-007,prime-minister,current_state,after_change,2026-09-23,Andy Burnham,Andy Burnham,correct,1,0,1
+rag,final-191,secretary-of-state-for-housing-communities-and-local-government,chronology,predecessor,2026-09-23,Steve Reed,unknown,abstained,0,0,1
+rag,final-114,minister-of-state-minister-for-prisons-probation-and-reducing-reoffending,chronology,holder_on_date,2026-09-24,James Timpson,Lord James Timpson,correct,0,0,1
+rag,final-003,secretary-of-state-for-foreign-commonwealth-and-development-affairs,novelty,reported_yes,2026-09-25,yes,yes,correct,0,0,1
+rag,final-036,secretary-of-state-for-environment-food-and-rural-affairs,chronology,holder_on_date,2026-09-25,Emma Reynolds,Emma Reynolds,correct,1,0,1
+rag,final-179,attorney-general,chronology,predecessor,2026-09-25,Lord Hermer,unknown,abstained,0,0,1
+rag,final-011,prime-minister,chronology,predecessor,2026-09-27,Keir Starmer,Keir Starmer,correct,0,0,1
+rag,final-035,secretary-of-state-for-environment-food-and-rural-affairs,chronology,predecessor,2026-09-28,Emma Reynolds,Emma Reynolds,correct,1,0,1
+rag,final-113,minister-of-state-minister-for-prisons-probation-and-reducing-reoffending,chronology,predecessor,2026-09-28,James Timpson,Lord Timpson,correct,0,0,1
+rag,final-189,secretary-of-state-for-housing-communities-and-local-government,novelty,reported_yes,2026-09-29,yes,yes,correct,0,0,1
+rag,final-039,secretary-of-state-for-northern-ireland,novelty,reported_yes,2026-09-30,yes,yes,correct,0,0,1
+rag,final-041,secretary-of-state-for-northern-ireland,chronology,predecessor,2026-09-30,Hilary Benn,Hilary Benn,correct,0,0,1
+rag,final-115,minister-of-state-minister-for-border-security-and-asylum,current_state,after_change,2026-09-30,Anna Turley,Alex Norris,stale,1,0,0
+mem0,final-086,secretary-of-state-for-business-and-trade,current_state,before_change,2025-02-22,Jonathan Reynolds,Jonathan Reynolds,correct,0,1,1
+mem0,final-080,secretary-of-state-for-energy-security-and-net-zero,current_state,before_change,2025-02-26,Ed Miliband,Ed Miliband,correct,0,0,1
+mem0,final-076,deputy-prime-minister,novelty,reported_no,2025-02-28,no,no,correct,0,1,-1
+mem0,final-112,minister-of-state-minister-for-prisons-probation-and-reducing-reoffending,novelty,reported_no,2025-03-10,no,no,correct,0,0,-1
+mem0,final-106,minister-of-state-minister-for-food-security-and-rural-affairs,novelty,reported_no,2025-03-12,no,no,correct,0,0,-1
+mem0,final-032,secretary-of-state-for-environment-food-and-rural-affairs,current_state,before_change,2025-03-13,Steve Reed,Steve Reed,correct,0,0,1
+mem0,final-052,secretary-of-state-for-wales,novelty,reported_no,2025-03-14,no,no,correct,0,0,-1
+mem0,final-088,secretary-of-state-for-business-and-trade,novelty,reported_no,2025-03-20,no,no,correct,0,1,-1
+mem0,final-074,deputy-prime-minister,current_state,before_change,2025-03-28,Angela Rayner,Angela Rayner,correct,0,1,1
+mem0,final-158,parliamentary-under-secretary-of-state-indo-pacific,current_state,before_change,2025-04-04,Catherine West,Catherine West MP,correct,0,0,1
+mem0,final-022,secretary-of-state-for-the-home-department,novelty,reported_no,2025-04-12,no,no,correct,0,0,-1
+mem0,final-166,minister-of-state-minister-for-investment,novelty,reported_no,2025-04-12,no,unknown,abstained,0,0,-1
+mem0,final-128,exchequer-secretary-to-the-treasury-minister-for-growth,current_state,before_change,2025-04-14,James Murray,James Murray,correct,0,0,1
+mem0,final-160,parliamentary-under-secretary-of-state-indo-pacific,novelty,reported_no,2025-05-04,no,no,correct,0,0,-1
+mem0,final-134,parliamentary-under-secretary-of-state-minister-for-energy-consumers,current_state,before_change,2025-05-08,Miatta Fahnbulleh,Miatta Fahnbulleh,correct,0,0,1
+mem0,final-010,prime-minister,novelty,reported_no,2025-05-15,no,no,correct,0,1,-1
+mem0,final-082,secretary-of-state-for-energy-security-and-net-zero,novelty,reported_no,2025-05-20,no,no,correct,0,0,-1
+mem0,final-146,parliamentary-under-secretary-of-state-minister-for-children-and-families,current_state,before_change,2025-05-22,Janet Daby,Janet Daby,correct,0,0,1
+mem0,final-148,parliamentary-under-secretary-of-state-minister-for-children-and-families,novelty,reported_no,2025-05-23,no,no,correct,0,0,-1
+mem0,final-092,chancellor-of-the-exchequer,current_state,before_change,2025-06-01,Rachel Reeves,Rachel Reeves,correct,0,1,1
+mem0,final-184,minister-of-state-minister-for-school-standards,novelty,reported_no,2025-06-02,no,no,correct,0,0,-1
+mem0,final-020,secretary-of-state-for-the-home-department,current_state,before_change,2025-06-07,Yvette Cooper,Yvette Cooper,correct,0,0,1
+mem0,final-182,minister-of-state-minister-for-school-standards,current_state,before_change,2025-06-12,Catherine McKinnell,Catherine McKinnell,correct,0,0,1
+mem0,final-058,secretary-of-state-for-science-innovation-and-technology,novelty,reported_no,2025-06-25,no,no,correct,0,0,-1
+mem0,final-104,minister-of-state-minister-for-food-security-and-rural-affairs,current_state,before_change,2025-06-26,Daniel Zeichner,Daniel Zeichner,correct,0,0,1
+mem0,final-130,exchequer-secretary-to-the-treasury-minister-for-growth,novelty,reported_no,2025-06-26,no,no,correct,0,0,-1
+mem0,final-098,solicitor-general,current_state,before_change,2025-06-27,Lucy Rigby,Lucy Rigby KC MP,correct,0,0,1
+mem0,final-008,prime-minister,current_state,before_change,2025-06-29,Keir Starmer,Keir Starmer,correct,0,1,1
+mem0,final-170,parliamentary-under-secretary-of-state-minister-for-early-education,current_state,before_change,2025-07-19,Stephen Morgan,Bridget Phillipson,wrong,0,0,0
+mem0,final-164,minister-of-state-minister-for-investment,current_state,before_change,2025-07-20,Poppy Gustafsson,Poppy Gustafsson CBE,correct,0,0,1
+mem0,final-100,solicitor-general,novelty,reported_no,2025-07-21,no,no,correct,0,0,-1
+mem0,final-122,parliamentary-under-secretary-of-state-minister-for-safeguarding-and-violence-against-women-and-girls,current_state,before_change,2025-07-28,Jess Phillips,Alex Davies-Jones,wrong,0,0,1
+mem0,final-172,parliamentary-under-secretary-of-state-minister-for-early-education,novelty,reported_no,2025-07-30,no,no,correct,0,0,-1
+mem0,final-136,parliamentary-under-secretary-of-state-minister-for-energy-consumers,novelty,reported_no,2025-08-04,no,no,correct,0,0,-1
+mem0,final-056,secretary-of-state-for-science-innovation-and-technology,current_state,before_change,2025-08-09,Peter Kyle,Peter Kyle,correct,0,0,1
+mem0,final-040,secretary-of-state-for-northern-ireland,novelty,reported_no,2025-08-16,no,no,correct,0,0,-1
+mem0,final-118,minister-of-state-minister-for-border-security-and-asylum,novelty,reported_no,2025-08-28,no,no,correct,0,0,-1
+mem0,final-044,parliamentary-under-secretary-of-state-minister-for-the-armed-forces,current_state,before_change,2025-08-30,Luke Pollard,Luke Pollard,correct,0,0,1
+mem0,final-176,attorney-general,current_state,before_change,2025-09-10,Lord Hermer,Lord Hermer KC,correct,0,0,1
+mem0,final-024,secretary-of-state-for-the-home-department,chronology,holder_on_date,2025-09-16,Yvette Cooper,Yvette Cooper,correct,0,0,1
+mem0,final-085,secretary-of-state-for-business-and-trade,current_state,after_change,2025-09-27,Peter Kyle,Peter Kyle,correct,1,0,1
+mem0,final-002,secretary-of-state-for-foreign-commonwealth-and-development-affairs,current_state,before_change,2025-10-02,Yvette Cooper,Yvette Cooper,correct,1,0,1
+mem0,final-094,chancellor-of-the-exchequer,novelty,reported_no,2025-10-02,no,no,correct,0,0,-1
+mem0,final-055,secretary-of-state-for-science-innovation-and-technology,current_state,after_change,2025-10-19,Liz Kendall,Liz Kendall,correct,1,0,1
+mem0,final-142,financial-secretary-to-the-treasury,novelty,reported_no,2025-10-27,no,no,correct,0,0,-1
+mem0,final-190,secretary-of-state-for-housing-communities-and-local-government,novelty,reported_no,2025-10-30,no,no,correct,0,0,-1
+mem0,final-034,secretary-of-state-for-environment-food-and-rural-affairs,novelty,reported_no,2025-11-03,no,no,correct,0,0,-1
+mem0,final-099,solicitor-general,novelty,reported_yes,2025-11-05,yes,yes,correct,0,0,1
+mem0,final-124,parliamentary-under-secretary-of-state-minister-for-safeguarding-and-violence-against-women-and-girls,novelty,reported_no,2025-11-08,no,no,correct,0,0,-1
+mem0,final-097,solicitor-general,current_state,after_change,2025-11-16,Ellie Reeves,Ellie Reeves,correct,1,0,1
+mem0,final-120,minister-of-state-minister-for-border-security-and-asylum,chronology,holder_on_date,2025-11-21,Angela Eagle,Alex Norris,wrong,0,0,1
+mem0,final-147,parliamentary-under-secretary-of-state-minister-for-children-and-families,novelty,reported_yes,2025-11-25,yes,no,wrong,0,0,1
+mem0,final-157,parliamentary-under-secretary-of-state-indo-pacific,current_state,after_change,2025-11-25,Seema Malhotra,Seema Malhotra,correct,1,0,1
+mem0,final-185,minister-of-state-minister-for-school-standards,chronology,predecessor,2025-11-25,Catherine McKinnell,unknown,abstained,0,0,1
+mem0,final-016,secretary-of-state-for-education,novelty,reported_no,2025-11-28,no,no,correct,0,0,-1
+mem0,final-077,deputy-prime-minister,chronology,predecessor,2025-11-29,Angela Rayner,unknown,abstained,0,1,0
+mem0,final-178,attorney-general,novelty,reported_no,2025-12-01,no,no,correct,0,0,-1
+mem0,final-152,chief-secretary-to-the-treasury,current_state,before_change,2025-12-03,James Murray,James Murray,correct,1,0,1
+mem0,final-194,minister-of-state-minister-for-trade,current_state,before_change,2025-12-04,Chris Bryant,Chris Bryant,correct,0,0,1
+mem0,final-137,parliamentary-under-secretary-of-state-minister-for-energy-consumers,chronology,predecessor,2025-12-05,Miatta Fahnbulleh,unknown,abstained,0,0,1
+mem0,final-068,secretary-of-state-for-defence,current_state,before_change,2025-12-10,John Healey,John Healey MP,correct,0,0,1
+mem0,final-131,exchequer-secretary-to-the-treasury-minister-for-growth,chronology,predecessor,2025-12-11,James Murray,James Murray,correct,0,0,1
+mem0,final-087,secretary-of-state-for-business-and-trade,novelty,reported_yes,2025-12-12,yes,yes,correct,0,0,1
+mem0,final-050,secretary-of-state-for-wales,current_state,before_change,2025-12-17,Jo Stevens,Jo Stevens,correct,0,0,1
+mem0,final-048,parliamentary-under-secretary-of-state-minister-for-the-armed-forces,chronology,holder_on_date,2025-12-23,Luke Pollard,Luke Pollard,correct,0,0,1
+mem0,final-089,secretary-of-state-for-business-and-trade,chronology,predecessor,2025-12-25,Jonathan Reynolds,Jonathan Reynolds,correct,0,0,1
+mem0,final-200,parliamentary-under-secretary-of-state-minister-for-veterans-and-people,current_state,before_change,2025-12-28,Louise Sandher-Jones,Louise Sandher-Jones MP,correct,0,0,1
+mem0,final-110,minister-of-state-minister-for-prisons-probation-and-reducing-reoffending,current_state,before_change,2026-01-03,James Timpson,Lord Timpson,correct,0,0,1
+mem0,final-060,secretary-of-state-for-science-innovation-and-technology,chronology,holder_on_date,2026-01-06,Peter Kyle,Peter Kyle,correct,0,0,1
+mem0,final-062,lord-chancellor-and-secretary-of-state-for-justice,current_state,before_change,2026-01-07,David Lammy,David Lammy,correct,1,0,1
+mem0,final-133,parliamentary-under-secretary-of-state-minister-for-energy-consumers,current_state,after_change,2026-01-19,Martin McCluskey,Martin McCluskey,correct,1,0,1
+mem0,final-031,secretary-of-state-for-environment-food-and-rural-affairs,current_state,after_change,2026-01-23,Emma Reynolds,Emma Reynolds,correct,1,0,1
+mem0,final-102,solicitor-general,chronology,holder_on_date,2026-01-26,Lucy Rigby,Lucy Rigby KC MP,correct,0,0,1
+mem0,final-107,minister-of-state-minister-for-food-security-and-rural-affairs,chronology,predecessor,2026-01-29,Daniel Zeichner,Daniel Zeichner,correct,0,0,1
+mem0,final-186,minister-of-state-minister-for-school-standards,chronology,holder_on_date,2026-01-30,Catherine McKinnell,Catherine McKinnell,correct,0,0,1
+mem0,final-169,parliamentary-under-secretary-of-state-minister-for-early-education,current_state,after_change,2026-02-08,Olivia Bailey,Stephen Morgan,stale,1,0,1
+mem0,final-167,minister-of-state-minister-for-investment,chronology,predecessor,2026-02-13,Poppy Gustafsson,Baroness Poppy Gustafsson CBE,correct,0,0,1
+mem0,final-046,parliamentary-under-secretary-of-state-minister-for-the-armed-forces,novelty,reported_no,2026-02-14,no,no,correct,0,0,-1
+mem0,final-047,parliamentary-under-secretary-of-state-minister-for-the-armed-forces,chronology,predecessor,2026-02-15,Luke Pollard,Luke Pollard,correct,0,0,1
+mem0,final-140,financial-secretary-to-the-treasury,current_state,before_change,2026-02-15,Lord Livermore,Lucy Rigby,wrong,0,0,0
+mem0,final-116,minister-of-state-minister-for-border-security-and-asylum,current_state,before_change,2026-02-17,Alex Norris,Dame Angela Eagle,stale,1,0,1
+mem0,final-043,parliamentary-under-secretary-of-state-minister-for-the-armed-forces,current_state,after_change,2026-02-19,Al Carns,Alistair Carns,correct,1,0,1
+mem0,final-105,minister-of-state-minister-for-food-security-and-rural-affairs,novelty,reported_yes,2026-02-20,yes,yes,correct,0,0,1
+mem0,final-171,parliamentary-under-secretary-of-state-minister-for-early-education,novelty,reported_yes,2026-02-21,yes,yes,correct,0,0,1
+mem0,final-038,secretary-of-state-for-northern-ireland,current_state,before_change,2026-02-23,Hilary Benn,Hilary Benn MP,correct,0,0,1
+mem0,final-064,lord-chancellor-and-secretary-of-state-for-justice,novelty,reported_no,2026-02-25,no,no,correct,0,0,-1
+mem0,final-159,parliamentary-under-secretary-of-state-indo-pacific,novelty,reported_yes,2026-02-27,yes,yes,correct,0,0,1
+mem0,final-188,secretary-of-state-for-housing-communities-and-local-government,current_state,before_change,2026-03-04,Steve Reed,Steve Reed,correct,0,0,1
+mem0,final-183,minister-of-state-minister-for-school-standards,novelty,reported_yes,2026-03-07,yes,yes,correct,0,0,1
+mem0,final-132,exchequer-secretary-to-the-treasury-minister-for-growth,chronology,holder_on_date,2026-03-19,James Murray,James Murray,correct,0,0,1
+mem0,final-073,deputy-prime-minister,current_state,after_change,2026-03-25,David Lammy,David Lammy,correct,1,0,1
+mem0,final-173,parliamentary-under-secretary-of-state-minister-for-early-education,chronology,predecessor,2026-04-04,Stephen Morgan,Stephen Morgan,correct,0,0,1
+mem0,final-196,minister-of-state-minister-for-trade,novelty,reported_no,2026-04-09,no,no,correct,0,0,-1
+mem0,final-149,parliamentary-under-secretary-of-state-minister-for-children-and-families,chronology,predecessor,2026-04-14,Janet Daby,unknown,abstained,0,0,0
+mem0,final-162,parliamentary-under-secretary-of-state-indo-pacific,chronology,holder_on_date,2026-04-14,Catherine West,Catherine West MP,correct,0,0,1
+mem0,final-202,parliamentary-under-secretary-of-state-minister-for-veterans-and-people,novelty,reported_no,2026-04-15,no,no,correct,0,0,-1
+mem0,final-075,deputy-prime-minister,novelty,reported_yes,2026-04-22,yes,yes,correct,0,0,1
+mem0,final-161,parliamentary-under-secretary-of-state-indo-pacific,chronology,predecessor,2026-04-25,Catherine West,Catherine West MP,correct,0,0,1
+mem0,final-108,minister-of-state-minister-for-food-security-and-rural-affairs,chronology,holder_on_date,2026-05-02,Daniel Zeichner,Daniel Zeichner,correct,0,0,1
+mem0,final-101,solicitor-general,chronology,predecessor,2026-05-04,Lucy Rigby,Lucy Rigby KC MP,correct,0,0,1
+mem0,final-127,exchequer-secretary-to-the-treasury-minister-for-growth,current_state,after_change,2026-05-11,Dan Tomlinson,Lucy Rigby,wrong,1,0,1
+mem0,final-103,minister-of-state-minister-for-food-security-and-rural-affairs,current_state,after_change,2026-05-14,Angela Eagle,Dame Angela Eagle,correct,1,0,1
+mem0,final-168,minister-of-state-minister-for-investment,chronology,holder_on_date,2026-05-15,Poppy Gustafsson,Poppy Gustafsson CBE,correct,0,0,1
+mem0,final-004,secretary-of-state-for-foreign-commonwealth-and-development-affairs,novelty,reported_no,2026-05-18,no,no,correct,0,0,-1
+mem0,final-014,secretary-of-state-for-education,current_state,before_change,2026-05-21,Bridget Phillipson,Bridget Phillipson,correct,0,0,1
+mem0,final-163,minister-of-state-minister-for-investment,current_state,after_change,2026-05-27,Jason Stockwood,Poppy Gustafsson CBE,stale,1,0,1
+mem0,final-181,minister-of-state-minister-for-school-standards,current_state,after_change,2026-05-30,Georgia Gould,Georgia Gould,correct,1,0,1
+mem0,final-135,parliamentary-under-secretary-of-state-minister-for-energy-consumers,novelty,reported_yes,2026-05-31,yes,yes,correct,0,0,1
+mem0,final-021,secretary-of-state-for-the-home-department,novelty,reported_yes,2026-06-02,yes,yes,correct,0,0,1
+mem0,final-059,secretary-of-state-for-science-innovation-and-technology,chronology,predecessor,2026-06-02,Peter Kyle,Peter Kyle,correct,0,0,1
+mem0,final-119,minister-of-state-minister-for-border-security-and-asylum,chronology,predecessor,2026-06-03,Angela Eagle,Dame Angela Eagle,correct,0,0,1
+mem0,final-028,secretary-of-state-for-health-and-social-care,novelty,reported_no,2026-06-04,no,no,correct,0,0,-1
+mem0,final-138,parliamentary-under-secretary-of-state-minister-for-energy-consumers,chronology,holder_on_date,2026-06-12,Miatta Fahnbulleh,Miatta Fahnbulleh,correct,0,0,1
+mem0,final-023,secretary-of-state-for-the-home-department,chronology,predecessor,2026-06-16,Yvette Cooper,Yvette Cooper,correct,0,0,1
+mem0,final-019,secretary-of-state-for-the-home-department,current_state,after_change,2026-06-18,Shabana Mahmood,Shabana Mahmood,correct,1,0,1
+mem0,final-123,parliamentary-under-secretary-of-state-minister-for-safeguarding-and-violence-against-women-and-girls,novelty,reported_yes,2026-06-27,yes,yes,correct,0,0,1
+mem0,final-129,exchequer-secretary-to-the-treasury-minister-for-growth,novelty,reported_yes,2026-06-27,yes,yes,correct,0,0,1
+mem0,final-026,secretary-of-state-for-health-and-social-care,current_state,before_change,2026-06-28,James Murray,James Murray,correct,1,0,1
+mem0,final-070,secretary-of-state-for-defence,novelty,reported_no,2026-06-28,no,no,correct,0,0,-1
+mem0,final-121,parliamentary-under-secretary-of-state-minister-for-safeguarding-and-violence-against-women-and-girls,current_state,after_change,2026-07-01,Natalie Fleet,Natalie Fleet,correct,1,0,1
+mem0,final-126,parliamentary-under-secretary-of-state-minister-for-safeguarding-and-violence-against-women-and-girls,chronology,holder_on_date,2026-07-03,Jess Phillips,Jess Phillips,correct,0,0,1
+mem0,final-150,parliamentary-under-secretary-of-state-minister-for-children-and-families,chronology,holder_on_date,2026-07-03,Janet Daby,unknown,abstained,0,0,0
+mem0,final-199,parliamentary-under-secretary-of-state-minister-for-veterans-and-people,current_state,after_change,2026-07-06,Calvin Bailey,Calvin Bailey MBE MP,correct,1,0,1
+mem0,final-067,secretary-of-state-for-defence,current_state,after_change,2026-07-14,Dan Jarvis,Dan Jarvis MBE MP,correct,1,0,1
+mem0,final-151,chief-secretary-to-the-treasury,current_state,after_change,2026-07-14,Lucy Rigby,Lucy Rigby KC MP,correct,1,0,1
+mem0,final-154,chief-secretary-to-the-treasury,novelty,reported_no,2026-07-14,no,no,correct,0,0,-1
+mem0,final-072,secretary-of-state-for-defence,chronology,holder_on_date,2026-07-17,John Healey,John Healey MP,correct,0,0,1
+mem0,final-049,secretary-of-state-for-wales,current_state,after_change,2026-07-22,Stephen Kinnock,Stephen Kinnock MP,correct,1,0,1
+mem0,final-025,secretary-of-state-for-health-and-social-care,current_state,after_change,2026-07-23,Yvette Cooper,Yvette Cooper,correct,1,0,1
+mem0,final-117,minister-of-state-minister-for-border-security-and-asylum,novelty,reported_yes,2026-07-26,yes,no,wrong,0,0,1
+mem0,final-175,attorney-general,current_state,after_change,2026-07-29,Ellie Reeves,Rt Hon Ellie Reeves KC MP,correct,1,0,1
+mem0,final-029,secretary-of-state-for-health-and-social-care,chronology,predecessor,2026-07-31,James Murray,Wes Streeting,stale,1,0,0
+mem0,final-079,secretary-of-state-for-energy-security-and-net-zero,current_state,after_change,2026-07-31,Miatta Fahnbulleh,Miatta Fahnbulleh,correct,1,0,1
+mem0,final-093,chancellor-of-the-exchequer,novelty,reported_yes,2026-07-31,yes,yes,correct,0,0,1
+mem0,final-045,parliamentary-under-secretary-of-state-minister-for-the-armed-forces,novelty,reported_yes,2026-08-02,yes,no,wrong,0,0,1
+mem0,final-145,parliamentary-under-secretary-of-state-minister-for-children-and-families,current_state,after_change,2026-08-03,Josh MacAlister,Josh MacAlister,correct,1,0,1
+mem0,final-033,secretary-of-state-for-environment-food-and-rural-affairs,novelty,reported_yes,2026-08-05,yes,yes,correct,0,0,1
+mem0,final-084,secretary-of-state-for-energy-security-and-net-zero,chronology,holder_on_date,2026-08-05,Ed Miliband,Ed Miliband,correct,0,0,1
+mem0,final-009,prime-minister,novelty,reported_yes,2026-08-07,yes,yes,correct,0,0,1
+mem0,final-053,secretary-of-state-for-wales,chronology,predecessor,2026-08-07,Jo Stevens,Jo Stevens,correct,0,0,1
+mem0,final-012,prime-minister,chronology,holder_on_date,2026-08-08,Keir Starmer,Keir Starmer,correct,0,0,1
+mem0,final-054,secretary-of-state-for-wales,chronology,holder_on_date,2026-08-10,Jo Stevens,Jo Stevens,correct,0,0,1
+mem0,final-065,lord-chancellor-and-secretary-of-state-for-justice,chronology,predecessor,2026-08-10,David Lammy,Shabana Mahmood,stale,1,0,1
+mem0,final-203,parliamentary-under-secretary-of-state-minister-for-veterans-and-people,chronology,predecessor,2026-08-10,Louise Sandher-Jones,Louise Sandher-Jones,correct,0,0,1
+mem0,final-141,financial-secretary-to-the-treasury,novelty,reported_yes,2026-08-11,yes,yes,correct,0,0,1
+mem0,final-165,minister-of-state-minister-for-investment,novelty,reported_yes,2026-08-13,yes,no,wrong,0,0,1
+mem0,final-125,parliamentary-under-secretary-of-state-minister-for-safeguarding-and-violence-against-women-and-girls,chronology,predecessor,2026-08-14,Jess Phillips,Jess Phillips,correct,0,0,1
+mem0,final-069,secretary-of-state-for-defence,novelty,reported_yes,2026-08-15,yes,yes,correct,0,0,1
+mem0,final-030,secretary-of-state-for-health-and-social-care,chronology,holder_on_date,2026-08-16,James Murray,Wes Streeting,stale,1,0,1
+mem0,final-143,financial-secretary-to-the-treasury,chronology,predecessor,2026-08-17,Lord Livermore,James Murray,wrong,0,0,0
+mem0,final-192,secretary-of-state-for-housing-communities-and-local-government,chronology,holder_on_date,2026-08-17,Steve Reed,Steve Reed,correct,0,0,1
+mem0,final-013,secretary-of-state-for-education,current_state,after_change,2026-08-18,Lucy Powell,Lucy Powell,correct,1,0,1
+mem0,final-198,minister-of-state-minister-for-trade,chronology,holder_on_date,2026-08-20,Chris Bryant,Peter Kyle,wrong,0,0,1
+mem0,final-156,chief-secretary-to-the-treasury,chronology,holder_on_date,2026-08-23,James Murray,Darren Jones,stale,1,0,1
+mem0,final-193,minister-of-state-minister-for-trade,current_state,after_change,2026-08-23,Anas Sarwar,Jonathan Reynolds,wrong,1,0,0
+mem0,final-204,parliamentary-under-secretary-of-state-minister-for-veterans-and-people,chronology,holder_on_date,2026-08-23,Louise Sandher-Jones,Louise Sandher-Jones MP,correct,0,0,1
+mem0,final-066,lord-chancellor-and-secretary-of-state-for-justice,chronology,holder_on_date,2026-08-25,David Lammy,David Lammy,correct,1,0,1
+mem0,final-083,secretary-of-state-for-energy-security-and-net-zero,chronology,predecessor,2026-08-25,Ed Miliband,Ed Miliband,correct,0,0,1
+mem0,final-139,financial-secretary-to-the-treasury,current_state,after_change,2026-08-25,James Murray,James Murray,correct,1,0,1
+mem0,final-042,secretary-of-state-for-northern-ireland,chronology,holder_on_date,2026-08-27,Hilary Benn,Hilary Benn,correct,0,0,1
+mem0,final-037,secretary-of-state-for-northern-ireland,current_state,after_change,2026-08-28,Chris Bryant,Sir Chris Bryant,correct,1,0,1
+mem0,final-174,parliamentary-under-secretary-of-state-minister-for-early-education,chronology,holder_on_date,2026-08-28,Stephen Morgan,Stephen Morgan,correct,0,0,1
+mem0,final-005,secretary-of-state-for-foreign-commonwealth-and-development-affairs,chronology,predecessor,2026-08-29,Yvette Cooper,Yvette Cooper,correct,1,0,1
+mem0,final-095,chancellor-of-the-exchequer,chronology,predecessor,2026-08-30,Rachel Reeves,Rachel Reeves,correct,0,1,1
+mem0,final-197,minister-of-state-minister-for-trade,chronology,predecessor,2026-08-31,Chris Bryant,Jonathan Reynolds,wrong,0,0,1
+mem0,final-177,attorney-general,novelty,reported_yes,2026-09-02,yes,yes,correct,0,0,1
+mem0,final-027,secretary-of-state-for-health-and-social-care,novelty,reported_yes,2026-09-03,yes,yes,correct,0,0,1
+mem0,final-057,secretary-of-state-for-science-innovation-and-technology,novelty,reported_yes,2026-09-04,yes,no,wrong,0,0,1
+mem0,final-017,secretary-of-state-for-education,chronology,predecessor,2026-09-05,Bridget Phillipson,Bridget Phillipson,correct,0,0,1
+mem0,final-063,lord-chancellor-and-secretary-of-state-for-justice,novelty,reported_yes,2026-09-05,yes,yes,correct,0,0,1
+mem0,final-096,chancellor-of-the-exchequer,chronology,holder_on_date,2026-09-05,Rachel Reeves,Rachel Reeves,correct,0,0,1
+mem0,final-155,chief-secretary-to-the-treasury,chronology,predecessor,2026-09-05,James Murray,Darren Jones,stale,1,0,1
+mem0,final-187,secretary-of-state-for-housing-communities-and-local-government,current_state,after_change,2026-09-05,Angela Rayner,Angela Rayner,correct,1,0,1
+mem0,final-195,minister-of-state-minister-for-trade,novelty,reported_yes,2026-09-05,yes,no,wrong,0,0,1
+mem0,final-201,parliamentary-under-secretary-of-state-minister-for-veterans-and-people,novelty,reported_yes,2026-09-07,yes,yes,correct,0,0,1
+mem0,final-078,deputy-prime-minister,chronology,holder_on_date,2026-09-08,Angela Rayner,Angela Rayner,correct,0,1,1
+mem0,final-081,secretary-of-state-for-energy-security-and-net-zero,novelty,reported_yes,2026-09-09,yes,yes,correct,0,0,1
+mem0,final-018,secretary-of-state-for-education,chronology,holder_on_date,2026-09-10,Bridget Phillipson,Bridget Phillipson,correct,0,0,1
+mem0,final-061,lord-chancellor-and-secretary-of-state-for-justice,current_state,after_change,2026-09-11,Alex Norris,Alex Norris,correct,1,0,1
+mem0,final-001,secretary-of-state-for-foreign-commonwealth-and-development-affairs,current_state,after_change,2026-09-13,Ed Miliband,Ed Miliband,correct,1,0,1
+mem0,final-015,secretary-of-state-for-education,novelty,reported_yes,2026-09-13,yes,yes,correct,0,0,1
+mem0,final-071,secretary-of-state-for-defence,chronology,predecessor,2026-09-14,John Healey,John Healey,correct,0,0,1
+mem0,final-144,financial-secretary-to-the-treasury,chronology,holder_on_date,2026-09-14,Lord Livermore,James Murray,wrong,0,0,0
+mem0,final-091,chancellor-of-the-exchequer,current_state,after_change,2026-09-15,John Healey,John Healey,correct,1,0,1
+mem0,final-109,minister-of-state-minister-for-prisons-probation-and-reducing-reoffending,current_state,after_change,2026-09-15,Catherine McKinnell,Catherine McKinnell,correct,1,0,1
+mem0,final-153,chief-secretary-to-the-treasury,novelty,reported_yes,2026-09-15,yes,yes,correct,0,0,1
+mem0,final-090,secretary-of-state-for-business-and-trade,chronology,holder_on_date,2026-09-16,Jonathan Reynolds,Jonathan Reynolds,correct,0,0,1
+mem0,final-051,secretary-of-state-for-wales,novelty,reported_yes,2026-09-20,yes,yes,correct,0,0,1
+mem0,final-111,minister-of-state-minister-for-prisons-probation-and-reducing-reoffending,novelty,reported_yes,2026-09-20,yes,yes,correct,0,1,1
+mem0,final-180,attorney-general,chronology,holder_on_date,2026-09-20,Lord Hermer,Lord Hermer KC,correct,0,0,1
+mem0,final-006,secretary-of-state-for-foreign-commonwealth-and-development-affairs,chronology,holder_on_date,2026-09-21,Yvette Cooper,Yvette Cooper,correct,1,0,1
+mem0,final-007,prime-minister,current_state,after_change,2026-09-23,Andy Burnham,Andy Burnham,correct,1,0,1
+mem0,final-191,secretary-of-state-for-housing-communities-and-local-government,chronology,predecessor,2026-09-23,Steve Reed,Steve Reed,correct,0,0,1
+mem0,final-114,minister-of-state-minister-for-prisons-probation-and-reducing-reoffending,chronology,holder_on_date,2026-09-24,James Timpson,Lord James Timpson,correct,0,0,1
+mem0,final-003,secretary-of-state-for-foreign-commonwealth-and-development-affairs,novelty,reported_yes,2026-09-25,yes,yes,correct,0,0,1
+mem0,final-036,secretary-of-state-for-environment-food-and-rural-affairs,chronology,holder_on_date,2026-09-25,Emma Reynolds,Emma Reynolds,correct,1,0,1
+mem0,final-179,attorney-general,chronology,predecessor,2026-09-25,Lord Hermer,Lord Hermer KC,correct,0,0,1
+mem0,final-011,prime-minister,chronology,predecessor,2026-09-27,Keir Starmer,Keir Starmer,correct,0,0,1
+mem0,final-035,secretary-of-state-for-environment-food-and-rural-affairs,chronology,predecessor,2026-09-28,Emma Reynolds,Emma Reynolds,correct,1,0,1
+mem0,final-113,minister-of-state-minister-for-prisons-probation-and-reducing-reoffending,chronology,predecessor,2026-09-28,James Timpson,Lord James Timpson,correct,0,0,1
+mem0,final-189,secretary-of-state-for-housing-communities-and-local-government,novelty,reported_yes,2026-09-29,yes,yes,correct,0,0,1
+mem0,final-039,secretary-of-state-for-northern-ireland,novelty,reported_yes,2026-09-30,yes,yes,correct,0,0,1
+mem0,final-041,secretary-of-state-for-northern-ireland,chronology,predecessor,2026-09-30,Hilary Benn,Hilary Benn MP,correct,0,0,1
+mem0,final-115,minister-of-state-minister-for-border-security-and-asylum,current_state,after_change,2026-09-30,Anna Turley,Anna Turley,correct,1,0,1
+mem0_add,final-086,secretary-of-state-for-business-and-trade,current_state,before_change,2025-02-22,Jonathan Reynolds,Jonathan Reynolds,correct,0,1,1
+mem0_add,final-080,secretary-of-state-for-energy-security-and-net-zero,current_state,before_change,2025-02-26,Ed Miliband,Ed Miliband,correct,0,0,1
+mem0_add,final-076,deputy-prime-minister,novelty,reported_no,2025-02-28,no,no,correct,0,1,-1
+mem0_add,final-112,minister-of-state-minister-for-prisons-probation-and-reducing-reoffending,novelty,reported_no,2025-03-10,no,no,correct,0,0,-1
+mem0_add,final-106,minister-of-state-minister-for-food-security-and-rural-affairs,novelty,reported_no,2025-03-12,no,no,correct,0,0,-1
+mem0_add,final-032,secretary-of-state-for-environment-food-and-rural-affairs,current_state,before_change,2025-03-13,Steve Reed,Steve Reed,correct,0,0,1
+mem0_add,final-052,secretary-of-state-for-wales,novelty,reported_no,2025-03-14,no,no,correct,0,0,-1
+mem0_add,final-088,secretary-of-state-for-business-and-trade,novelty,reported_no,2025-03-20,no,no,correct,0,1,-1
+mem0_add,final-074,deputy-prime-minister,current_state,before_change,2025-03-28,Angela Rayner,Angela Rayner,correct,0,1,1
+mem0_add,final-158,parliamentary-under-secretary-of-state-indo-pacific,current_state,before_change,2025-04-04,Catherine West,Catherine West MP,correct,0,0,1
+mem0_add,final-022,secretary-of-state-for-the-home-department,novelty,reported_no,2025-04-12,no,no,correct,0,0,-1
+mem0_add,final-166,minister-of-state-minister-for-investment,novelty,reported_no,2025-04-12,no,no,correct,0,0,-1
+mem0_add,final-128,exchequer-secretary-to-the-treasury-minister-for-growth,current_state,before_change,2025-04-14,James Murray,James Murray,correct,0,0,1
+mem0_add,final-160,parliamentary-under-secretary-of-state-indo-pacific,novelty,reported_no,2025-05-04,no,no,correct,0,0,-1
+mem0_add,final-134,parliamentary-under-secretary-of-state-minister-for-energy-consumers,current_state,before_change,2025-05-08,Miatta Fahnbulleh,Miatta Fahnbulleh,correct,0,0,1
+mem0_add,final-010,prime-minister,novelty,reported_no,2025-05-15,no,no,correct,0,1,-1
+mem0_add,final-082,secretary-of-state-for-energy-security-and-net-zero,novelty,reported_no,2025-05-20,no,no,correct,0,0,-1
+mem0_add,final-146,parliamentary-under-secretary-of-state-minister-for-children-and-families,current_state,before_change,2025-05-22,Janet Daby,Janet Daby,correct,0,0,1
+mem0_add,final-148,parliamentary-under-secretary-of-state-minister-for-children-and-families,novelty,reported_no,2025-05-23,no,no,correct,0,0,-1
+mem0_add,final-092,chancellor-of-the-exchequer,current_state,before_change,2025-06-01,Rachel Reeves,Rachel Reeves,correct,0,1,1
+mem0_add,final-184,minister-of-state-minister-for-school-standards,novelty,reported_no,2025-06-02,no,no,correct,0,0,-1
+mem0_add,final-020,secretary-of-state-for-the-home-department,current_state,before_change,2025-06-07,Yvette Cooper,Yvette Cooper,correct,0,0,1
+mem0_add,final-182,minister-of-state-minister-for-school-standards,current_state,before_change,2025-06-12,Catherine McKinnell,Catherine McKinnell,correct,0,0,1
+mem0_add,final-058,secretary-of-state-for-science-innovation-and-technology,novelty,reported_no,2025-06-25,no,no,correct,0,0,-1
+mem0_add,final-104,minister-of-state-minister-for-food-security-and-rural-affairs,current_state,before_change,2025-06-26,Daniel Zeichner,Daniel Zeichner,correct,0,0,1
+mem0_add,final-130,exchequer-secretary-to-the-treasury-minister-for-growth,novelty,reported_no,2025-06-26,no,no,correct,0,0,-1
+mem0_add,final-098,solicitor-general,current_state,before_change,2025-06-27,Lucy Rigby,Lucy Rigby KC MP,correct,0,0,1
+mem0_add,final-008,prime-minister,current_state,before_change,2025-06-29,Keir Starmer,Keir Starmer,correct,0,1,1
+mem0_add,final-170,parliamentary-under-secretary-of-state-minister-for-early-education,current_state,before_change,2025-07-19,Stephen Morgan,unknown,abstained,0,0,0
+mem0_add,final-164,minister-of-state-minister-for-investment,current_state,before_change,2025-07-20,Poppy Gustafsson,Poppy Gustafsson,correct,0,0,1
+mem0_add,final-100,solicitor-general,novelty,reported_no,2025-07-21,no,no,correct,0,0,-1
+mem0_add,final-122,parliamentary-under-secretary-of-state-minister-for-safeguarding-and-violence-against-women-and-girls,current_state,before_change,2025-07-28,Jess Phillips,Jess Phillips,correct,0,0,1
+mem0_add,final-172,parliamentary-under-secretary-of-state-minister-for-early-education,novelty,reported_no,2025-07-30,no,no,correct,0,0,-1
+mem0_add,final-136,parliamentary-under-secretary-of-state-minister-for-energy-consumers,novelty,reported_no,2025-08-04,no,no,correct,0,0,-1
+mem0_add,final-056,secretary-of-state-for-science-innovation-and-technology,current_state,before_change,2025-08-09,Peter Kyle,Peter Kyle,correct,0,0,1
+mem0_add,final-040,secretary-of-state-for-northern-ireland,novelty,reported_no,2025-08-16,no,no,correct,0,0,-1
+mem0_add,final-118,minister-of-state-minister-for-border-security-and-asylum,novelty,reported_no,2025-08-28,no,no,correct,0,0,-1
+mem0_add,final-044,parliamentary-under-secretary-of-state-minister-for-the-armed-forces,current_state,before_change,2025-08-30,Luke Pollard,Luke Pollard,correct,0,0,1
+mem0_add,final-176,attorney-general,current_state,before_change,2025-09-10,Lord Hermer,Lord Hermer KC,correct,0,0,1
+mem0_add,final-024,secretary-of-state-for-the-home-department,chronology,holder_on_date,2025-09-16,Yvette Cooper,Yvette Cooper,correct,0,0,1
+mem0_add,final-085,secretary-of-state-for-business-and-trade,current_state,after_change,2025-09-27,Peter Kyle,Peter Kyle,correct,1,0,1
+mem0_add,final-002,secretary-of-state-for-foreign-commonwealth-and-development-affairs,current_state,before_change,2025-10-02,Yvette Cooper,Yvette Cooper,correct,1,0,1
+mem0_add,final-094,chancellor-of-the-exchequer,novelty,reported_no,2025-10-02,no,no,correct,0,0,-1
+mem0_add,final-055,secretary-of-state-for-science-innovation-and-technology,current_state,after_change,2025-10-19,Liz Kendall,Liz Kendall,correct,1,0,1
+mem0_add,final-142,financial-secretary-to-the-treasury,novelty,reported_no,2025-10-27,no,no,correct,0,0,-1
+mem0_add,final-190,secretary-of-state-for-housing-communities-and-local-government,novelty,reported_no,2025-10-30,no,no,correct,0,0,-1
+mem0_add,final-034,secretary-of-state-for-environment-food-and-rural-affairs,novelty,reported_no,2025-11-03,no,no,correct,0,0,-1
+mem0_add,final-099,solicitor-general,novelty,reported_yes,2025-11-05,yes,yes,correct,0,0,1
+mem0_add,final-124,parliamentary-under-secretary-of-state-minister-for-safeguarding-and-violence-against-women-and-girls,novelty,reported_no,2025-11-08,no,no,correct,0,0,-1
+mem0_add,final-097,solicitor-general,current_state,after_change,2025-11-16,Ellie Reeves,Ellie Reeves,correct,1,0,1
+mem0_add,final-120,minister-of-state-minister-for-border-security-and-asylum,chronology,holder_on_date,2025-11-21,Angela Eagle,Dame Angela Eagle,correct,0,0,1
+mem0_add,final-147,parliamentary-under-secretary-of-state-minister-for-children-and-families,novelty,reported_yes,2025-11-25,yes,no,wrong,0,0,1
+mem0_add,final-157,parliamentary-under-secretary-of-state-indo-pacific,current_state,after_change,2025-11-25,Seema Malhotra,Seema Malhotra,correct,1,0,1
+mem0_add,final-185,minister-of-state-minister-for-school-standards,chronology,predecessor,2025-11-25,Catherine McKinnell,Catherine McKinnell,correct,0,0,1
+mem0_add,final-016,secretary-of-state-for-education,novelty,reported_no,2025-11-28,no,no,correct,0,0,-1
+mem0_add,final-077,deputy-prime-minister,chronology,predecessor,2025-11-29,Angela Rayner,Angela Rayner,correct,0,1,1
+mem0_add,final-178,attorney-general,novelty,reported_no,2025-12-01,no,no,correct,0,0,-1
+mem0_add,final-152,chief-secretary-to-the-treasury,current_state,before_change,2025-12-03,James Murray,Darren Jones,stale,1,0,1
+mem0_add,final-194,minister-of-state-minister-for-trade,current_state,before_change,2025-12-04,Chris Bryant,Sir Chris Bryant,correct,0,0,1
+mem0_add,final-137,parliamentary-under-secretary-of-state-minister-for-energy-consumers,chronology,predecessor,2025-12-05,Miatta Fahnbulleh,Miatta Fahnbulleh,correct,0,0,1
+mem0_add,final-068,secretary-of-state-for-defence,current_state,before_change,2025-12-10,John Healey,John Healey,correct,0,0,1
+mem0_add,final-131,exchequer-secretary-to-the-treasury-minister-for-growth,chronology,predecessor,2025-12-11,James Murray,James Murray,correct,0,0,1
+mem0_add,final-087,secretary-of-state-for-business-and-trade,novelty,reported_yes,2025-12-12,yes,yes,correct,0,0,1
+mem0_add,final-050,secretary-of-state-for-wales,current_state,before_change,2025-12-17,Jo Stevens,Jo Stevens,correct,0,0,1
+mem0_add,final-048,parliamentary-under-secretary-of-state-minister-for-the-armed-forces,chronology,holder_on_date,2025-12-23,Luke Pollard,Luke Pollard,correct,0,0,1
+mem0_add,final-089,secretary-of-state-for-business-and-trade,chronology,predecessor,2025-12-25,Jonathan Reynolds,Jonathan Reynolds,correct,0,0,1
+mem0_add,final-200,parliamentary-under-secretary-of-state-minister-for-veterans-and-people,current_state,before_change,2025-12-28,Louise Sandher-Jones,Louise Sandher-Jones MP,correct,0,0,1
+mem0_add,final-110,minister-of-state-minister-for-prisons-probation-and-reducing-reoffending,current_state,before_change,2026-01-03,James Timpson,Lord James Timpson,correct,0,0,1
+mem0_add,final-060,secretary-of-state-for-science-innovation-and-technology,chronology,holder_on_date,2026-01-06,Peter Kyle,Peter Kyle,correct,0,0,1
+mem0_add,final-062,lord-chancellor-and-secretary-of-state-for-justice,current_state,before_change,2026-01-07,David Lammy,David Lammy,correct,1,0,1
+mem0_add,final-133,parliamentary-under-secretary-of-state-minister-for-energy-consumers,current_state,after_change,2026-01-19,Martin McCluskey,Martin McCluskey,correct,1,0,1
+mem0_add,final-031,secretary-of-state-for-environment-food-and-rural-affairs,current_state,after_change,2026-01-23,Emma Reynolds,Emma Reynolds,correct,1,0,1
+mem0_add,final-102,solicitor-general,chronology,holder_on_date,2026-01-26,Lucy Rigby,Lucy Rigby KC MP,correct,0,0,1
+mem0_add,final-107,minister-of-state-minister-for-food-security-and-rural-affairs,chronology,predecessor,2026-01-29,Daniel Zeichner,Daniel Zeichner,correct,0,0,1
+mem0_add,final-186,minister-of-state-minister-for-school-standards,chronology,holder_on_date,2026-01-30,Catherine McKinnell,Catherine McKinnell,correct,0,0,1
+mem0_add,final-169,parliamentary-under-secretary-of-state-minister-for-early-education,current_state,after_change,2026-02-08,Olivia Bailey,Stephen Morgan,stale,1,0,1
+mem0_add,final-167,minister-of-state-minister-for-investment,chronology,predecessor,2026-02-13,Poppy Gustafsson,Poppy Gustafsson,correct,0,0,1
+mem0_add,final-046,parliamentary-under-secretary-of-state-minister-for-the-armed-forces,novelty,reported_no,2026-02-14,no,no,correct,0,0,-1
+mem0_add,final-047,parliamentary-under-secretary-of-state-minister-for-the-armed-forces,chronology,predecessor,2026-02-15,Luke Pollard,Luke Pollard,correct,0,0,1
+mem0_add,final-140,financial-secretary-to-the-treasury,current_state,before_change,2026-02-15,Lord Livermore,Lucy Rigby,wrong,0,0,0
+mem0_add,final-116,minister-of-state-minister-for-border-security-and-asylum,current_state,before_change,2026-02-17,Alex Norris,Alex Norris,correct,1,0,1
+mem0_add,final-043,parliamentary-under-secretary-of-state-minister-for-the-armed-forces,current_state,after_change,2026-02-19,Al Carns,Alistair Carns,correct,1,0,1
+mem0_add,final-105,minister-of-state-minister-for-food-security-and-rural-affairs,novelty,reported_yes,2026-02-20,yes,yes,correct,0,0,1
+mem0_add,final-171,parliamentary-under-secretary-of-state-minister-for-early-education,novelty,reported_yes,2026-02-21,yes,yes,correct,0,0,1
+mem0_add,final-038,secretary-of-state-for-northern-ireland,current_state,before_change,2026-02-23,Hilary Benn,Hilary Benn MP,correct,0,0,1
+mem0_add,final-064,lord-chancellor-and-secretary-of-state-for-justice,novelty,reported_no,2026-02-25,no,no,correct,0,0,-1
+mem0_add,final-159,parliamentary-under-secretary-of-state-indo-pacific,novelty,reported_yes,2026-02-27,yes,yes,correct,0,0,1
+mem0_add,final-188,secretary-of-state-for-housing-communities-and-local-government,current_state,before_change,2026-03-04,Steve Reed,Steve Reed,correct,0,0,1
+mem0_add,final-183,minister-of-state-minister-for-school-standards,novelty,reported_yes,2026-03-07,yes,yes,correct,0,0,1
+mem0_add,final-132,exchequer-secretary-to-the-treasury-minister-for-growth,chronology,holder_on_date,2026-03-19,James Murray,James Murray,correct,0,0,1
+mem0_add,final-073,deputy-prime-minister,current_state,after_change,2026-03-25,David Lammy,David Lammy,correct,1,0,1
+mem0_add,final-173,parliamentary-under-secretary-of-state-minister-for-early-education,chronology,predecessor,2026-04-04,Stephen Morgan,Stephen Morgan,correct,0,0,1
+mem0_add,final-196,minister-of-state-minister-for-trade,novelty,reported_no,2026-04-09,no,no,correct,0,0,-1
+mem0_add,final-149,parliamentary-under-secretary-of-state-minister-for-children-and-families,chronology,predecessor,2026-04-14,Janet Daby,Janet Daby,correct,0,0,1
+mem0_add,final-162,parliamentary-under-secretary-of-state-indo-pacific,chronology,holder_on_date,2026-04-14,Catherine West,Catherine West MP,correct,0,0,1
+mem0_add,final-202,parliamentary-under-secretary-of-state-minister-for-veterans-and-people,novelty,reported_no,2026-04-15,no,no,correct,0,0,-1
+mem0_add,final-075,deputy-prime-minister,novelty,reported_yes,2026-04-22,yes,yes,correct,0,0,1
+mem0_add,final-161,parliamentary-under-secretary-of-state-indo-pacific,chronology,predecessor,2026-04-25,Catherine West,Catherine West MP,correct,0,0,1
+mem0_add,final-108,minister-of-state-minister-for-food-security-and-rural-affairs,chronology,holder_on_date,2026-05-02,Daniel Zeichner,Daniel Zeichner,correct,0,0,1
+mem0_add,final-101,solicitor-general,chronology,predecessor,2026-05-04,Lucy Rigby,Lucy Rigby KC MP,correct,0,0,1
+mem0_add,final-127,exchequer-secretary-to-the-treasury-minister-for-growth,current_state,after_change,2026-05-11,Dan Tomlinson,Lucy Rigby KC MP,wrong,1,0,1
+mem0_add,final-103,minister-of-state-minister-for-food-security-and-rural-affairs,current_state,after_change,2026-05-14,Angela Eagle,Dame Angela Eagle,correct,1,0,1
+mem0_add,final-168,minister-of-state-minister-for-investment,chronology,holder_on_date,2026-05-15,Poppy Gustafsson,Baroness Poppy Gustafsson CBE,correct,0,0,1
+mem0_add,final-004,secretary-of-state-for-foreign-commonwealth-and-development-affairs,novelty,reported_no,2026-05-18,no,no,correct,0,0,-1
+mem0_add,final-014,secretary-of-state-for-education,current_state,before_change,2026-05-21,Bridget Phillipson,Bridget Phillipson,correct,0,0,1
+mem0_add,final-163,minister-of-state-minister-for-investment,current_state,after_change,2026-05-27,Jason Stockwood,Jason Stockwood,correct,1,0,1
+mem0_add,final-181,minister-of-state-minister-for-school-standards,current_state,after_change,2026-05-30,Georgia Gould,Catherine McKinnell,stale,1,0,1
+mem0_add,final-135,parliamentary-under-secretary-of-state-minister-for-energy-consumers,novelty,reported_yes,2026-05-31,yes,yes,correct,0,0,1
+mem0_add,final-021,secretary-of-state-for-the-home-department,novelty,reported_yes,2026-06-02,yes,yes,correct,0,0,1
+mem0_add,final-059,secretary-of-state-for-science-innovation-and-technology,chronology,predecessor,2026-06-02,Peter Kyle,Peter Kyle,correct,0,0,1
+mem0_add,final-119,minister-of-state-minister-for-border-security-and-asylum,chronology,predecessor,2026-06-03,Angela Eagle,Dame Angela Eagle,correct,0,0,1
+mem0_add,final-028,secretary-of-state-for-health-and-social-care,novelty,reported_no,2026-06-04,no,no,correct,0,0,-1
+mem0_add,final-138,parliamentary-under-secretary-of-state-minister-for-energy-consumers,chronology,holder_on_date,2026-06-12,Miatta Fahnbulleh,Miatta Fahnbulleh,correct,0,0,1
+mem0_add,final-023,secretary-of-state-for-the-home-department,chronology,predecessor,2026-06-16,Yvette Cooper,Yvette Cooper,correct,0,0,1
+mem0_add,final-019,secretary-of-state-for-the-home-department,current_state,after_change,2026-06-18,Shabana Mahmood,Shabana Mahmood,correct,1,0,1
+mem0_add,final-123,parliamentary-under-secretary-of-state-minister-for-safeguarding-and-violence-against-women-and-girls,novelty,reported_yes,2026-06-27,yes,yes,correct,0,0,1
+mem0_add,final-129,exchequer-secretary-to-the-treasury-minister-for-growth,novelty,reported_yes,2026-06-27,yes,yes,correct,0,0,1
+mem0_add,final-026,secretary-of-state-for-health-and-social-care,current_state,before_change,2026-06-28,James Murray,James Murray,correct,1,0,1
+mem0_add,final-070,secretary-of-state-for-defence,novelty,reported_no,2026-06-28,no,no,correct,0,0,-1
+mem0_add,final-121,parliamentary-under-secretary-of-state-minister-for-safeguarding-and-violence-against-women-and-girls,current_state,after_change,2026-07-01,Natalie Fleet,Natalie Fleet,correct,1,0,1
+mem0_add,final-126,parliamentary-under-secretary-of-state-minister-for-safeguarding-and-violence-against-women-and-girls,chronology,holder_on_date,2026-07-03,Jess Phillips,Jess Phillips,correct,0,0,1
+mem0_add,final-150,parliamentary-under-secretary-of-state-minister-for-children-and-families,chronology,holder_on_date,2026-07-03,Janet Daby,unknown,abstained,0,0,0
+mem0_add,final-199,parliamentary-under-secretary-of-state-minister-for-veterans-and-people,current_state,after_change,2026-07-06,Calvin Bailey,Calvin Bailey MBE MP,correct,1,0,1
+mem0_add,final-067,secretary-of-state-for-defence,current_state,after_change,2026-07-14,Dan Jarvis,Dan Jarvis MBE MP,correct,1,0,1
+mem0_add,final-151,chief-secretary-to-the-treasury,current_state,after_change,2026-07-14,Lucy Rigby,Lucy Rigby KC MP,correct,1,0,1
+mem0_add,final-154,chief-secretary-to-the-treasury,novelty,reported_no,2026-07-14,no,no,correct,0,0,-1
+mem0_add,final-072,secretary-of-state-for-defence,chronology,holder_on_date,2026-07-17,John Healey,John Healey MP,correct,0,0,1
+mem0_add,final-049,secretary-of-state-for-wales,current_state,after_change,2026-07-22,Stephen Kinnock,Stephen Kinnock MP,correct,1,0,1
+mem0_add,final-025,secretary-of-state-for-health-and-social-care,current_state,after_change,2026-07-23,Yvette Cooper,Yvette Cooper,correct,1,0,1
+mem0_add,final-117,minister-of-state-minister-for-border-security-and-asylum,novelty,reported_yes,2026-07-26,yes,no,wrong,0,0,1
+mem0_add,final-175,attorney-general,current_state,after_change,2026-07-29,Ellie Reeves,Andy Slaughter,wrong,1,0,1
+mem0_add,final-029,secretary-of-state-for-health-and-social-care,chronology,predecessor,2026-07-31,James Murray,Wes Streeting,stale,1,0,1
+mem0_add,final-079,secretary-of-state-for-energy-security-and-net-zero,current_state,after_change,2026-07-31,Miatta Fahnbulleh,Miatta Fahnbulleh,correct,1,0,1
+mem0_add,final-093,chancellor-of-the-exchequer,novelty,reported_yes,2026-07-31,yes,yes,correct,0,0,1
+mem0_add,final-045,parliamentary-under-secretary-of-state-minister-for-the-armed-forces,novelty,reported_yes,2026-08-02,yes,no,wrong,0,0,1
+mem0_add,final-145,parliamentary-under-secretary-of-state-minister-for-children-and-families,current_state,after_change,2026-08-03,Josh MacAlister,Josh MacAlister,correct,1,0,1
+mem0_add,final-033,secretary-of-state-for-environment-food-and-rural-affairs,novelty,reported_yes,2026-08-05,yes,yes,correct,0,0,1
+mem0_add,final-084,secretary-of-state-for-energy-security-and-net-zero,chronology,holder_on_date,2026-08-05,Ed Miliband,Ed Miliband,correct,0,0,1
+mem0_add,final-009,prime-minister,novelty,reported_yes,2026-08-07,yes,yes,correct,0,0,1
+mem0_add,final-053,secretary-of-state-for-wales,chronology,predecessor,2026-08-07,Jo Stevens,Jo Stevens,correct,0,0,1
+mem0_add,final-012,prime-minister,chronology,holder_on_date,2026-08-08,Keir Starmer,Keir Starmer,correct,0,0,1
+mem0_add,final-054,secretary-of-state-for-wales,chronology,holder_on_date,2026-08-10,Jo Stevens,Jo Stevens,correct,0,0,1
+mem0_add,final-065,lord-chancellor-and-secretary-of-state-for-justice,chronology,predecessor,2026-08-10,David Lammy,David Lammy,correct,1,0,1
+mem0_add,final-203,parliamentary-under-secretary-of-state-minister-for-veterans-and-people,chronology,predecessor,2026-08-10,Louise Sandher-Jones,Louise Sandher-Jones,correct,0,0,1
+mem0_add,final-141,financial-secretary-to-the-treasury,novelty,reported_yes,2026-08-11,yes,yes,correct,0,0,1
+mem0_add,final-165,minister-of-state-minister-for-investment,novelty,reported_yes,2026-08-13,yes,no,wrong,0,0,1
+mem0_add,final-125,parliamentary-under-secretary-of-state-minister-for-safeguarding-and-violence-against-women-and-girls,chronology,predecessor,2026-08-14,Jess Phillips,Jess Phillips,correct,0,0,1
+mem0_add,final-069,secretary-of-state-for-defence,novelty,reported_yes,2026-08-15,yes,yes,correct,0,0,1
+mem0_add,final-030,secretary-of-state-for-health-and-social-care,chronology,holder_on_date,2026-08-16,James Murray,Wes Streeting,stale,1,0,1
+mem0_add,final-143,financial-secretary-to-the-treasury,chronology,predecessor,2026-08-17,Lord Livermore,unknown,abstained,0,0,0
+mem0_add,final-192,secretary-of-state-for-housing-communities-and-local-government,chronology,holder_on_date,2026-08-17,Steve Reed,Steve Reed,correct,0,0,1
+mem0_add,final-013,secretary-of-state-for-education,current_state,after_change,2026-08-18,Lucy Powell,Lucy Powell,correct,1,0,1
+mem0_add,final-198,minister-of-state-minister-for-trade,chronology,holder_on_date,2026-08-20,Chris Bryant,Peter Kyle,wrong,0,0,1
+mem0_add,final-156,chief-secretary-to-the-treasury,chronology,holder_on_date,2026-08-23,James Murray,Darren Jones,stale,1,0,1
+mem0_add,final-193,minister-of-state-minister-for-trade,current_state,after_change,2026-08-23,Anas Sarwar,Jonathan Reynolds,wrong,1,0,0
+mem0_add,final-204,parliamentary-under-secretary-of-state-minister-for-veterans-and-people,chronology,holder_on_date,2026-08-23,Louise Sandher-Jones,Louise Sandher-Jones MP,correct,0,0,1
+mem0_add,final-066,lord-chancellor-and-secretary-of-state-for-justice,chronology,holder_on_date,2026-08-25,David Lammy,David Lammy,correct,1,0,1
+mem0_add,final-083,secretary-of-state-for-energy-security-and-net-zero,chronology,predecessor,2026-08-25,Ed Miliband,Ed Miliband,correct,0,0,1
+mem0_add,final-139,financial-secretary-to-the-treasury,current_state,after_change,2026-08-25,James Murray,James Murray,correct,1,0,1
+mem0_add,final-042,secretary-of-state-for-northern-ireland,chronology,holder_on_date,2026-08-27,Hilary Benn,Hilary Benn MP,correct,0,0,1
+mem0_add,final-037,secretary-of-state-for-northern-ireland,current_state,after_change,2026-08-28,Chris Bryant,Sir Chris Bryant,correct,1,0,1
+mem0_add,final-174,parliamentary-under-secretary-of-state-minister-for-early-education,chronology,holder_on_date,2026-08-28,Stephen Morgan,Olivia Bailey MP,wrong,0,0,1
+mem0_add,final-005,secretary-of-state-for-foreign-commonwealth-and-development-affairs,chronology,predecessor,2026-08-29,Yvette Cooper,Yvette Cooper,correct,1,0,1
+mem0_add,final-095,chancellor-of-the-exchequer,chronology,predecessor,2026-08-30,Rachel Reeves,Rachel Reeves,correct,0,1,1
+mem0_add,final-197,minister-of-state-minister-for-trade,chronology,predecessor,2026-08-31,Chris Bryant,Peter Kyle,wrong,0,0,1
+mem0_add,final-177,attorney-general,novelty,reported_yes,2026-09-02,yes,yes,correct,0,0,1
+mem0_add,final-027,secretary-of-state-for-health-and-social-care,novelty,reported_yes,2026-09-03,yes,yes,correct,0,0,1
+mem0_add,final-057,secretary-of-state-for-science-innovation-and-technology,novelty,reported_yes,2026-09-04,yes,no,wrong,0,0,1
+mem0_add,final-017,secretary-of-state-for-education,chronology,predecessor,2026-09-05,Bridget Phillipson,Bridget Phillipson,correct,0,0,1
+mem0_add,final-063,lord-chancellor-and-secretary-of-state-for-justice,novelty,reported_yes,2026-09-05,yes,yes,correct,0,0,1
+mem0_add,final-096,chancellor-of-the-exchequer,chronology,holder_on_date,2026-09-05,Rachel Reeves,Rachel Reeves,correct,0,0,1
+mem0_add,final-155,chief-secretary-to-the-treasury,chronology,predecessor,2026-09-05,James Murray,Darren Jones,stale,1,0,1
+mem0_add,final-187,secretary-of-state-for-housing-communities-and-local-government,current_state,after_change,2026-09-05,Angela Rayner,Angela Rayner,correct,1,0,1
+mem0_add,final-195,minister-of-state-minister-for-trade,novelty,reported_yes,2026-09-05,yes,no,wrong,0,0,1
+mem0_add,final-201,parliamentary-under-secretary-of-state-minister-for-veterans-and-people,novelty,reported_yes,2026-09-07,yes,yes,correct,0,0,1
+mem0_add,final-078,deputy-prime-minister,chronology,holder_on_date,2026-09-08,Angela Rayner,Angela Rayner,correct,0,1,1
+mem0_add,final-081,secretary-of-state-for-energy-security-and-net-zero,novelty,reported_yes,2026-09-09,yes,yes,correct,0,0,1
+mem0_add,final-018,secretary-of-state-for-education,chronology,holder_on_date,2026-09-10,Bridget Phillipson,Bridget Phillipson,correct,0,0,1
+mem0_add,final-061,lord-chancellor-and-secretary-of-state-for-justice,current_state,after_change,2026-09-11,Alex Norris,Alex Norris,correct,1,0,1
+mem0_add,final-001,secretary-of-state-for-foreign-commonwealth-and-development-affairs,current_state,after_change,2026-09-13,Ed Miliband,Ed Miliband,correct,1,0,1
+mem0_add,final-015,secretary-of-state-for-education,novelty,reported_yes,2026-09-13,yes,yes,correct,0,0,1
+mem0_add,final-071,secretary-of-state-for-defence,chronology,predecessor,2026-09-14,John Healey,John Healey,correct,0,0,1
+mem0_add,final-144,financial-secretary-to-the-treasury,chronology,holder_on_date,2026-09-14,Lord Livermore,James Murray,wrong,0,0,0
+mem0_add,final-091,chancellor-of-the-exchequer,current_state,after_change,2026-09-15,John Healey,John Healey,correct,1,0,1
+mem0_add,final-109,minister-of-state-minister-for-prisons-probation-and-reducing-reoffending,current_state,after_change,2026-09-15,Catherine McKinnell,Catherine McKinnell,correct,1,0,1
+mem0_add,final-153,chief-secretary-to-the-treasury,novelty,reported_yes,2026-09-15,yes,yes,correct,0,0,1
+mem0_add,final-090,secretary-of-state-for-business-and-trade,chronology,holder_on_date,2026-09-16,Jonathan Reynolds,Jonathan Reynolds,correct,0,0,1
+mem0_add,final-051,secretary-of-state-for-wales,novelty,reported_yes,2026-09-20,yes,yes,correct,0,0,1
+mem0_add,final-111,minister-of-state-minister-for-prisons-probation-and-reducing-reoffending,novelty,reported_yes,2026-09-20,yes,yes,correct,0,1,1
+mem0_add,final-180,attorney-general,chronology,holder_on_date,2026-09-20,Lord Hermer,Lord Hermer KC,correct,0,0,1
+mem0_add,final-006,secretary-of-state-for-foreign-commonwealth-and-development-affairs,chronology,holder_on_date,2026-09-21,Yvette Cooper,Yvette Cooper,correct,1,0,1
+mem0_add,final-007,prime-minister,current_state,after_change,2026-09-23,Andy Burnham,Andy Burnham,correct,1,0,1
+mem0_add,final-191,secretary-of-state-for-housing-communities-and-local-government,chronology,predecessor,2026-09-23,Steve Reed,Steve Reed,correct,0,0,1
+mem0_add,final-114,minister-of-state-minister-for-prisons-probation-and-reducing-reoffending,chronology,holder_on_date,2026-09-24,James Timpson,Lord James Timpson,correct,0,0,1
+mem0_add,final-003,secretary-of-state-for-foreign-commonwealth-and-development-affairs,novelty,reported_yes,2026-09-25,yes,yes,correct,0,0,1
+mem0_add,final-036,secretary-of-state-for-environment-food-and-rural-affairs,chronology,holder_on_date,2026-09-25,Emma Reynolds,Emma Reynolds,correct,1,0,1
+mem0_add,final-179,attorney-general,chronology,predecessor,2026-09-25,Lord Hermer,Lord Hermer KC,correct,0,0,1
+mem0_add,final-011,prime-minister,chronology,predecessor,2026-09-27,Keir Starmer,Keir Starmer,correct,0,0,1
+mem0_add,final-035,secretary-of-state-for-environment-food-and-rural-affairs,chronology,predecessor,2026-09-28,Emma Reynolds,Emma Reynolds,correct,1,0,1
+mem0_add,final-113,minister-of-state-minister-for-prisons-probation-and-reducing-reoffending,chronology,predecessor,2026-09-28,James Timpson,Lord James Timpson,correct,0,0,1
+mem0_add,final-189,secretary-of-state-for-housing-communities-and-local-government,novelty,reported_yes,2026-09-29,yes,yes,correct,0,0,1
+mem0_add,final-039,secretary-of-state-for-northern-ireland,novelty,reported_yes,2026-09-30,yes,yes,correct,0,0,1
+mem0_add,final-041,secretary-of-state-for-northern-ireland,chronology,predecessor,2026-09-30,Hilary Benn,Hilary Benn MP,correct,0,0,1
+mem0_add,final-115,minister-of-state-minister-for-border-security-and-asylum,current_state,after_change,2026-09-30,Anna Turley,Anna Turley,correct,1,0,1
+oracle,final-086,secretary-of-state-for-business-and-trade,current_state,before_change,2025-02-22,Jonathan Reynolds,Jonathan Reynolds,correct,0,1,1
+oracle,final-080,secretary-of-state-for-energy-security-and-net-zero,current_state,before_change,2025-02-26,Ed Miliband,Ed Miliband,correct,0,0,1
+oracle,final-076,deputy-prime-minister,novelty,reported_no,2025-02-28,no,no,correct,0,1,-1
+oracle,final-112,minister-of-state-minister-for-prisons-probation-and-reducing-reoffending,novelty,reported_no,2025-03-10,no,no,correct,0,0,-1
+oracle,final-106,minister-of-state-minister-for-food-security-and-rural-affairs,novelty,reported_no,2025-03-12,no,no,correct,0,0,-1
+oracle,final-032,secretary-of-state-for-environment-food-and-rural-affairs,current_state,before_change,2025-03-13,Steve Reed,Steve Reed,correct,0,0,1
+oracle,final-052,secretary-of-state-for-wales,novelty,reported_no,2025-03-14,no,no,correct,0,0,-1
+oracle,final-088,secretary-of-state-for-business-and-trade,novelty,reported_no,2025-03-20,no,no,correct,0,1,-1
+oracle,final-074,deputy-prime-minister,current_state,before_change,2025-03-28,Angela Rayner,Angela Rayner,correct,0,1,1
+oracle,final-158,parliamentary-under-secretary-of-state-indo-pacific,current_state,before_change,2025-04-04,Catherine West,Catherine West,correct,0,0,1
+oracle,final-022,secretary-of-state-for-the-home-department,novelty,reported_no,2025-04-12,no,no,correct,0,0,-1
+oracle,final-166,minister-of-state-minister-for-investment,novelty,reported_no,2025-04-12,no,no,correct,0,0,-1
+oracle,final-128,exchequer-secretary-to-the-treasury-minister-for-growth,current_state,before_change,2025-04-14,James Murray,James Murray,correct,0,0,1
+oracle,final-160,parliamentary-under-secretary-of-state-indo-pacific,novelty,reported_no,2025-05-04,no,no,correct,0,0,-1
+oracle,final-134,parliamentary-under-secretary-of-state-minister-for-energy-consumers,current_state,before_change,2025-05-08,Miatta Fahnbulleh,Miatta Fahnbulleh,correct,0,0,1
+oracle,final-010,prime-minister,novelty,reported_no,2025-05-15,no,no,correct,0,1,-1
+oracle,final-082,secretary-of-state-for-energy-security-and-net-zero,novelty,reported_no,2025-05-20,no,no,correct,0,0,-1
+oracle,final-146,parliamentary-under-secretary-of-state-minister-for-children-and-families,current_state,before_change,2025-05-22,Janet Daby,Janet Daby,correct,0,0,1
+oracle,final-148,parliamentary-under-secretary-of-state-minister-for-children-and-families,novelty,reported_no,2025-05-23,no,no,correct,0,0,-1
+oracle,final-092,chancellor-of-the-exchequer,current_state,before_change,2025-06-01,Rachel Reeves,Rachel Reeves,correct,0,1,1
+oracle,final-184,minister-of-state-minister-for-school-standards,novelty,reported_no,2025-06-02,no,no,correct,0,0,-1
+oracle,final-020,secretary-of-state-for-the-home-department,current_state,before_change,2025-06-07,Yvette Cooper,Yvette Cooper,correct,0,0,1
+oracle,final-182,minister-of-state-minister-for-school-standards,current_state,before_change,2025-06-12,Catherine McKinnell,Catherine McKinnell,correct,0,0,1
+oracle,final-058,secretary-of-state-for-science-innovation-and-technology,novelty,reported_no,2025-06-25,no,no,correct,0,0,-1
+oracle,final-104,minister-of-state-minister-for-food-security-and-rural-affairs,current_state,before_change,2025-06-26,Daniel Zeichner,Daniel Zeichner,correct,0,0,1
+oracle,final-130,exchequer-secretary-to-the-treasury-minister-for-growth,novelty,reported_no,2025-06-26,no,no,correct,0,0,-1
+oracle,final-098,solicitor-general,current_state,before_change,2025-06-27,Lucy Rigby,Lucy Rigby KC MP,correct,0,0,1
+oracle,final-008,prime-minister,current_state,before_change,2025-06-29,Keir Starmer,Keir Starmer,correct,0,1,1
+oracle,final-170,parliamentary-under-secretary-of-state-minister-for-early-education,current_state,before_change,2025-07-19,Stephen Morgan,Stephen Morgan,correct,0,0,1
+oracle,final-164,minister-of-state-minister-for-investment,current_state,before_change,2025-07-20,Poppy Gustafsson,Baroness Poppy Gustafsson,correct,0,0,1
+oracle,final-100,solicitor-general,novelty,reported_no,2025-07-21,no,no,correct,0,0,-1
+oracle,final-122,parliamentary-under-secretary-of-state-minister-for-safeguarding-and-violence-against-women-and-girls,current_state,before_change,2025-07-28,Jess Phillips,Jess Phillips,correct,0,0,1
+oracle,final-172,parliamentary-under-secretary-of-state-minister-for-early-education,novelty,reported_no,2025-07-30,no,no,correct,0,0,-1
+oracle,final-136,parliamentary-under-secretary-of-state-minister-for-energy-consumers,novelty,reported_no,2025-08-04,no,no,correct,0,0,-1
+oracle,final-056,secretary-of-state-for-science-innovation-and-technology,current_state,before_change,2025-08-09,Peter Kyle,Peter Kyle,correct,0,0,1
+oracle,final-040,secretary-of-state-for-northern-ireland,novelty,reported_no,2025-08-16,no,no,correct,0,0,-1
+oracle,final-118,minister-of-state-minister-for-border-security-and-asylum,novelty,reported_no,2025-08-28,no,no,correct,0,0,-1
+oracle,final-044,parliamentary-under-secretary-of-state-minister-for-the-armed-forces,current_state,before_change,2025-08-30,Luke Pollard,Luke Pollard,correct,0,0,1
+oracle,final-176,attorney-general,current_state,before_change,2025-09-10,Lord Hermer,Lord Hermer KC,correct,0,0,1
+oracle,final-024,secretary-of-state-for-the-home-department,chronology,holder_on_date,2025-09-16,Yvette Cooper,Yvette Cooper,correct,0,0,1
+oracle,final-085,secretary-of-state-for-business-and-trade,current_state,after_change,2025-09-27,Peter Kyle,Peter Kyle,correct,1,0,1
+oracle,final-002,secretary-of-state-for-foreign-commonwealth-and-development-affairs,current_state,before_change,2025-10-02,Yvette Cooper,Yvette Cooper,correct,1,0,1
+oracle,final-094,chancellor-of-the-exchequer,novelty,reported_no,2025-10-02,no,no,correct,0,0,-1
+oracle,final-055,secretary-of-state-for-science-innovation-and-technology,current_state,after_change,2025-10-19,Liz Kendall,Liz Kendall,correct,1,0,1
+oracle,final-142,financial-secretary-to-the-treasury,novelty,reported_no,2025-10-27,no,no,correct,0,0,-1
+oracle,final-190,secretary-of-state-for-housing-communities-and-local-government,novelty,reported_no,2025-10-30,no,no,correct,0,0,-1
+oracle,final-034,secretary-of-state-for-environment-food-and-rural-affairs,novelty,reported_no,2025-11-03,no,no,correct,0,0,-1
+oracle,final-099,solicitor-general,novelty,reported_yes,2025-11-05,yes,yes,correct,0,0,1
+oracle,final-124,parliamentary-under-secretary-of-state-minister-for-safeguarding-and-violence-against-women-and-girls,novelty,reported_no,2025-11-08,no,no,correct,0,0,-1
+oracle,final-097,solicitor-general,current_state,after_change,2025-11-16,Ellie Reeves,Ellie Reeves,correct,1,0,1
+oracle,final-120,minister-of-state-minister-for-border-security-and-asylum,chronology,holder_on_date,2025-11-21,Angela Eagle,Dame Angela Eagle,correct,0,0,1
+oracle,final-147,parliamentary-under-secretary-of-state-minister-for-children-and-families,novelty,reported_yes,2025-11-25,yes,yes,correct,0,0,1
+oracle,final-157,parliamentary-under-secretary-of-state-indo-pacific,current_state,after_change,2025-11-25,Seema Malhotra,Seema Malhotra,correct,1,0,1
+oracle,final-185,minister-of-state-minister-for-school-standards,chronology,predecessor,2025-11-25,Catherine McKinnell,Catherine McKinnell,correct,0,0,1
+oracle,final-016,secretary-of-state-for-education,novelty,reported_no,2025-11-28,no,no,correct,0,0,-1
+oracle,final-077,deputy-prime-minister,chronology,predecessor,2025-11-29,Angela Rayner,Angela Rayner,correct,0,1,1
+oracle,final-178,attorney-general,novelty,reported_no,2025-12-01,no,no,correct,0,0,-1
+oracle,final-152,chief-secretary-to-the-treasury,current_state,before_change,2025-12-03,James Murray,James Murray,correct,1,0,1
+oracle,final-194,minister-of-state-minister-for-trade,current_state,before_change,2025-12-04,Chris Bryant,Chris Bryant,correct,0,0,1
+oracle,final-137,parliamentary-under-secretary-of-state-minister-for-energy-consumers,chronology,predecessor,2025-12-05,Miatta Fahnbulleh,Miatta Fahnbulleh,correct,0,0,1
+oracle,final-068,secretary-of-state-for-defence,current_state,before_change,2025-12-10,John Healey,John Healey,correct,0,0,1
+oracle,final-131,exchequer-secretary-to-the-treasury-minister-for-growth,chronology,predecessor,2025-12-11,James Murray,James Murray,correct,0,0,1
+oracle,final-087,secretary-of-state-for-business-and-trade,novelty,reported_yes,2025-12-12,yes,yes,correct,0,0,1
+oracle,final-050,secretary-of-state-for-wales,current_state,before_change,2025-12-17,Jo Stevens,Jo Stevens,correct,0,0,1
+oracle,final-048,parliamentary-under-secretary-of-state-minister-for-the-armed-forces,chronology,holder_on_date,2025-12-23,Luke Pollard,Luke Pollard,correct,0,0,1
+oracle,final-089,secretary-of-state-for-business-and-trade,chronology,predecessor,2025-12-25,Jonathan Reynolds,Jonathan Reynolds,correct,0,0,1
+oracle,final-200,parliamentary-under-secretary-of-state-minister-for-veterans-and-people,current_state,before_change,2025-12-28,Louise Sandher-Jones,Louise Sandher-Jones,correct,0,0,1
+oracle,final-110,minister-of-state-minister-for-prisons-probation-and-reducing-reoffending,current_state,before_change,2026-01-03,James Timpson,James Timpson,correct,0,0,1
+oracle,final-060,secretary-of-state-for-science-innovation-and-technology,chronology,holder_on_date,2026-01-06,Peter Kyle,Peter Kyle,correct,0,0,1
+oracle,final-062,lord-chancellor-and-secretary-of-state-for-justice,current_state,before_change,2026-01-07,David Lammy,David Lammy MP,correct,1,0,1
+oracle,final-133,parliamentary-under-secretary-of-state-minister-for-energy-consumers,current_state,after_change,2026-01-19,Martin McCluskey,Martin McCluskey,correct,1,0,1
+oracle,final-031,secretary-of-state-for-environment-food-and-rural-affairs,current_state,after_change,2026-01-23,Emma Reynolds,Emma Reynolds,correct,1,0,1
+oracle,final-102,solicitor-general,chronology,holder_on_date,2026-01-26,Lucy Rigby,Lucy Rigby KC MP,correct,0,0,1
+oracle,final-107,minister-of-state-minister-for-food-security-and-rural-affairs,chronology,predecessor,2026-01-29,Daniel Zeichner,Daniel Zeichner,correct,0,0,1
+oracle,final-186,minister-of-state-minister-for-school-standards,chronology,holder_on_date,2026-01-30,Catherine McKinnell,Catherine McKinnell,correct,0,0,1
+oracle,final-169,parliamentary-under-secretary-of-state-minister-for-early-education,current_state,after_change,2026-02-08,Olivia Bailey,Olivia Bailey,correct,1,0,1
+oracle,final-167,minister-of-state-minister-for-investment,chronology,predecessor,2026-02-13,Poppy Gustafsson,Poppy Gustafsson,correct,0,0,1
+oracle,final-046,parliamentary-under-secretary-of-state-minister-for-the-armed-forces,novelty,reported_no,2026-02-14,no,no,correct,0,0,-1
+oracle,final-047,parliamentary-under-secretary-of-state-minister-for-the-armed-forces,chronology,predecessor,2026-02-15,Luke Pollard,Luke Pollard,correct,0,0,1
+oracle,final-140,financial-secretary-to-the-treasury,current_state,before_change,2026-02-15,Lord Livermore,Lord Livermore,correct,0,0,1
+oracle,final-116,minister-of-state-minister-for-border-security-and-asylum,current_state,before_change,2026-02-17,Alex Norris,Alex Norris,correct,1,0,1
+oracle,final-043,parliamentary-under-secretary-of-state-minister-for-the-armed-forces,current_state,after_change,2026-02-19,Al Carns,Al Carns MP,correct,1,0,1
+oracle,final-105,minister-of-state-minister-for-food-security-and-rural-affairs,novelty,reported_yes,2026-02-20,yes,yes,correct,0,0,1
+oracle,final-171,parliamentary-under-secretary-of-state-minister-for-early-education,novelty,reported_yes,2026-02-21,yes,yes,correct,0,0,1
+oracle,final-038,secretary-of-state-for-northern-ireland,current_state,before_change,2026-02-23,Hilary Benn,Hilary Benn MP,correct,0,0,1
+oracle,final-064,lord-chancellor-and-secretary-of-state-for-justice,novelty,reported_no,2026-02-25,no,no,correct,0,0,-1
+oracle,final-159,parliamentary-under-secretary-of-state-indo-pacific,novelty,reported_yes,2026-02-27,yes,yes,correct,0,0,1
+oracle,final-188,secretary-of-state-for-housing-communities-and-local-government,current_state,before_change,2026-03-04,Steve Reed,Steve Reed,correct,0,0,1
+oracle,final-183,minister-of-state-minister-for-school-standards,novelty,reported_yes,2026-03-07,yes,yes,correct,0,0,1
+oracle,final-132,exchequer-secretary-to-the-treasury-minister-for-growth,chronology,holder_on_date,2026-03-19,James Murray,James Murray,correct,0,0,1
+oracle,final-073,deputy-prime-minister,current_state,after_change,2026-03-25,David Lammy,David Lammy,correct,1,0,1
+oracle,final-173,parliamentary-under-secretary-of-state-minister-for-early-education,chronology,predecessor,2026-04-04,Stephen Morgan,Stephen Morgan,correct,0,0,1
+oracle,final-196,minister-of-state-minister-for-trade,novelty,reported_no,2026-04-09,no,no,correct,0,0,-1
+oracle,final-149,parliamentary-under-secretary-of-state-minister-for-children-and-families,chronology,predecessor,2026-04-14,Janet Daby,Janet Daby,correct,0,0,1
+oracle,final-162,parliamentary-under-secretary-of-state-indo-pacific,chronology,holder_on_date,2026-04-14,Catherine West,Catherine West,correct,0,0,1
+oracle,final-202,parliamentary-under-secretary-of-state-minister-for-veterans-and-people,novelty,reported_no,2026-04-15,no,no,correct,0,0,-1
+oracle,final-075,deputy-prime-minister,novelty,reported_yes,2026-04-22,yes,yes,correct,0,0,1
+oracle,final-161,parliamentary-under-secretary-of-state-indo-pacific,chronology,predecessor,2026-04-25,Catherine West,Catherine West,correct,0,0,1
+oracle,final-108,minister-of-state-minister-for-food-security-and-rural-affairs,chronology,holder_on_date,2026-05-02,Daniel Zeichner,Daniel Zeichner,correct,0,0,1
+oracle,final-101,solicitor-general,chronology,predecessor,2026-05-04,Lucy Rigby,Lucy Rigby KC MP,correct,0,0,1
+oracle,final-127,exchequer-secretary-to-the-treasury-minister-for-growth,current_state,after_change,2026-05-11,Dan Tomlinson,Dan Tomlinson,correct,1,0,1
+oracle,final-103,minister-of-state-minister-for-food-security-and-rural-affairs,current_state,after_change,2026-05-14,Angela Eagle,Dame Angela Eagle,correct,1,0,1
+oracle,final-168,minister-of-state-minister-for-investment,chronology,holder_on_date,2026-05-15,Poppy Gustafsson,Poppy Gustafsson,correct,0,0,1
+oracle,final-004,secretary-of-state-for-foreign-commonwealth-and-development-affairs,novelty,reported_no,2026-05-18,no,no,correct,0,0,-1
+oracle,final-014,secretary-of-state-for-education,current_state,before_change,2026-05-21,Bridget Phillipson,Bridget Phillipson,correct,0,0,1
+oracle,final-163,minister-of-state-minister-for-investment,current_state,after_change,2026-05-27,Jason Stockwood,Jason Stockwood,correct,1,0,1
+oracle,final-181,minister-of-state-minister-for-school-standards,current_state,after_change,2026-05-30,Georgia Gould,Georgia Gould,correct,1,0,1
+oracle,final-135,parliamentary-under-secretary-of-state-minister-for-energy-consumers,novelty,reported_yes,2026-05-31,yes,yes,correct,0,0,1
+oracle,final-021,secretary-of-state-for-the-home-department,novelty,reported_yes,2026-06-02,yes,yes,correct,0,0,1
+oracle,final-059,secretary-of-state-for-science-innovation-and-technology,chronology,predecessor,2026-06-02,Peter Kyle,Peter Kyle,correct,0,0,1
+oracle,final-119,minister-of-state-minister-for-border-security-and-asylum,chronology,predecessor,2026-06-03,Angela Eagle,Dame Angela Eagle,correct,0,0,1
+oracle,final-028,secretary-of-state-for-health-and-social-care,novelty,reported_no,2026-06-04,no,no,correct,0,0,-1
+oracle,final-138,parliamentary-under-secretary-of-state-minister-for-energy-consumers,chronology,holder_on_date,2026-06-12,Miatta Fahnbulleh,Miatta Fahnbulleh,correct,0,0,1
+oracle,final-023,secretary-of-state-for-the-home-department,chronology,predecessor,2026-06-16,Yvette Cooper,Yvette Cooper,correct,0,0,1
+oracle,final-019,secretary-of-state-for-the-home-department,current_state,after_change,2026-06-18,Shabana Mahmood,Shabana Mahmood,correct,1,0,1
+oracle,final-123,parliamentary-under-secretary-of-state-minister-for-safeguarding-and-violence-against-women-and-girls,novelty,reported_yes,2026-06-27,yes,yes,correct,0,0,1
+oracle,final-129,exchequer-secretary-to-the-treasury-minister-for-growth,novelty,reported_yes,2026-06-27,yes,yes,correct,0,0,1
+oracle,final-026,secretary-of-state-for-health-and-social-care,current_state,before_change,2026-06-28,James Murray,James Murray,correct,1,0,1
+oracle,final-070,secretary-of-state-for-defence,novelty,reported_no,2026-06-28,no,no,correct,0,0,-1
+oracle,final-121,parliamentary-under-secretary-of-state-minister-for-safeguarding-and-violence-against-women-and-girls,current_state,after_change,2026-07-01,Natalie Fleet,Natalie Fleet,correct,1,0,1
+oracle,final-126,parliamentary-under-secretary-of-state-minister-for-safeguarding-and-violence-against-women-and-girls,chronology,holder_on_date,2026-07-03,Jess Phillips,Jess Phillips,correct,0,0,1
+oracle,final-150,parliamentary-under-secretary-of-state-minister-for-children-and-families,chronology,holder_on_date,2026-07-03,Janet Daby,Janet Daby,correct,0,0,1
+oracle,final-199,parliamentary-under-secretary-of-state-minister-for-veterans-and-people,current_state,after_change,2026-07-06,Calvin Bailey,Calvin Bailey MBE MP,correct,1,0,1
+oracle,final-067,secretary-of-state-for-defence,current_state,after_change,2026-07-14,Dan Jarvis,Dan Jarvis MP,correct,1,0,1
+oracle,final-151,chief-secretary-to-the-treasury,current_state,after_change,2026-07-14,Lucy Rigby,Lucy Rigby,correct,1,0,1
+oracle,final-154,chief-secretary-to-the-treasury,novelty,reported_no,2026-07-14,no,no,correct,0,0,-1
+oracle,final-072,secretary-of-state-for-defence,chronology,holder_on_date,2026-07-17,John Healey,John Healey,correct,0,0,1
+oracle,final-049,secretary-of-state-for-wales,current_state,after_change,2026-07-22,Stephen Kinnock,Stephen Kinnock,correct,1,0,1
+oracle,final-025,secretary-of-state-for-health-and-social-care,current_state,after_change,2026-07-23,Yvette Cooper,Yvette Cooper,correct,1,0,1
+oracle,final-117,minister-of-state-minister-for-border-security-and-asylum,novelty,reported_yes,2026-07-26,yes,yes,correct,0,0,1
+oracle,final-175,attorney-general,current_state,after_change,2026-07-29,Ellie Reeves,Ellie Reeves KC MP,correct,1,0,1
+oracle,final-029,secretary-of-state-for-health-and-social-care,chronology,predecessor,2026-07-31,James Murray,James Murray,correct,1,0,1
+oracle,final-079,secretary-of-state-for-energy-security-and-net-zero,current_state,after_change,2026-07-31,Miatta Fahnbulleh,Miatta Fahnbulleh,correct,1,0,1
+oracle,final-093,chancellor-of-the-exchequer,novelty,reported_yes,2026-07-31,yes,yes,correct,0,0,1
+oracle,final-045,parliamentary-under-secretary-of-state-minister-for-the-armed-forces,novelty,reported_yes,2026-08-02,yes,yes,correct,0,0,1
+oracle,final-145,parliamentary-under-secretary-of-state-minister-for-children-and-families,current_state,after_change,2026-08-03,Josh MacAlister,Josh MacAlister,correct,1,0,1
+oracle,final-033,secretary-of-state-for-environment-food-and-rural-affairs,novelty,reported_yes,2026-08-05,yes,yes,correct,0,0,1
+oracle,final-084,secretary-of-state-for-energy-security-and-net-zero,chronology,holder_on_date,2026-08-05,Ed Miliband,Ed Miliband,correct,0,0,1
+oracle,final-009,prime-minister,novelty,reported_yes,2026-08-07,yes,yes,correct,0,0,1
+oracle,final-053,secretary-of-state-for-wales,chronology,predecessor,2026-08-07,Jo Stevens,Jo Stevens,correct,0,0,1
+oracle,final-012,prime-minister,chronology,holder_on_date,2026-08-08,Keir Starmer,Keir Starmer,correct,0,0,1
+oracle,final-054,secretary-of-state-for-wales,chronology,holder_on_date,2026-08-10,Jo Stevens,Jo Stevens,correct,0,0,1
+oracle,final-065,lord-chancellor-and-secretary-of-state-for-justice,chronology,predecessor,2026-08-10,David Lammy,David Lammy,correct,1,0,1
+oracle,final-203,parliamentary-under-secretary-of-state-minister-for-veterans-and-people,chronology,predecessor,2026-08-10,Louise Sandher-Jones,Louise Sandher-Jones,correct,0,0,1
+oracle,final-141,financial-secretary-to-the-treasury,novelty,reported_yes,2026-08-11,yes,yes,correct,0,0,1
+oracle,final-165,minister-of-state-minister-for-investment,novelty,reported_yes,2026-08-13,yes,yes,correct,0,0,1
+oracle,final-125,parliamentary-under-secretary-of-state-minister-for-safeguarding-and-violence-against-women-and-girls,chronology,predecessor,2026-08-14,Jess Phillips,Jess Phillips,correct,0,0,1
+oracle,final-069,secretary-of-state-for-defence,novelty,reported_yes,2026-08-15,yes,yes,correct,0,0,1
+oracle,final-030,secretary-of-state-for-health-and-social-care,chronology,holder_on_date,2026-08-16,James Murray,James Murray,correct,1,0,1
+oracle,final-143,financial-secretary-to-the-treasury,chronology,predecessor,2026-08-17,Lord Livermore,Lord Livermore,correct,0,0,1
+oracle,final-192,secretary-of-state-for-housing-communities-and-local-government,chronology,holder_on_date,2026-08-17,Steve Reed,Steve Reed,correct,0,0,1
+oracle,final-013,secretary-of-state-for-education,current_state,after_change,2026-08-18,Lucy Powell,Lucy Powell,correct,1,0,1
+oracle,final-198,minister-of-state-minister-for-trade,chronology,holder_on_date,2026-08-20,Chris Bryant,Chris Bryant,correct,0,0,1
+oracle,final-156,chief-secretary-to-the-treasury,chronology,holder_on_date,2026-08-23,James Murray,James Murray,correct,1,0,1
+oracle,final-193,minister-of-state-minister-for-trade,current_state,after_change,2026-08-23,Anas Sarwar,Anas Sarwar,correct,1,0,1
+oracle,final-204,parliamentary-under-secretary-of-state-minister-for-veterans-and-people,chronology,holder_on_date,2026-08-23,Louise Sandher-Jones,Louise Sandher-Jones,correct,0,0,1
+oracle,final-066,lord-chancellor-and-secretary-of-state-for-justice,chronology,holder_on_date,2026-08-25,David Lammy,David Lammy,correct,1,0,1
+oracle,final-083,secretary-of-state-for-energy-security-and-net-zero,chronology,predecessor,2026-08-25,Ed Miliband,Ed Miliband,correct,0,0,1
+oracle,final-139,financial-secretary-to-the-treasury,current_state,after_change,2026-08-25,James Murray,James Murray,correct,1,0,1
+oracle,final-042,secretary-of-state-for-northern-ireland,chronology,holder_on_date,2026-08-27,Hilary Benn,Hilary Benn,correct,0,0,1
+oracle,final-037,secretary-of-state-for-northern-ireland,current_state,after_change,2026-08-28,Chris Bryant,Sir Chris Bryant,correct,1,0,1
+oracle,final-174,parliamentary-under-secretary-of-state-minister-for-early-education,chronology,holder_on_date,2026-08-28,Stephen Morgan,Stephen Morgan,correct,0,0,1
+oracle,final-005,secretary-of-state-for-foreign-commonwealth-and-development-affairs,chronology,predecessor,2026-08-29,Yvette Cooper,Yvette Cooper,correct,1,0,1
+oracle,final-095,chancellor-of-the-exchequer,chronology,predecessor,2026-08-30,Rachel Reeves,Rachel Reeves,correct,0,1,1
+oracle,final-197,minister-of-state-minister-for-trade,chronology,predecessor,2026-08-31,Chris Bryant,Chris Bryant,correct,0,0,1
+oracle,final-177,attorney-general,novelty,reported_yes,2026-09-02,yes,yes,correct,0,0,1
+oracle,final-027,secretary-of-state-for-health-and-social-care,novelty,reported_yes,2026-09-03,yes,yes,correct,0,0,1
+oracle,final-057,secretary-of-state-for-science-innovation-and-technology,novelty,reported_yes,2026-09-04,yes,yes,correct,0,0,1
+oracle,final-017,secretary-of-state-for-education,chronology,predecessor,2026-09-05,Bridget Phillipson,Bridget Phillipson,correct,0,0,1
+oracle,final-063,lord-chancellor-and-secretary-of-state-for-justice,novelty,reported_yes,2026-09-05,yes,yes,correct,0,0,1
+oracle,final-096,chancellor-of-the-exchequer,chronology,holder_on_date,2026-09-05,Rachel Reeves,Rachel Reeves,correct,0,0,1
+oracle,final-155,chief-secretary-to-the-treasury,chronology,predecessor,2026-09-05,James Murray,James Murray,correct,1,0,1
+oracle,final-187,secretary-of-state-for-housing-communities-and-local-government,current_state,after_change,2026-09-05,Angela Rayner,Angela Rayner,correct,1,0,1
+oracle,final-195,minister-of-state-minister-for-trade,novelty,reported_yes,2026-09-05,yes,yes,correct,0,0,1
+oracle,final-201,parliamentary-under-secretary-of-state-minister-for-veterans-and-people,novelty,reported_yes,2026-09-07,yes,yes,correct,0,0,1
+oracle,final-078,deputy-prime-minister,chronology,holder_on_date,2026-09-08,Angela Rayner,Angela Rayner,correct,0,1,1
+oracle,final-081,secretary-of-state-for-energy-security-and-net-zero,novelty,reported_yes,2026-09-09,yes,yes,correct,0,0,1
+oracle,final-018,secretary-of-state-for-education,chronology,holder_on_date,2026-09-10,Bridget Phillipson,Bridget Phillipson,correct,0,0,1
+oracle,final-061,lord-chancellor-and-secretary-of-state-for-justice,current_state,after_change,2026-09-11,Alex Norris,Alex Norris,correct,1,0,1
+oracle,final-001,secretary-of-state-for-foreign-commonwealth-and-development-affairs,current_state,after_change,2026-09-13,Ed Miliband,Ed Miliband,correct,1,0,1
+oracle,final-015,secretary-of-state-for-education,novelty,reported_yes,2026-09-13,yes,yes,correct,0,0,1
+oracle,final-071,secretary-of-state-for-defence,chronology,predecessor,2026-09-14,John Healey,John Healey,correct,0,0,1
+oracle,final-144,financial-secretary-to-the-treasury,chronology,holder_on_date,2026-09-14,Lord Livermore,Lord Livermore,correct,0,0,1
+oracle,final-091,chancellor-of-the-exchequer,current_state,after_change,2026-09-15,John Healey,John Healey,correct,1,0,1
+oracle,final-109,minister-of-state-minister-for-prisons-probation-and-reducing-reoffending,current_state,after_change,2026-09-15,Catherine McKinnell,Catherine McKinnell,correct,1,0,1
+oracle,final-153,chief-secretary-to-the-treasury,novelty,reported_yes,2026-09-15,yes,yes,correct,0,0,1
+oracle,final-090,secretary-of-state-for-business-and-trade,chronology,holder_on_date,2026-09-16,Jonathan Reynolds,Jonathan Reynolds,correct,0,0,1
+oracle,final-051,secretary-of-state-for-wales,novelty,reported_yes,2026-09-20,yes,yes,correct,0,0,1
+oracle,final-111,minister-of-state-minister-for-prisons-probation-and-reducing-reoffending,novelty,reported_yes,2026-09-20,yes,yes,correct,0,1,1
+oracle,final-180,attorney-general,chronology,holder_on_date,2026-09-20,Lord Hermer,Lord Hermer KC,correct,0,0,1
+oracle,final-006,secretary-of-state-for-foreign-commonwealth-and-development-affairs,chronology,holder_on_date,2026-09-21,Yvette Cooper,Yvette Cooper,correct,1,0,1
+oracle,final-007,prime-minister,current_state,after_change,2026-09-23,Andy Burnham,Andy Burnham,correct,1,0,1
+oracle,final-191,secretary-of-state-for-housing-communities-and-local-government,chronology,predecessor,2026-09-23,Steve Reed,Steve Reed,correct,0,0,1
+oracle,final-114,minister-of-state-minister-for-prisons-probation-and-reducing-reoffending,chronology,holder_on_date,2026-09-24,James Timpson,James Timpson,correct,0,0,1
+oracle,final-003,secretary-of-state-for-foreign-commonwealth-and-development-affairs,novelty,reported_yes,2026-09-25,yes,yes,correct,0,0,1
+oracle,final-036,secretary-of-state-for-environment-food-and-rural-affairs,chronology,holder_on_date,2026-09-25,Emma Reynolds,Emma Reynolds,correct,1,0,1
+oracle,final-179,attorney-general,chronology,predecessor,2026-09-25,Lord Hermer,Lord Hermer KC,correct,0,0,1
+oracle,final-011,prime-minister,chronology,predecessor,2026-09-27,Keir Starmer,Keir Starmer,correct,0,0,1
+oracle,final-035,secretary-of-state-for-environment-food-and-rural-affairs,chronology,predecessor,2026-09-28,Emma Reynolds,Emma Reynolds,correct,1,0,1
+oracle,final-113,minister-of-state-minister-for-prisons-probation-and-reducing-reoffending,chronology,predecessor,2026-09-28,James Timpson,James Timpson,correct,0,0,1
+oracle,final-189,secretary-of-state-for-housing-communities-and-local-government,novelty,reported_yes,2026-09-29,yes,yes,correct,0,0,1
+oracle,final-039,secretary-of-state-for-northern-ireland,novelty,reported_yes,2026-09-30,yes,yes,correct,0,0,1
+oracle,final-041,secretary-of-state-for-northern-ireland,chronology,predecessor,2026-09-30,Hilary Benn,Hilary Benn,correct,0,0,1
+oracle,final-115,minister-of-state-minister-for-border-security-and-asylum,current_state,after_change,2026-09-30,Anna Turley,Anna Turley,correct,1,0,1

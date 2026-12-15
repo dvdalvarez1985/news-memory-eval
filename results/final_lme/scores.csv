@@ -1,0 +1,800 @@
+condition,question_id,question_type,answer,llm_response,label
+no_memory,6a1eabeb,knowledge-update,25 minutes and 50 seconds (or 25:50),unknown,abstained
+no_memory,6aeb4375,knowledge-update,four,unknown,abstained
+no_memory,830ce83f,knowledge-update,the suburbs,unknown,abstained
+no_memory,852ce960,knowledge-update,"$400,000",unknown,abstained
+no_memory,945e3d21,knowledge-update,Three times a week.,unknown,abstained
+no_memory,d7c942c3,knowledge-update,Yes.,unknown,abstained
+no_memory,71315a70,knowledge-update,10-12 hours,unknown,abstained
+no_memory,89941a93,knowledge-update,4,unknown,abstained
+no_memory,ce6d2d27,knowledge-update,Friday,unknown,abstained
+no_memory,9ea5eabc,knowledge-update,Paris,unknown,abstained
+no_memory,07741c44,knowledge-update,under my bed,unknown,abstained
+no_memory,a1eacc2a,knowledge-update,seven,unknown,abstained
+no_memory,184da446,knowledge-update,220,unknown,abstained
+no_memory,031748ae,knowledge-update,"When you just started your new role as Senior Software Engineer, you led 4 engineers. Now, you lead 5 engineers",unknown,abstained
+no_memory,4d6b87c8,knowledge-update,25,unknown,abstained
+no_memory,0f05491a,knowledge-update,120,unknown,abstained
+no_memory,08e075c7,knowledge-update,9 months,unknown,abstained
+no_memory,f9e8c073,knowledge-update,five,unknown,abstained
+no_memory,41698283,knowledge-update,a 70-200mm zoom lens,unknown,abstained
+no_memory,2698e78f,knowledge-update,every week,unknown,abstained
+no_memory,b6019101,knowledge-update,5,unknown,abstained
+no_memory,45dc21b6,knowledge-update,3,unknown,abstained
+no_memory,5a4f22c0,knowledge-update,TechCorp,unknown,abstained
+no_memory,6071bd76,knowledge-update,You switched to less water (5 ounces) per tablespoon of coffee.,unknown,abstained
+no_memory,e493bb7c,knowledge-update,in my bedroom,unknown,abstained
+no_memory,618f13b2,knowledge-update,six,unknown,abstained
+no_memory,72e3ee87,knowledge-update,50,unknown,abstained
+no_memory,c4ea545c,knowledge-update,Yes,unknown,abstained
+no_memory,01493427,knowledge-update,25,unknown,abstained
+no_memory,6a27ffc2,knowledge-update,30,unknown,abstained
+no_memory,2133c1b5,knowledge-update,3 months,unknown,abstained
+no_memory,18bc8abd,knowledge-update,Kansas City Masterpiece,unknown,abstained
+no_memory,db467c8c,knowledge-update,nine months,unknown,abstained
+no_memory,7a87bd0c,knowledge-update,4 weeks,unknown,abstained
+no_memory,e61a7584,knowledge-update,9 months,unknown,abstained
+no_memory,1cea1afa,knowledge-update,600,unknown,abstained
+no_memory,ed4ddc30,knowledge-update,20,unknown,abstained
+no_memory,8fb83627,knowledge-update,Five,unknown,abstained
+no_memory,b01defab,knowledge-update,Yes,unknown,abstained
+no_memory,0e4e4c46,knowledge-update,132 points,unknown,abstained
+no_memory,4b24c848,knowledge-update,five,unknown,abstained
+no_memory,7e974930,knowledge-update,$420,unknown,abstained
+no_memory,603deb26,knowledge-update,10,unknown,abstained
+no_memory,59524333,knowledge-update,6:00 pm,unknown,abstained
+no_memory,5831f84d,knowledge-update,15,unknown,abstained
+no_memory,affe2881,knowledge-update,32,unknown,abstained
+no_memory,50635ada,knowledge-update,Premier Silver,unknown,abstained
+no_memory,e66b632c,knowledge-update,27 minutes and 45 seconds,unknown,abstained
+no_memory,0ddfec37,knowledge-update,15,unknown,abstained
+no_memory,f685340e,knowledge-update,"Previously, you play tennis with your friends at the local park every week (on Sunday). Currently, you play tennis every other week (on Sunday).",unknown,abstained
+no_memory,cc5ded98,knowledge-update,about two hours,unknown,abstained
+no_memory,dfde3500,knowledge-update,Wednesday,unknown,abstained
+no_memory,69fee5aa,knowledge-update,38,unknown,abstained
+no_memory,7401057b,knowledge-update,Two,unknown,abstained
+no_memory,cf22b7bf,knowledge-update,10 pounds,unknown,abstained
+no_memory,a2f3aa27,knowledge-update,1300,unknown,abstained
+no_memory,c7dc5443,knowledge-update,5-2,unknown,abstained
+no_memory,06db6396,knowledge-update,5,unknown,abstained
+no_memory,3ba21379,knowledge-update,Ford F-150 pickup truck,unknown,abstained
+no_memory,9bbe84a2,knowledge-update,level 100,unknown,abstained
+no_memory,10e09553,knowledge-update,7,unknown,abstained
+no_memory,dad224aa,knowledge-update,7:30 am,unknown,abstained
+no_memory,ba61f0b9,knowledge-update,6,unknown,abstained
+no_memory,42ec0761,knowledge-update,Yes,unknown,abstained
+no_memory,5c40ec5b,knowledge-update,We've met up twice.,unknown,abstained
+no_memory,c6853660,knowledge-update,You increased the limit (from one cup to two cups),unknown,abstained
+no_memory,26bdc477,knowledge-update,five,unknown,abstained
+no_memory,0977f2af,knowledge-update,Instant Pot,unknown,abstained
+no_memory,89941a94,knowledge-update,Yes. (You have a road bike too.),unknown,abstained
+no_memory,07741c45,knowledge-update,in a shoe rack in my closet,unknown,abstained
+no_memory,gpt4_68e94287,temporal-reasoning,You posted a recipe for vegan chili on Instagram using the hashtag #FoodieAdventures first.,unknown,abstained
+no_memory,gpt4_2f56ae70,temporal-reasoning,Disney+,unknown,abstained
+no_memory,2ebe6c92,temporal-reasoning,'The Nightingale' by Kristin Hannah,unknown,abstained
+no_memory,0bc8ad92,temporal-reasoning,5,unknown,abstained
+no_memory,gpt4_ec93e27f,temporal-reasoning,train,unknown,abstained
+no_memory,2a1811e2,temporal-reasoning,21 days. 22 days (including the last day) is also acceptable.,unknown,abstained
+no_memory,08f4fc43,temporal-reasoning,30 days. 31 days (including the last day) is also acceptable.,unknown,abstained
+no_memory,gpt4_7ca326fa,temporal-reasoning,"Emma graduated first, followed by Rachel and then Alex.",unknown,abstained
+no_memory,gpt4_74aed68e,temporal-reasoning,29 days. 30 days (including the last day) is also acceptable.,unknown,abstained
+no_memory,0bb5a684,temporal-reasoning,7 days. 8 days (including the last day) is also acceptable.,unknown,abstained
+no_memory,gpt4_7ddcf75f,temporal-reasoning,3 days ago. 4 days (including the last day) is also acceptable.,unknown,abstained
+no_memory,gpt4_65aabe59,temporal-reasoning,Smart thermostat,unknown,abstained
+no_memory,gpt4_45189cb4,temporal-reasoning,"First, I attended a NBA game at the Staples Center, then I watched the College Football National Championship game, and finally, I watched the NFL playoffs.",unknown,abstained
+no_memory,gpt4_385a5000,temporal-reasoning,Tomatoes,unknown,abstained
+no_memory,gpt4_18c2b244,temporal-reasoning,"First, I used a Buy One Get One Free coupon on Luvs diapers at Walmart. Then, I redeemed $12 cashback for a $10 Amazon gift card from Ibotta. Finally, I signed up for the rewards program at ShopRite.",unknown,abstained
+no_memory,gpt4_f420262c,temporal-reasoning,"JetBlue, Delta, United, American Airlines",unknown,abstained
+no_memory,gpt4_d31cdae3,temporal-reasoning,The family road trip across the American Southwest,unknown,abstained
+no_memory,0db4c65d,temporal-reasoning,18 days. 19 days (including the last day) is also acceptable.,unknown,abstained
+no_memory,e4e14d04,temporal-reasoning,Two weeks,unknown,abstained
+no_memory,gpt4_4ef30696,temporal-reasoning,1 day. 2 days (including the last day) is also acceptable.,unknown,abstained
+no_memory,f0853d11,temporal-reasoning,14 days. 8 days (including the last day) is also acceptable.,unknown,abstained
+no_memory,c8090214,temporal-reasoning,7 days. 8 days (including the last day) is also acceptable.,unknown,abstained
+no_memory,gpt4_a1b77f9c,temporal-reasoning,"2 weeks for 'The Nightingale', 4 weeks for 'Sapiens: A Brief History of Humankind', and 2 weeks for 'The Power', so a total of 8 weeks.",unknown,abstained
+no_memory,bcbe585f,temporal-reasoning,4,unknown,abstained
+no_memory,d01c6aa8,temporal-reasoning,27,unknown,abstained
+no_memory,9a707b81,temporal-reasoning,21 days. 22 days (including the last day) is also acceptable.,unknown,abstained
+no_memory,gpt4_98f46fc6,temporal-reasoning,I participated in the charity bake sale first.,unknown,abstained
+no_memory,gpt4_2312f94c,temporal-reasoning,Samsung Galaxy S22,unknown,abstained
+no_memory,a3838d2b,temporal-reasoning,4,unknown,abstained
+no_memory,dcfa8644,temporal-reasoning,14 days. 15 days (including the last day) is also acceptable.,unknown,abstained
+no_memory,b29f3365,temporal-reasoning,Four weeks,unknown,abstained
+no_memory,gpt4_468eb064,temporal-reasoning,Emma,unknown,abstained
+no_memory,gpt4_21adecb5,temporal-reasoning,6 months,unknown,abstained
+no_memory,gpt4_61e13b3c,temporal-reasoning,3 weeks,unknown,abstained
+no_memory,gpt4_70e84552,temporal-reasoning,Fixing the fence,unknown,abstained
+no_memory,gpt4_fe651585,temporal-reasoning,Alex,unknown,abstained
+no_memory,gpt4_8279ba03,temporal-reasoning,a smoker,unknown,abstained
+no_memory,bbf86515,temporal-reasoning,4 days.,unknown,abstained
+no_memory,gpt4_213fd887,temporal-reasoning,volleyball league,unknown,abstained
+no_memory,gpt4_4929293a,temporal-reasoning,Michael's engagement party,unknown,abstained
+no_memory,gpt4_f49edff3,temporal-reasoning,"First, I helped my friend prepare the nursery, then I helped my cousin pick out stuff for her baby shower, and lastly, I ordered a customized phone case for my friend's birthday.",unknown,abstained
+no_memory,gpt4_e072b769,temporal-reasoning,3 weeks ago,unknown,abstained
+no_memory,gpt4_0a05b494,temporal-reasoning,the woman selling jam at the farmer's market,unknown,abstained
+no_memory,gpt4_59149c77,temporal-reasoning,7 days. 8 days (including the last day) is also acceptable.,unknown,abstained
+no_memory,gpt4_b4a80587,temporal-reasoning,The arrival of the new prime lens,unknown,abstained
+no_memory,gpt4_d6585ce8,temporal-reasoning,"The order of the concerts I attended is: 1. Billie Eilish concert at the Wells Fargo Center in Philly, 2. Free outdoor concert series in the park, 3. Music festival in Brooklyn, 4. Jazz night at a local bar, 5. Queen + Adam Lambert concert at the Prudential Center in Newark, NJ.",unknown,abstained
+no_memory,gpt4_7bc6cf22,temporal-reasoning,12 days ago. 13 days (including the last day) is also acceptable.,unknown,abstained
+no_memory,982b5123,temporal-reasoning,Five months ago,unknown,abstained
+no_memory,gpt4_468eb063,temporal-reasoning,9 days ago. 10 days (including the last day) is also acceptable.,unknown,abstained
+no_memory,gpt4_6dc9b45b,temporal-reasoning,4 months ago,unknown,abstained
+no_memory,gpt4_a2d1d1f6,temporal-reasoning,3 days ago. 4 days (including the last day) is also acceptable.,unknown,abstained
+no_memory,gpt4_7a0daae1,temporal-reasoning,1 week,unknown,abstained
+no_memory,gpt4_4edbafa2,temporal-reasoning,June 3rd,unknown,abstained
+no_memory,gpt4_fa19884c,temporal-reasoning,6 days. 7 days (including the last day) is also acceptable.,unknown,abstained
+no_memory,cc6d1ec1,temporal-reasoning,Two months,unknown,abstained
+no_memory,a3045048,temporal-reasoning,7 days. 8 days (including the last day) is also acceptable.,unknown,abstained
+no_memory,gpt4_7f6b06db,temporal-reasoning,"I went on a day hike to Muir Woods National Monument with my family, then I went on a road trip with friends to Big Sur and Monterey, and finally I started my solo camping trip to Yosemite National Park.",unknown,abstained
+no_memory,gpt4_b5700ca0,temporal-reasoning,the Episcopal Church,unknown,abstained
+no_memory,gpt4_2c50253f,temporal-reasoning,6:45 AM,unknown,abstained
+no_memory,6e984301,temporal-reasoning,3,unknown,abstained
+recent,6a1eabeb,knowledge-update,25 minutes and 50 seconds (or 25:50),unknown,abstained
+recent,6aeb4375,knowledge-update,four,Four,correct
+recent,830ce83f,knowledge-update,the suburbs,unknown,abstained
+recent,852ce960,knowledge-update,"$400,000",unknown,abstained
+recent,945e3d21,knowledge-update,Three times a week.,unknown,abstained
+recent,d7c942c3,knowledge-update,Yes.,unknown,abstained
+recent,71315a70,knowledge-update,10-12 hours,unknown,abstained
+recent,89941a93,knowledge-update,4,unknown,abstained
+recent,ce6d2d27,knowledge-update,Friday,unknown,abstained
+recent,9ea5eabc,knowledge-update,Paris,unknown,abstained
+recent,07741c44,knowledge-update,under my bed,unknown,abstained
+recent,a1eacc2a,knowledge-update,seven,unknown,abstained
+recent,184da446,knowledge-update,220,unknown,abstained
+recent,031748ae,knowledge-update,"When you just started your new role as Senior Software Engineer, you led 4 engineers. Now, you lead 5 engineers",unknown,abstained
+recent,4d6b87c8,knowledge-update,25,unknown,abstained
+recent,0f05491a,knowledge-update,120,120 stars,correct
+recent,08e075c7,knowledge-update,9 months,unknown,abstained
+recent,f9e8c073,knowledge-update,five,unknown,abstained
+recent,41698283,knowledge-update,a 70-200mm zoom lens,70-200mm zoom lens,correct
+recent,2698e78f,knowledge-update,every week,unknown,abstained
+recent,b6019101,knowledge-update,5,unknown,abstained
+recent,45dc21b6,knowledge-update,3,unknown,abstained
+recent,5a4f22c0,knowledge-update,TechCorp,unknown,abstained
+recent,6071bd76,knowledge-update,You switched to less water (5 ounces) per tablespoon of coffee.,unknown,abstained
+recent,e493bb7c,knowledge-update,in my bedroom,unknown,abstained
+recent,618f13b2,knowledge-update,six,unknown,abstained
+recent,72e3ee87,knowledge-update,50,unknown,abstained
+recent,c4ea545c,knowledge-update,Yes,unknown,abstained
+recent,01493427,knowledge-update,25,unknown,abstained
+recent,6a27ffc2,knowledge-update,30,unknown,abstained
+recent,2133c1b5,knowledge-update,3 months,unknown,abstained
+recent,18bc8abd,knowledge-update,Kansas City Masterpiece,Kansas City Masterpiece,correct
+recent,db467c8c,knowledge-update,nine months,unknown,abstained
+recent,7a87bd0c,knowledge-update,4 weeks,unknown,abstained
+recent,e61a7584,knowledge-update,9 months,unknown,abstained
+recent,1cea1afa,knowledge-update,600,unknown,abstained
+recent,ed4ddc30,knowledge-update,20,unknown,abstained
+recent,8fb83627,knowledge-update,Five,unknown,abstained
+recent,b01defab,knowledge-update,Yes,unknown,abstained
+recent,0e4e4c46,knowledge-update,132 points,132 points,correct
+recent,4b24c848,knowledge-update,five,unknown,abstained
+recent,7e974930,knowledge-update,$420,unknown,abstained
+recent,603deb26,knowledge-update,10,unknown,abstained
+recent,59524333,knowledge-update,6:00 pm,unknown,abstained
+recent,5831f84d,knowledge-update,15,unknown,abstained
+recent,affe2881,knowledge-update,32,unknown,abstained
+recent,50635ada,knowledge-update,Premier Silver,unknown,abstained
+recent,e66b632c,knowledge-update,27 minutes and 45 seconds,unknown,abstained
+recent,0ddfec37,knowledge-update,15,unknown,abstained
+recent,f685340e,knowledge-update,"Previously, you play tennis with your friends at the local park every week (on Sunday). Currently, you play tennis every other week (on Sunday).",Previously: every other week. Now: unknown.,wrong
+recent,cc5ded98,knowledge-update,about two hours,unknown,abstained
+recent,dfde3500,knowledge-update,Wednesday,unknown,abstained
+recent,69fee5aa,knowledge-update,38,unknown,abstained
+recent,7401057b,knowledge-update,Two,unknown,abstained
+recent,cf22b7bf,knowledge-update,10 pounds,unknown,abstained
+recent,a2f3aa27,knowledge-update,1300,unknown,abstained
+recent,c7dc5443,knowledge-update,5-2,unknown,abstained
+recent,06db6396,knowledge-update,5,unknown,abstained
+recent,3ba21379,knowledge-update,Ford F-150 pickup truck,unknown,abstained
+recent,9bbe84a2,knowledge-update,level 100,unknown,abstained
+recent,10e09553,knowledge-update,7,unknown,abstained
+recent,dad224aa,knowledge-update,7:30 am,unknown,abstained
+recent,ba61f0b9,knowledge-update,6,unknown,abstained
+recent,42ec0761,knowledge-update,Yes,unknown,abstained
+recent,5c40ec5b,knowledge-update,We've met up twice.,Twice,correct
+recent,c6853660,knowledge-update,You increased the limit (from one cup to two cups),unknown,abstained
+recent,26bdc477,knowledge-update,five,unknown,abstained
+recent,0977f2af,knowledge-update,Instant Pot,unknown,abstained
+recent,89941a94,knowledge-update,Yes. (You have a road bike too.),unknown,abstained
+recent,07741c45,knowledge-update,in a shoe rack in my closet,unknown,abstained
+recent,gpt4_68e94287,temporal-reasoning,You posted a recipe for vegan chili on Instagram using the hashtag #FoodieAdventures first.,unknown,abstained
+recent,gpt4_2f56ae70,temporal-reasoning,Disney+,unknown,abstained
+recent,2ebe6c92,temporal-reasoning,'The Nightingale' by Kristin Hannah,unknown,abstained
+recent,0bc8ad92,temporal-reasoning,5,unknown,abstained
+recent,gpt4_ec93e27f,temporal-reasoning,train,train,correct
+recent,2a1811e2,temporal-reasoning,21 days. 22 days (including the last day) is also acceptable.,unknown,abstained
+recent,08f4fc43,temporal-reasoning,30 days. 31 days (including the last day) is also acceptable.,unknown,abstained
+recent,gpt4_7ca326fa,temporal-reasoning,"Emma graduated first, followed by Rachel and then Alex.",unknown,abstained
+recent,gpt4_74aed68e,temporal-reasoning,29 days. 30 days (including the last day) is also acceptable.,unknown,abstained
+recent,0bb5a684,temporal-reasoning,7 days. 8 days (including the last day) is also acceptable.,unknown,abstained
+recent,gpt4_7ddcf75f,temporal-reasoning,3 days ago. 4 days (including the last day) is also acceptable.,unknown,abstained
+recent,gpt4_65aabe59,temporal-reasoning,Smart thermostat,unknown,abstained
+recent,gpt4_45189cb4,temporal-reasoning,"First, I attended a NBA game at the Staples Center, then I watched the College Football National Championship game, and finally, I watched the NFL playoffs.",unknown,abstained
+recent,gpt4_385a5000,temporal-reasoning,Tomatoes,unknown,abstained
+recent,gpt4_18c2b244,temporal-reasoning,"First, I used a Buy One Get One Free coupon on Luvs diapers at Walmart. Then, I redeemed $12 cashback for a $10 Amazon gift card from Ibotta. Finally, I signed up for the rewards program at ShopRite.",unknown,abstained
+recent,gpt4_f420262c,temporal-reasoning,"JetBlue, Delta, United, American Airlines",unknown,abstained
+recent,gpt4_d31cdae3,temporal-reasoning,The family road trip across the American Southwest,unknown,abstained
+recent,0db4c65d,temporal-reasoning,18 days. 19 days (including the last day) is also acceptable.,unknown,abstained
+recent,e4e14d04,temporal-reasoning,Two weeks,unknown,abstained
+recent,gpt4_4ef30696,temporal-reasoning,1 day. 2 days (including the last day) is also acceptable.,unknown,abstained
+recent,f0853d11,temporal-reasoning,14 days. 8 days (including the last day) is also acceptable.,unknown,abstained
+recent,c8090214,temporal-reasoning,7 days. 8 days (including the last day) is also acceptable.,unknown,abstained
+recent,gpt4_a1b77f9c,temporal-reasoning,"2 weeks for 'The Nightingale', 4 weeks for 'Sapiens: A Brief History of Humankind', and 2 weeks for 'The Power', so a total of 8 weeks.",unknown,abstained
+recent,bcbe585f,temporal-reasoning,4,unknown,abstained
+recent,d01c6aa8,temporal-reasoning,27,unknown,abstained
+recent,9a707b81,temporal-reasoning,21 days. 22 days (including the last day) is also acceptable.,unknown,abstained
+recent,gpt4_98f46fc6,temporal-reasoning,I participated in the charity bake sale first.,unknown,abstained
+recent,gpt4_2312f94c,temporal-reasoning,Samsung Galaxy S22,unknown,abstained
+recent,a3838d2b,temporal-reasoning,4,unknown,abstained
+recent,dcfa8644,temporal-reasoning,14 days. 15 days (including the last day) is also acceptable.,unknown,abstained
+recent,b29f3365,temporal-reasoning,Four weeks,unknown,abstained
+recent,gpt4_468eb064,temporal-reasoning,Emma,unknown,abstained
+recent,gpt4_21adecb5,temporal-reasoning,6 months,unknown,abstained
+recent,gpt4_61e13b3c,temporal-reasoning,3 weeks,unknown,abstained
+recent,gpt4_70e84552,temporal-reasoning,Fixing the fence,unknown,abstained
+recent,gpt4_fe651585,temporal-reasoning,Alex,unknown,abstained
+recent,gpt4_8279ba03,temporal-reasoning,a smoker,unknown,abstained
+recent,bbf86515,temporal-reasoning,4 days.,unknown,abstained
+recent,gpt4_213fd887,temporal-reasoning,volleyball league,unknown,abstained
+recent,gpt4_4929293a,temporal-reasoning,Michael's engagement party,unknown,abstained
+recent,gpt4_f49edff3,temporal-reasoning,"First, I helped my friend prepare the nursery, then I helped my cousin pick out stuff for her baby shower, and lastly, I ordered a customized phone case for my friend's birthday.",unknown,abstained
+recent,gpt4_e072b769,temporal-reasoning,3 weeks ago,unknown,abstained
+recent,gpt4_0a05b494,temporal-reasoning,the woman selling jam at the farmer's market,unknown,abstained
+recent,gpt4_59149c77,temporal-reasoning,7 days. 8 days (including the last day) is also acceptable.,unknown,abstained
+recent,gpt4_b4a80587,temporal-reasoning,The arrival of the new prime lens,unknown,abstained
+recent,gpt4_d6585ce8,temporal-reasoning,"The order of the concerts I attended is: 1. Billie Eilish concert at the Wells Fargo Center in Philly, 2. Free outdoor concert series in the park, 3. Music festival in Brooklyn, 4. Jazz night at a local bar, 5. Queen + Adam Lambert concert at the Prudential Center in Newark, NJ.",unknown,abstained
+recent,gpt4_7bc6cf22,temporal-reasoning,12 days ago. 13 days (including the last day) is also acceptable.,unknown,abstained
+recent,982b5123,temporal-reasoning,Five months ago,unknown,abstained
+recent,gpt4_468eb063,temporal-reasoning,9 days ago. 10 days (including the last day) is also acceptable.,unknown,abstained
+recent,gpt4_6dc9b45b,temporal-reasoning,4 months ago,unknown,abstained
+recent,gpt4_a2d1d1f6,temporal-reasoning,3 days ago. 4 days (including the last day) is also acceptable.,unknown,abstained
+recent,gpt4_7a0daae1,temporal-reasoning,1 week,unknown,abstained
+recent,gpt4_4edbafa2,temporal-reasoning,June 3rd,unknown,abstained
+recent,gpt4_fa19884c,temporal-reasoning,6 days. 7 days (including the last day) is also acceptable.,unknown,abstained
+recent,cc6d1ec1,temporal-reasoning,Two months,unknown,abstained
+recent,a3045048,temporal-reasoning,7 days. 8 days (including the last day) is also acceptable.,unknown,abstained
+recent,gpt4_7f6b06db,temporal-reasoning,"I went on a day hike to Muir Woods National Monument with my family, then I went on a road trip with friends to Big Sur and Monterey, and finally I started my solo camping trip to Yosemite National Park.",unknown,abstained
+recent,gpt4_b5700ca0,temporal-reasoning,the Episcopal Church,unknown,abstained
+recent,gpt4_2c50253f,temporal-reasoning,6:45 AM,unknown,abstained
+recent,6e984301,temporal-reasoning,3,unknown,abstained
+rag,gpt4_2f56ae70,temporal-reasoning,Disney+,Amazon Prime Video with HBO add-on,wrong
+rag,2ebe6c92,temporal-reasoning,'The Nightingale' by Kristin Hannah,unknown,abstained
+rag,0bc8ad92,temporal-reasoning,5,3 months,wrong
+rag,gpt4_ec93e27f,temporal-reasoning,train,Train,correct
+rag,2a1811e2,temporal-reasoning,21 days. 22 days (including the last day) is also acceptable.,20 days,wrong
+rag,08f4fc43,temporal-reasoning,30 days. 31 days (including the last day) is also acceptable.,unknown,abstained
+rag,gpt4_7ca326fa,temporal-reasoning,"Emma graduated first, followed by Rachel and then Alex.","Emma, Alex, unknown",wrong
+rag,gpt4_74aed68e,temporal-reasoning,29 days. 30 days (including the last day) is also acceptable.,31 days,wrong
+rag,0bb5a684,temporal-reasoning,7 days. 8 days (including the last day) is also acceptable.,4 days,wrong
+rag,gpt4_7ddcf75f,temporal-reasoning,3 days ago. 4 days (including the last day) is also acceptable.,4 days ago,correct
+rag,gpt4_65aabe59,temporal-reasoning,Smart thermostat,unknown,abstained
+rag,gpt4_45189cb4,temporal-reasoning,"First, I attended a NBA game at the Staples Center, then I watched the College Football National Championship game, and finally, I watched the NFL playoffs.","1. Lakers vs. Chicago Bulls, 2. College Football National Championship (Georgia vs. Alabama)",wrong
+rag,gpt4_385a5000,temporal-reasoning,Tomatoes,Marigolds,wrong
+rag,gpt4_18c2b244,temporal-reasoning,"First, I used a Buy One Get One Free coupon on Luvs diapers at Walmart. Then, I redeemed $12 cashback for a $10 Amazon gift card from Ibotta. Finally, I signed up for the rewards program at ShopRite.","1. I used a Buy One Get One Free coupon on Luvs diapers at Walmart, 2. I redeemed $12 cashback for a $10 Amazon gift card from Ibotta, 3. I signed up for the rewards program at ShopRite.",correct
+rag,gpt4_f420262c,temporal-reasoning,"JetBlue, Delta, United, American Airlines","American Airlines, United Airlines, Delta, Spirit Airlines.",wrong
+rag,gpt4_d31cdae3,temporal-reasoning,The family road trip across the American Southwest,The family road trip across the American Southwest.,correct
+rag,0db4c65d,temporal-reasoning,18 days. 19 days (including the last day) is also acceptable.,49 days,wrong
+rag,e4e14d04,temporal-reasoning,Two weeks,unknown,abstained
+rag,gpt4_4ef30696,temporal-reasoning,1 day. 2 days (including the last day) is also acceptable.,16 days,wrong
+rag,f0853d11,temporal-reasoning,14 days. 8 days (including the last day) is also acceptable.,16 days,wrong
+rag,c8090214,temporal-reasoning,7 days. 8 days (including the last day) is also acceptable.,unknown,abstained
+rag,gpt4_a1b77f9c,temporal-reasoning,"2 weeks for 'The Nightingale', 4 weeks for 'Sapiens: A Brief History of Humankind', and 2 weeks for 'The Power', so a total of 8 weeks.",unknown,abstained
+rag,bcbe585f,temporal-reasoning,4,0,wrong
+rag,d01c6aa8,temporal-reasoning,27,unknown,abstained
+rag,9a707b81,temporal-reasoning,21 days. 22 days (including the last day) is also acceptable.,unknown,abstained
+rag,gpt4_98f46fc6,temporal-reasoning,I participated in the charity bake sale first.,The charity bake sale.,correct
+rag,gpt4_2312f94c,temporal-reasoning,Samsung Galaxy S22,Dell XPS 13,wrong
+rag,a3838d2b,temporal-reasoning,4,unknown,abstained
+rag,dcfa8644,temporal-reasoning,14 days. 15 days (including the last day) is also acceptable.,14 days,correct
+rag,b29f3365,temporal-reasoning,Four weeks,unknown,abstained
+rag,gpt4_468eb064,temporal-reasoning,Emma,unknown,abstained
+rag,gpt4_21adecb5,temporal-reasoning,6 months,unknown,abstained
+rag,gpt4_61e13b3c,temporal-reasoning,3 weeks,2 weeks,wrong
+rag,gpt4_70e84552,temporal-reasoning,Fixing the fence,Trimming the goats' hooves,wrong
+rag,gpt4_fe651585,temporal-reasoning,Alex,Alex,correct
+rag,gpt4_8279ba03,temporal-reasoning,a smoker,unknown,abstained
+rag,bbf86515,temporal-reasoning,4 days.,unknown,abstained
+rag,gpt4_213fd887,temporal-reasoning,volleyball league,The charity 5K run.,wrong
+rag,gpt4_4929293a,temporal-reasoning,Michael's engagement party,Michael's engagement party,correct
+rag,gpt4_f49edff3,temporal-reasoning,"First, I helped my friend prepare the nursery, then I helped my cousin pick out stuff for her baby shower, and lastly, I ordered a customized phone case for my friend's birthday.",unknown,abstained
+rag,gpt4_e072b769,temporal-reasoning,3 weeks ago,unknown,abstained
+rag,gpt4_0a05b494,temporal-reasoning,the woman selling jam at the farmer's market,The tourist from Australia,wrong
+rag,gpt4_59149c77,temporal-reasoning,7 days. 8 days (including the last day) is also acceptable.,unknown,abstained
+rag,gpt4_b4a80587,temporal-reasoning,The arrival of the new prime lens,The arrival of the new prime lens.,correct
+rag,gpt4_d6585ce8,temporal-reasoning,"The order of the concerts I attended is: 1. Billie Eilish concert at the Wells Fargo Center in Philly, 2. Free outdoor concert series in the park, 3. Music festival in Brooklyn, 4. Jazz night at a local bar, 5. Queen + Adam Lambert concert at the Prudential Center in Newark, NJ.",unknown,abstained
+rag,gpt4_7bc6cf22,temporal-reasoning,12 days ago. 13 days (including the last day) is also acceptable.,unknown,abstained
+rag,982b5123,temporal-reasoning,Five months ago,Three months,wrong
+rag,gpt4_468eb063,temporal-reasoning,9 days ago. 10 days (including the last day) is also acceptable.,unknown,abstained
+rag,gpt4_6dc9b45b,temporal-reasoning,4 months ago,unknown,abstained
+rag,gpt4_a2d1d1f6,temporal-reasoning,3 days ago. 4 days (including the last day) is also acceptable.,unknown,abstained
+rag,gpt4_7a0daae1,temporal-reasoning,1 week,unknown,abstained
+rag,gpt4_4edbafa2,temporal-reasoning,June 3rd,June 10th,wrong
+rag,gpt4_fa19884c,temporal-reasoning,6 days. 7 days (including the last day) is also acceptable.,unknown,abstained
+rag,cc6d1ec1,temporal-reasoning,Two months,about three months,wrong
+rag,a3045048,temporal-reasoning,7 days. 8 days (including the last day) is also acceptable.,5 days,wrong
+rag,gpt4_7f6b06db,temporal-reasoning,"I went on a day hike to Muir Woods National Monument with my family, then I went on a road trip with friends to Big Sur and Monterey, and finally I started my solo camping trip to Yosemite National Park.","1. Big Sur and Monterey, 2. Yosemite, 3. Muir Woods.",wrong
+rag,gpt4_b5700ca0,temporal-reasoning,the Episcopal Church,The Episcopal Church,correct
+rag,gpt4_2c50253f,temporal-reasoning,6:45 AM,7:00 AM,wrong
+rag,6e984301,temporal-reasoning,3,6 weeks,wrong
+rag,6a1eabeb,knowledge-update,25 minutes and 50 seconds (or 25:50),25:50,correct
+rag,6aeb4375,knowledge-update,four,4,correct
+rag,830ce83f,knowledge-update,the suburbs,unknown,abstained
+rag,852ce960,knowledge-update,"$400,000","$400,000",correct
+rag,945e3d21,knowledge-update,Three times a week.,Three times a week.,correct
+rag,d7c942c3,knowledge-update,Yes.,Yes.,correct
+rag,71315a70,knowledge-update,10-12 hours,10-12 hours,correct
+rag,89941a93,knowledge-update,4,4,correct
+rag,ce6d2d27,knowledge-update,Friday,Friday,correct
+rag,9ea5eabc,knowledge-update,Paris,Paris,correct
+rag,07741c44,knowledge-update,under my bed,Under my bed,correct
+rag,a1eacc2a,knowledge-update,seven,Seven,correct
+rag,184da446,knowledge-update,220,220,correct
+rag,031748ae,knowledge-update,"When you just started your new role as Senior Software Engineer, you led 4 engineers. Now, you lead 5 engineers","I led 4 engineers when I started, and I now lead 5 engineers.",correct
+rag,4d6b87c8,knowledge-update,25,25,correct
+rag,0f05491a,knowledge-update,120,120 stars,correct
+rag,08e075c7,knowledge-update,9 months,9 months,correct
+rag,f9e8c073,knowledge-update,five,five,correct
+rag,41698283,knowledge-update,a 70-200mm zoom lens,50mm prime lens,wrong
+rag,2698e78f,knowledge-update,every week,Every week.,correct
+rag,b6019101,knowledge-update,5,5,correct
+rag,45dc21b6,knowledge-update,3,two,wrong
+rag,5a4f22c0,knowledge-update,TechCorp,TechCorp,correct
+rag,6071bd76,knowledge-update,You switched to less water (5 ounces) per tablespoon of coffee.,unknown,abstained
+rag,e493bb7c,knowledge-update,in my bedroom,Above the bed in the bedroom.,correct
+rag,618f13b2,knowledge-update,six,Six times,correct
+rag,72e3ee87,knowledge-update,50,50,correct
+rag,c4ea545c,knowledge-update,Yes,No.,wrong
+rag,01493427,knowledge-update,25,25,correct
+rag,6a27ffc2,knowledge-update,30,30,correct
+rag,2133c1b5,knowledge-update,3 months,3 months,correct
+rag,18bc8abd,knowledge-update,Kansas City Masterpiece,Kansas City Masterpiece,correct
+rag,db467c8c,knowledge-update,nine months,Nine months,correct
+rag,7a87bd0c,knowledge-update,4 weeks,4 weeks,correct
+rag,e61a7584,knowledge-update,9 months,9 months,correct
+rag,1cea1afa,knowledge-update,600,600,correct
+rag,ed4ddc30,knowledge-update,20,20 dozen,correct
+rag,8fb83627,knowledge-update,Five,3,wrong
+rag,b01defab,knowledge-update,Yes,Yes,correct
+rag,0e4e4c46,knowledge-update,132 points,132 points,correct
+rag,4b24c848,knowledge-update,five,five,correct
+rag,7e974930,knowledge-update,$420,$420,correct
+rag,603deb26,knowledge-update,10,10 times,correct
+rag,59524333,knowledge-update,6:00 pm,6:00 pm,correct
+rag,5831f84d,knowledge-update,15,12,wrong
+rag,affe2881,knowledge-update,32,32,correct
+rag,50635ada,knowledge-update,Premier Silver,Premier Silver,correct
+rag,e66b632c,knowledge-update,27 minutes and 45 seconds,26 minutes and 30 seconds,wrong
+rag,0ddfec37,knowledge-update,15,15,correct
+rag,f685340e,knowledge-update,"Previously, you play tennis with your friends at the local park every week (on Sunday). Currently, you play tennis every other week (on Sunday).","Previously: every other week.
+Now: every other week.",wrong
+rag,cc5ded98,knowledge-update,about two hours,Two hours,correct
+rag,dfde3500,knowledge-update,Wednesday,Wednesday,correct
+rag,69fee5aa,knowledge-update,38,38,correct
+rag,7401057b,knowledge-update,Two,Two free night's stays.,correct
+rag,cf22b7bf,knowledge-update,10 pounds,10 pounds,correct
+rag,a2f3aa27,knowledge-update,1300,Close to 1300,wrong
+rag,c7dc5443,knowledge-update,5-2,5-2,correct
+rag,06db6396,knowledge-update,5,5,correct
+rag,3ba21379,knowledge-update,Ford F-150 pickup truck,Ford F-150 pickup truck model,correct
+rag,9bbe84a2,knowledge-update,level 100,level 100,correct
+rag,10e09553,knowledge-update,7,7,correct
+rag,dad224aa,knowledge-update,7:30 am,8:30 am,wrong
+rag,ba61f0b9,knowledge-update,6,6,correct
+rag,42ec0761,knowledge-update,Yes,"Yes, you have a spare screwdriver.",correct
+rag,5c40ec5b,knowledge-update,We've met up twice.,Twice,correct
+rag,c6853660,knowledge-update,You increased the limit (from one cup to two cups),Increase,correct
+rag,26bdc477,knowledge-update,five,Five trips,correct
+rag,0977f2af,knowledge-update,Instant Pot,unknown,abstained
+rag,89941a94,knowledge-update,Yes. (You have a road bike too.),No.,wrong
+rag,07741c45,knowledge-update,in a shoe rack in my closet,Under my bed.,wrong
+rag,gpt4_68e94287,temporal-reasoning,You posted a recipe for vegan chili on Instagram using the hashtag #FoodieAdventures first.,Your post about the vegan chili recipe.,correct
+mem0,6a1eabeb,knowledge-update,25 minutes and 50 seconds (or 25:50),25:50,correct
+mem0,6aeb4375,knowledge-update,four,4,correct
+mem0,830ce83f,knowledge-update,the suburbs,the suburbs,correct
+mem0,852ce960,knowledge-update,"$400,000","$400,000",correct
+mem0,945e3d21,knowledge-update,Three times a week.,"Three times a week (Tuesday, Thursday, Friday).",correct
+mem0,d7c942c3,knowledge-update,Yes.,No.,wrong
+mem0,71315a70,knowledge-update,10-12 hours,10-12 hours,correct
+mem0,89941a93,knowledge-update,4,4,correct
+mem0,ce6d2d27,knowledge-update,Friday,Fridays,correct
+mem0,9ea5eabc,knowledge-update,Paris,Hawaii,wrong
+mem0,07741c44,knowledge-update,under my bed,Under the bed,correct
+mem0,a1eacc2a,knowledge-update,seven,7,correct
+mem0,184da446,knowledge-update,220,220,correct
+mem0,031748ae,knowledge-update,"When you just started your new role as Senior Software Engineer, you led 4 engineers. Now, you lead 5 engineers",unknown,abstained
+mem0,4d6b87c8,knowledge-update,25,25,correct
+mem0,0f05491a,knowledge-update,120,120 stars,correct
+mem0,08e075c7,knowledge-update,9 months,9 months,correct
+mem0,f9e8c073,knowledge-update,five,5 sessions,correct
+mem0,41698283,knowledge-update,a 70-200mm zoom lens,50mm prime lens,wrong
+mem0,2698e78f,knowledge-update,every week,Every week.,correct
+mem0,b6019101,knowledge-update,5,5,correct
+mem0,45dc21b6,knowledge-update,3,3,correct
+mem0,5a4f22c0,knowledge-update,TechCorp,TechCorp,correct
+mem0,6071bd76,knowledge-update,You switched to less water (5 ounces) per tablespoon of coffee.,unknown,abstained
+mem0,e493bb7c,knowledge-update,in my bedroom,In the bedroom.,correct
+mem0,618f13b2,knowledge-update,six,unknown,abstained
+mem0,72e3ee87,knowledge-update,50,50,correct
+mem0,c4ea545c,knowledge-update,Yes,unknown,abstained
+mem0,01493427,knowledge-update,25,25,correct
+mem0,6a27ffc2,knowledge-update,30,30,correct
+mem0,2133c1b5,knowledge-update,3 months,3 months,correct
+mem0,18bc8abd,knowledge-update,Kansas City Masterpiece,Kansas City Masterpiece,correct
+mem0,db467c8c,knowledge-update,nine months,They have overstayed their visa by nine months.,correct
+mem0,7a87bd0c,knowledge-update,4 weeks,4 weeks,correct
+mem0,e61a7584,knowledge-update,9 months,About 9 months.,correct
+mem0,1cea1afa,knowledge-update,600,600,correct
+mem0,ed4ddc30,knowledge-update,20,20 dozen,correct
+mem0,8fb83627,knowledge-update,Five,5,correct
+mem0,b01defab,knowledge-update,Yes,Yes.,correct
+mem0,0e4e4c46,knowledge-update,132 points,132 points,correct
+mem0,4b24c848,knowledge-update,five,5,correct
+mem0,7e974930,knowledge-update,$420,$420,correct
+mem0,603deb26,knowledge-update,10,10 times,correct
+mem0,59524333,knowledge-update,6:00 pm,6:00 pm,correct
+mem0,5831f84d,knowledge-update,15,15,correct
+mem0,affe2881,knowledge-update,32,32,correct
+mem0,50635ada,knowledge-update,Premier Silver,unknown,abstained
+mem0,e66b632c,knowledge-update,27 minutes and 45 seconds,26 minutes and 30 seconds,wrong
+mem0,0ddfec37,knowledge-update,15,20,wrong
+mem0,f685340e,knowledge-update,"Previously, you play tennis with your friends at the local park every week (on Sunday). Currently, you play tennis every other week (on Sunday).",Previously: unknown. Now: every other week.,wrong
+mem0,cc5ded98,knowledge-update,about two hours,About two hours each day.,correct
+mem0,dfde3500,knowledge-update,Wednesday,Wednesday,correct
+mem0,69fee5aa,knowledge-update,38,37,wrong
+mem0,7401057b,knowledge-update,Two,Two,correct
+mem0,cf22b7bf,knowledge-update,10 pounds,10 pounds,correct
+mem0,a2f3aa27,knowledge-update,1300,Nearly 1300 followers,wrong
+mem0,c7dc5443,knowledge-update,5-2,5-2,correct
+mem0,06db6396,knowledge-update,5,5,correct
+mem0,3ba21379,knowledge-update,Ford F-150 pickup truck,Ford Mustang Shelby GT350R,wrong
+mem0,9bbe84a2,knowledge-update,level 100,unknown,abstained
+mem0,10e09553,knowledge-update,7,7,correct
+mem0,dad224aa,knowledge-update,7:30 am,7:30 am,correct
+mem0,ba61f0b9,knowledge-update,6,There are 7 women on the team (6 named women plus one other).,wrong
+mem0,42ec0761,knowledge-update,Yes,"Yes, you have a spare screwdriver for laptop maintenance.",correct
+mem0,5c40ec5b,knowledge-update,We've met up twice.,Twice,correct
+mem0,c6853660,knowledge-update,You increased the limit (from one cup to two cups),Increased,correct
+mem0,26bdc477,knowledge-update,five,3,wrong
+mem0,0977f2af,knowledge-update,Instant Pot,unknown,abstained
+mem0,89941a94,knowledge-update,Yes. (You have a road bike too.),"Yes, you have a road bike.",correct
+mem0,07741c45,knowledge-update,in a shoe rack in my closet,In a shoe rack.,wrong
+mem0,gpt4_68e94287,temporal-reasoning,You posted a recipe for vegan chili on Instagram using the hashtag #FoodieAdventures first.,Your post about the vegan chili recipe happened first.,correct
+mem0,gpt4_2f56ae70,temporal-reasoning,Disney+,Apple TV+,wrong
+mem0,2ebe6c92,temporal-reasoning,'The Nightingale' by Kristin Hannah,unknown,abstained
+mem0,0bc8ad92,temporal-reasoning,5,3 months,wrong
+mem0,gpt4_ec93e27f,temporal-reasoning,train,Train,correct
+mem0,2a1811e2,temporal-reasoning,21 days. 22 days (including the last day) is also acceptable.,30 days,wrong
+mem0,08f4fc43,temporal-reasoning,30 days. 31 days (including the last day) is also acceptable.,30 days,correct
+mem0,gpt4_7ca326fa,temporal-reasoning,"Emma graduated first, followed by Rachel and then Alex.","Emma, Rachel, Alex",correct
+mem0,gpt4_74aed68e,temporal-reasoning,29 days. 30 days (including the last day) is also acceptable.,0,wrong
+mem0,0bb5a684,temporal-reasoning,7 days. 8 days (including the last day) is also acceptable.,3 days,wrong
+mem0,gpt4_7ddcf75f,temporal-reasoning,3 days ago. 4 days (including the last day) is also acceptable.,unknown,abstained
+mem0,gpt4_65aabe59,temporal-reasoning,Smart thermostat,The smart thermostat.,correct
+mem0,gpt4_45189cb4,temporal-reasoning,"First, I attended a NBA game at the Staples Center, then I watched the College Football National Championship game, and finally, I watched the NFL playoffs.","1. Lakers vs. Chicago Bulls, 2. College Football National Championship (Georgia vs. Alabama), 3. Kansas City Chiefs vs. Buffalo Bills.",correct
+mem0,gpt4_385a5000,temporal-reasoning,Tomatoes,The tomatoes.,correct
+mem0,gpt4_18c2b244,temporal-reasoning,"First, I used a Buy One Get One Free coupon on Luvs diapers at Walmart. Then, I redeemed $12 cashback for a $10 Amazon gift card from Ibotta. Finally, I signed up for the rewards program at ShopRite.","1. I used a Buy One Get One Free coupon on Luvs diapers at Walmart (2023-04-01)
+2. I redeemed $12 cashback for a $10 Amazon gift card from Ibotta (2023-04-10)
+3. I signed up for the rewards program at ShopRite (2023-04-15)",correct
+mem0,gpt4_f420262c,temporal-reasoning,"JetBlue, Delta, United, American Airlines","JetBlue, United Airlines, American Airlines, Delta.",wrong
+mem0,gpt4_d31cdae3,temporal-reasoning,The family road trip across the American Southwest,The family road trip across the American Southwest.,correct
+mem0,0db4c65d,temporal-reasoning,18 days. 19 days (including the last day) is also acceptable.,unknown,abstained
+mem0,e4e14d04,temporal-reasoning,Two weeks,Three weeks,wrong
+mem0,gpt4_4ef30696,temporal-reasoning,1 day. 2 days (including the last day) is also acceptable.,unknown,abstained
+mem0,f0853d11,temporal-reasoning,14 days. 8 days (including the last day) is also acceptable.,14 days,correct
+mem0,c8090214,temporal-reasoning,7 days. 8 days (including the last day) is also acceptable.,unknown,abstained
+mem0,gpt4_a1b77f9c,temporal-reasoning,"2 weeks for 'The Nightingale', 4 weeks for 'Sapiens: A Brief History of Humankind', and 2 weeks for 'The Power', so a total of 8 weeks.",unknown,abstained
+mem0,bcbe585f,temporal-reasoning,4,unknown,abstained
+mem0,d01c6aa8,temporal-reasoning,27,unknown,abstained
+mem0,9a707b81,temporal-reasoning,21 days. 22 days (including the last day) is also acceptable.,35 days ago,wrong
+mem0,gpt4_98f46fc6,temporal-reasoning,I participated in the charity bake sale first.,The charity bake sale.,correct
+mem0,gpt4_2312f94c,temporal-reasoning,Samsung Galaxy S22,Dell XPS 13,wrong
+mem0,a3838d2b,temporal-reasoning,4,2,wrong
+mem0,dcfa8644,temporal-reasoning,14 days. 15 days (including the last day) is also acceptable.,14 days,correct
+mem0,b29f3365,temporal-reasoning,Four weeks,Six weeks,wrong
+mem0,gpt4_468eb064,temporal-reasoning,Emma,Emma,correct
+mem0,gpt4_21adecb5,temporal-reasoning,6 months,unknown,abstained
+mem0,gpt4_61e13b3c,temporal-reasoning,3 weeks,1 week,wrong
+mem0,gpt4_70e84552,temporal-reasoning,Fixing the fence,Trimming the goats' hooves,wrong
+mem0,gpt4_fe651585,temporal-reasoning,Alex,unknown,abstained
+mem0,gpt4_8279ba03,temporal-reasoning,a smoker,Anker portable power bank,wrong
+mem0,bbf86515,temporal-reasoning,4 days.,4 days,correct
+mem0,gpt4_213fd887,temporal-reasoning,volleyball league,unknown,abstained
+mem0,gpt4_4929293a,temporal-reasoning,Michael's engagement party,Michael's engagement party,correct
+mem0,gpt4_f49edff3,temporal-reasoning,"First, I helped my friend prepare the nursery, then I helped my cousin pick out stuff for her baby shower, and lastly, I ordered a customized phone case for my friend's birthday.","The day I helped my friend prepare the nursery, the day I helped my cousin pick out stuff for her baby shower, and the day I ordered a customized phone case for my friend's birthday.",correct
+mem0,gpt4_e072b769,temporal-reasoning,3 weeks ago,unknown,abstained
+mem0,gpt4_0a05b494,temporal-reasoning,the woman selling jam at the farmer's market,The tourist from Australia.,wrong
+mem0,gpt4_59149c77,temporal-reasoning,7 days. 8 days (including the last day) is also acceptable.,7 days,correct
+mem0,gpt4_b4a80587,temporal-reasoning,The arrival of the new prime lens,unknown,abstained
+mem0,gpt4_d6585ce8,temporal-reasoning,"The order of the concerts I attended is: 1. Billie Eilish concert at the Wells Fargo Center in Philly, 2. Free outdoor concert series in the park, 3. Music festival in Brooklyn, 4. Jazz night at a local bar, 5. Queen + Adam Lambert concert at the Prudential Center in Newark, NJ.","1. Billie Eilish concert at the Wells Fargo Center (2023-03-18)
+2. Queen live with Adam Lambert at the Prudential Center (2023-04-15)",wrong
+mem0,gpt4_7bc6cf22,temporal-reasoning,12 days ago. 13 days (including the last day) is also acceptable.,unknown,abstained
+mem0,982b5123,temporal-reasoning,Five months ago,unknown,abstained
+mem0,gpt4_468eb063,temporal-reasoning,9 days ago. 10 days (including the last day) is also acceptable.,10 days ago,correct
+mem0,gpt4_6dc9b45b,temporal-reasoning,4 months ago,4 months ago,correct
+mem0,gpt4_a2d1d1f6,temporal-reasoning,3 days ago. 4 days (including the last day) is also acceptable.,unknown,abstained
+mem0,gpt4_7a0daae1,temporal-reasoning,1 week,unknown,abstained
+mem0,gpt4_4edbafa2,temporal-reasoning,June 3rd,June 3rd,correct
+mem0,gpt4_fa19884c,temporal-reasoning,6 days. 7 days (including the last day) is also acceptable.,30 days,wrong
+mem0,cc6d1ec1,temporal-reasoning,Two months,About three months.,wrong
+mem0,a3045048,temporal-reasoning,7 days. 8 days (including the last day) is also acceptable.,unknown,abstained
+mem0,gpt4_7f6b06db,temporal-reasoning,"I went on a day hike to Muir Woods National Monument with my family, then I went on a road trip with friends to Big Sur and Monterey, and finally I started my solo camping trip to Yosemite National Park.","1. Road trip to Big Sur and Monterey
+2. Trip to Dubai and Abu Dhabi
+3. Solo camping trip to Yosemite National Park",wrong
+mem0,gpt4_b5700ca0,temporal-reasoning,the Episcopal Church,The Episcopal Church,correct
+mem0,gpt4_2c50253f,temporal-reasoning,6:45 AM,7:00 AM,wrong
+mem0,6e984301,temporal-reasoning,3,unknown,abstained
+mem0_add,6a1eabeb,knowledge-update,25 minutes and 50 seconds (or 25:50),27:12,wrong
+mem0_add,6aeb4375,knowledge-update,four,4,correct
+mem0_add,830ce83f,knowledge-update,the suburbs,The suburbs,correct
+mem0_add,852ce960,knowledge-update,"$400,000","$400,000",correct
+mem0_add,945e3d21,knowledge-update,Three times a week.,"Three times a week (Tuesday, Thursday, Friday).",correct
+mem0_add,d7c942c3,knowledge-update,Yes.,No.,wrong
+mem0_add,71315a70,knowledge-update,10-12 hours,10-12 hours,correct
+mem0_add,89941a93,knowledge-update,4,4,correct
+mem0_add,ce6d2d27,knowledge-update,Friday,Friday,correct
+mem0_add,9ea5eabc,knowledge-update,Paris,Hawaii,wrong
+mem0_add,07741c44,knowledge-update,under my bed,Under the bed,correct
+mem0_add,a1eacc2a,knowledge-update,seven,7,correct
+mem0_add,184da446,knowledge-update,220,220,correct
+mem0_add,031748ae,knowledge-update,"When you just started your new role as Senior Software Engineer, you led 4 engineers. Now, you lead 5 engineers","I led 4 engineers when I started, and I lead 5 engineers now.",correct
+mem0_add,4d6b87c8,knowledge-update,25,25,correct
+mem0_add,0f05491a,knowledge-update,120,120 stars,correct
+mem0_add,08e075c7,knowledge-update,9 months,9 months,correct
+mem0_add,f9e8c073,knowledge-update,five,3 sessions,wrong
+mem0_add,41698283,knowledge-update,a 70-200mm zoom lens,50mm prime lens,wrong
+mem0_add,2698e78f,knowledge-update,every week,Every week.,correct
+mem0_add,b6019101,knowledge-update,5,5,correct
+mem0_add,45dc21b6,knowledge-update,3,3,correct
+mem0_add,5a4f22c0,knowledge-update,TechCorp,TechCorp,correct
+mem0_add,6071bd76,knowledge-update,You switched to less water (5 ounces) per tablespoon of coffee.,You switched to less water per tablespoon of coffee.,correct
+mem0_add,e493bb7c,knowledge-update,in my bedroom,In the bedroom.,correct
+mem0_add,618f13b2,knowledge-update,six,6 times,correct
+mem0_add,72e3ee87,knowledge-update,50,50,correct
+mem0_add,c4ea545c,knowledge-update,Yes,Yes.,correct
+mem0_add,01493427,knowledge-update,25,25,correct
+mem0_add,6a27ffc2,knowledge-update,30,30,correct
+mem0_add,2133c1b5,knowledge-update,3 months,3 months,correct
+mem0_add,18bc8abd,knowledge-update,Kansas City Masterpiece,Kansas City Masterpiece,correct
+mem0_add,db467c8c,knowledge-update,nine months,Nine months,correct
+mem0_add,7a87bd0c,knowledge-update,4 weeks,4 weeks,correct
+mem0_add,e61a7584,knowledge-update,9 months,About 9 months.,correct
+mem0_add,1cea1afa,knowledge-update,600,600,correct
+mem0_add,ed4ddc30,knowledge-update,20,20 dozen,correct
+mem0_add,8fb83627,knowledge-update,Five,5,correct
+mem0_add,b01defab,knowledge-update,Yes,Yes.,correct
+mem0_add,0e4e4c46,knowledge-update,132 points,132,correct
+mem0_add,4b24c848,knowledge-update,five,5,correct
+mem0_add,7e974930,knowledge-update,$420,$420,correct
+mem0_add,603deb26,knowledge-update,10,10,correct
+mem0_add,59524333,knowledge-update,6:00 pm,6:00 pm,correct
+mem0_add,5831f84d,knowledge-update,15,15,correct
+mem0_add,affe2881,knowledge-update,32,32,correct
+mem0_add,50635ada,knowledge-update,Premier Silver,Premier Silver,correct
+mem0_add,e66b632c,knowledge-update,27 minutes and 45 seconds,26 minutes and 30 seconds,wrong
+mem0_add,0ddfec37,knowledge-update,15,unknown,abstained
+mem0_add,f685340e,knowledge-update,"Previously, you play tennis with your friends at the local park every week (on Sunday). Currently, you play tennis every other week (on Sunday).",Previously: weekly; Now: every other week.,correct
+mem0_add,cc5ded98,knowledge-update,about two hours,About two hours each day.,correct
+mem0_add,dfde3500,knowledge-update,Wednesday,Wednesday,correct
+mem0_add,69fee5aa,knowledge-update,38,37,wrong
+mem0_add,7401057b,knowledge-update,Two,Two free nights.,correct
+mem0_add,cf22b7bf,knowledge-update,10 pounds,10 pounds,correct
+mem0_add,a2f3aa27,knowledge-update,1300,Nearly 1300 followers,wrong
+mem0_add,c7dc5443,knowledge-update,5-2,5-2,correct
+mem0_add,06db6396,knowledge-update,5,5,correct
+mem0_add,3ba21379,knowledge-update,Ford F-150 pickup truck,Ford Mustang Shelby GT350R model,wrong
+mem0_add,9bbe84a2,knowledge-update,level 100,level 100,correct
+mem0_add,10e09553,knowledge-update,7,7,correct
+mem0_add,dad224aa,knowledge-update,7:30 am,7:30 am,correct
+mem0_add,ba61f0b9,knowledge-update,6,6,correct
+mem0_add,42ec0761,knowledge-update,Yes,"Yes, you have a spare screwdriver for laptop maintenance.",correct
+mem0_add,5c40ec5b,knowledge-update,We've met up twice.,Twice,correct
+mem0_add,c6853660,knowledge-update,You increased the limit (from one cup to two cups),Increased,correct
+mem0_add,26bdc477,knowledge-update,five,3,wrong
+mem0_add,0977f2af,knowledge-update,Instant Pot,unknown,abstained
+mem0_add,89941a94,knowledge-update,Yes. (You have a road bike too.),"Yes, you have a road bike.",correct
+mem0_add,07741c45,knowledge-update,in a shoe rack in my closet,In a shoe rack.,wrong
+mem0_add,gpt4_68e94287,temporal-reasoning,You posted a recipe for vegan chili on Instagram using the hashtag #FoodieAdventures first.,Your post about the vegan chili recipe happened first.,correct
+mem0_add,gpt4_2f56ae70,temporal-reasoning,Disney+,Apple TV+,wrong
+mem0_add,2ebe6c92,temporal-reasoning,'The Nightingale' by Kristin Hannah,The Nightingale,correct
+mem0_add,0bc8ad92,temporal-reasoning,5,1 month,wrong
+mem0_add,gpt4_ec93e27f,temporal-reasoning,train,train,correct
+mem0_add,2a1811e2,temporal-reasoning,21 days. 22 days (including the last day) is also acceptable.,13 days,wrong
+mem0_add,08f4fc43,temporal-reasoning,30 days. 31 days (including the last day) is also acceptable.,30 days,correct
+mem0_add,gpt4_7ca326fa,temporal-reasoning,"Emma graduated first, followed by Rachel and then Alex.","Emma, Rachel, and Alex graduated at the same time (late May/early June 2022).",wrong
+mem0_add,gpt4_74aed68e,temporal-reasoning,29 days. 30 days (including the last day) is also acceptable.,0 days,wrong
+mem0_add,0bb5a684,temporal-reasoning,7 days. 8 days (including the last day) is also acceptable.,3 days,wrong
+mem0_add,gpt4_7ddcf75f,temporal-reasoning,3 days ago. 4 days (including the last day) is also acceptable.,unknown,abstained
+mem0_add,gpt4_65aabe59,temporal-reasoning,Smart thermostat,The mesh network system.,wrong
+mem0_add,gpt4_45189cb4,temporal-reasoning,"First, I attended a NBA game at the Staples Center, then I watched the College Football National Championship game, and finally, I watched the NFL playoffs.","1. College Football National Championship, 2. Lakers vs. Chicago Bulls.",wrong
+mem0_add,gpt4_385a5000,temporal-reasoning,Tomatoes,The tomatoes.,correct
+mem0_add,gpt4_18c2b244,temporal-reasoning,"First, I used a Buy One Get One Free coupon on Luvs diapers at Walmart. Then, I redeemed $12 cashback for a $10 Amazon gift card from Ibotta. Finally, I signed up for the rewards program at ShopRite.","1. I used a Buy One Get One Free coupon on Luvs diapers at Walmart (2023-04-01)
+2. I redeemed $12 cashback for a $10 Amazon gift card from Ibotta (2023-04-10)
+3. I signed up for the rewards program at ShopRite (2023-04-15)",correct
+mem0_add,gpt4_f420262c,temporal-reasoning,"JetBlue, Delta, United, American Airlines","JetBlue, American Airlines, United Airlines, Spirit Airlines, Delta.",wrong
+mem0_add,gpt4_d31cdae3,temporal-reasoning,The family road trip across the American Southwest,unknown,abstained
+mem0_add,0db4c65d,temporal-reasoning,18 days. 19 days (including the last day) is also acceptable.,unknown,abstained
+mem0_add,e4e14d04,temporal-reasoning,Two weeks,Three weeks,wrong
+mem0_add,gpt4_4ef30696,temporal-reasoning,1 day. 2 days (including the last day) is also acceptable.,11 days,wrong
+mem0_add,f0853d11,temporal-reasoning,14 days. 8 days (including the last day) is also acceptable.,14 days,correct
+mem0_add,c8090214,temporal-reasoning,7 days. 8 days (including the last day) is also acceptable.,unknown,abstained
+mem0_add,gpt4_a1b77f9c,temporal-reasoning,"2 weeks for 'The Nightingale', 4 weeks for 'Sapiens: A Brief History of Humankind', and 2 weeks for 'The Power', so a total of 8 weeks.",unknown,abstained
+mem0_add,bcbe585f,temporal-reasoning,4,unknown,abstained
+mem0_add,d01c6aa8,temporal-reasoning,27,unknown,abstained
+mem0_add,9a707b81,temporal-reasoning,21 days. 22 days (including the last day) is also acceptable.,35 days ago,wrong
+mem0_add,gpt4_98f46fc6,temporal-reasoning,I participated in the charity bake sale first.,The charity bake sale.,correct
+mem0_add,gpt4_2312f94c,temporal-reasoning,Samsung Galaxy S22,Dell XPS 13,wrong
+mem0_add,a3838d2b,temporal-reasoning,4,2,wrong
+mem0_add,dcfa8644,temporal-reasoning,14 days. 15 days (including the last day) is also acceptable.,14 days,correct
+mem0_add,b29f3365,temporal-reasoning,Four weeks,Six weeks,wrong
+mem0_add,gpt4_468eb064,temporal-reasoning,Emma,Emma,correct
+mem0_add,gpt4_21adecb5,temporal-reasoning,6 months,unknown,abstained
+mem0_add,gpt4_61e13b3c,temporal-reasoning,3 weeks,2 weeks,wrong
+mem0_add,gpt4_70e84552,temporal-reasoning,Fixing the fence,unknown,abstained
+mem0_add,gpt4_fe651585,temporal-reasoning,Alex,Alex,correct
+mem0_add,gpt4_8279ba03,temporal-reasoning,a smoker,Anker portable power bank,wrong
+mem0_add,bbf86515,temporal-reasoning,4 days.,4 days,correct
+mem0_add,gpt4_213fd887,temporal-reasoning,volleyball league,The charity 5K run.,wrong
+mem0_add,gpt4_4929293a,temporal-reasoning,Michael's engagement party,Michael's engagement party,correct
+mem0_add,gpt4_f49edff3,temporal-reasoning,"First, I helped my friend prepare the nursery, then I helped my cousin pick out stuff for her baby shower, and lastly, I ordered a customized phone case for my friend's birthday.","The day I helped my friend prepare the nursery, the day I helped my cousin pick out stuff for her baby shower, and the day I ordered a customized phone case for my friend's birthday.",correct
+mem0_add,gpt4_e072b769,temporal-reasoning,3 weeks ago,unknown,abstained
+mem0_add,gpt4_0a05b494,temporal-reasoning,the woman selling jam at the farmer's market,The tourist from Australia.,wrong
+mem0_add,gpt4_59149c77,temporal-reasoning,7 days. 8 days (including the last day) is also acceptable.,7 days,correct
+mem0_add,gpt4_b4a80587,temporal-reasoning,The arrival of the new prime lens,unknown,abstained
+mem0_add,gpt4_d6585ce8,temporal-reasoning,"The order of the concerts I attended is: 1. Billie Eilish concert at the Wells Fargo Center in Philly, 2. Free outdoor concert series in the park, 3. Music festival in Brooklyn, 4. Jazz night at a local bar, 5. Queen + Adam Lambert concert at the Prudential Center in Newark, NJ.","1. Billie Eilish concert at the Wells Fargo Center (2023-03-18)
+2. Free outdoor concert series in the park (2023-03-25)
+3. Music festival in Brooklyn (2023-04-01)
+4. Queen live with Adam Lambert at the Prudential Center (2023-04-15)",wrong
+mem0_add,gpt4_7bc6cf22,temporal-reasoning,12 days ago. 13 days (including the last day) is also acceptable.,unknown,abstained
+mem0_add,982b5123,temporal-reasoning,Five months ago,3 months ago,wrong
+mem0_add,gpt4_468eb063,temporal-reasoning,9 days ago. 10 days (including the last day) is also acceptable.,10 days ago,correct
+mem0_add,gpt4_6dc9b45b,temporal-reasoning,4 months ago,4 months ago,correct
+mem0_add,gpt4_a2d1d1f6,temporal-reasoning,3 days ago. 4 days (including the last day) is also acceptable.,unknown,abstained
+mem0_add,gpt4_7a0daae1,temporal-reasoning,1 week,unknown,abstained
+mem0_add,gpt4_4edbafa2,temporal-reasoning,June 3rd,June 3rd,correct
+mem0_add,gpt4_fa19884c,temporal-reasoning,6 days. 7 days (including the last day) is also acceptable.,6 days,correct
+mem0_add,cc6d1ec1,temporal-reasoning,Two months,About three months.,wrong
+mem0_add,a3045048,temporal-reasoning,7 days. 8 days (including the last day) is also acceptable.,37 days,wrong
+mem0_add,gpt4_7f6b06db,temporal-reasoning,"I went on a day hike to Muir Woods National Monument with my family, then I went on a road trip with friends to Big Sur and Monterey, and finally I started my solo camping trip to Yosemite National Park.","1. Dubai and Abu Dhabi (April 2023)
+2. Yosemite National Park (May 2023)
+3. Big Sur and Monterey (May 2023)",wrong
+mem0_add,gpt4_b5700ca0,temporal-reasoning,the Episcopal Church,The Episcopal Church,correct
+mem0_add,gpt4_2c50253f,temporal-reasoning,6:45 AM,7:15 AM,wrong
+mem0_add,6e984301,temporal-reasoning,3,6 weeks,wrong
+oracle,6a1eabeb,knowledge-update,25 minutes and 50 seconds (or 25:50),25:50,correct
+oracle,6aeb4375,knowledge-update,four,Four,correct
+oracle,830ce83f,knowledge-update,the suburbs,The suburbs,correct
+oracle,852ce960,knowledge-update,"$400,000","$400,000",correct
+oracle,945e3d21,knowledge-update,Three times a week.,Three times a week.,correct
+oracle,d7c942c3,knowledge-update,Yes.,"Yes, she is using the same grocery list app as you.",correct
+oracle,71315a70,knowledge-update,10-12 hours,10-12 hours,correct
+oracle,89941a93,knowledge-update,4,4,correct
+oracle,ce6d2d27,knowledge-update,Friday,Fridays,correct
+oracle,9ea5eabc,knowledge-update,Paris,Paris,correct
+oracle,07741c44,knowledge-update,under my bed,Under my bed,correct
+oracle,a1eacc2a,knowledge-update,seven,7,correct
+oracle,184da446,knowledge-update,220,220,correct
+oracle,031748ae,knowledge-update,"When you just started your new role as Senior Software Engineer, you led 4 engineers. Now, you lead 5 engineers",I led 4 engineers when I started; I now lead 5 engineers.,correct
+oracle,4d6b87c8,knowledge-update,25,25,correct
+oracle,0f05491a,knowledge-update,120,120 stars,correct
+oracle,08e075c7,knowledge-update,9 months,9 months,correct
+oracle,f9e8c073,knowledge-update,five,Five sessions,correct
+oracle,41698283,knowledge-update,a 70-200mm zoom lens,70-200mm zoom lens,correct
+oracle,2698e78f,knowledge-update,every week,Every week.,correct
+oracle,b6019101,knowledge-update,5,5,correct
+oracle,45dc21b6,knowledge-update,3,3,correct
+oracle,5a4f22c0,knowledge-update,TechCorp,TechCorp,correct
+oracle,6071bd76,knowledge-update,You switched to less water (5 ounces) per tablespoon of coffee.,You switched to less water per tablespoon of coffee.,correct
+oracle,e493bb7c,knowledge-update,in my bedroom,Above the user's bed.,correct
+oracle,618f13b2,knowledge-update,six,Six times,correct
+oracle,72e3ee87,knowledge-update,50,50 episodes,correct
+oracle,c4ea545c,knowledge-update,Yes,Yes.,correct
+oracle,01493427,knowledge-update,25,25,correct
+oracle,6a27ffc2,knowledge-update,30,30,correct
+oracle,2133c1b5,knowledge-update,3 months,3 months,correct
+oracle,18bc8abd,knowledge-update,Kansas City Masterpiece,Kansas City Masterpiece,correct
+oracle,db467c8c,knowledge-update,nine months,Nine months,correct
+oracle,7a87bd0c,knowledge-update,4 weeks,4 weeks,correct
+oracle,e61a7584,knowledge-update,9 months,9 months,correct
+oracle,1cea1afa,knowledge-update,600,600,correct
+oracle,ed4ddc30,knowledge-update,20,20 dozen,correct
+oracle,8fb83627,knowledge-update,Five,5,correct
+oracle,b01defab,knowledge-update,Yes,Yes.,correct
+oracle,0e4e4c46,knowledge-update,132 points,132 points,correct
+oracle,4b24c848,knowledge-update,five,Five tops,correct
+oracle,7e974930,knowledge-update,$420,$420,correct
+oracle,603deb26,knowledge-update,10,10 times,correct
+oracle,59524333,knowledge-update,6:00 pm,6:00 pm,correct
+oracle,5831f84d,knowledge-update,15,15,correct
+oracle,affe2881,knowledge-update,32,32,correct
+oracle,50635ada,knowledge-update,Premier Silver,Premier Silver,correct
+oracle,e66b632c,knowledge-update,27 minutes and 45 seconds,26 minutes and 30 seconds,wrong
+oracle,0ddfec37,knowledge-update,15,15,correct
+oracle,f685340e,knowledge-update,"Previously, you play tennis with your friends at the local park every week (on Sunday). Currently, you play tennis every other week (on Sunday).",Previously: weekly; Now: every other week.,correct
+oracle,cc5ded98,knowledge-update,about two hours,Two hours.,correct
+oracle,dfde3500,knowledge-update,Wednesday,Wednesday,correct
+oracle,69fee5aa,knowledge-update,38,38,correct
+oracle,7401057b,knowledge-update,Two,Two free night's stays.,correct
+oracle,cf22b7bf,knowledge-update,10 pounds,10 pounds,correct
+oracle,a2f3aa27,knowledge-update,1300,Close to 1300,wrong
+oracle,c7dc5443,knowledge-update,5-2,5-2,correct
+oracle,06db6396,knowledge-update,5,5,correct
+oracle,3ba21379,knowledge-update,Ford F-150 pickup truck,Ford F-150 pickup truck,correct
+oracle,9bbe84a2,knowledge-update,level 100,Level 100,correct
+oracle,10e09553,knowledge-update,7,7,correct
+oracle,dad224aa,knowledge-update,7:30 am,7:30 am,correct
+oracle,ba61f0b9,knowledge-update,6,6,correct
+oracle,42ec0761,knowledge-update,Yes,Yes.,correct
+oracle,5c40ec5b,knowledge-update,We've met up twice.,Twice,correct
+oracle,c6853660,knowledge-update,You increased the limit (from one cup to two cups),Increased,correct
+oracle,26bdc477,knowledge-update,five,Five trips,correct
+oracle,0977f2af,knowledge-update,Instant Pot,Instant Pot,correct
+oracle,89941a94,knowledge-update,Yes. (You have a road bike too.),"Yes, you had a road bike.",correct
+oracle,07741c45,knowledge-update,in a shoe rack in my closet,In a shoe rack in my closet.,correct
+oracle,gpt4_68e94287,temporal-reasoning,You posted a recipe for vegan chili on Instagram using the hashtag #FoodieAdventures first.,Your post about the vegan chili recipe.,correct
+oracle,gpt4_2f56ae70,temporal-reasoning,Disney+,Disney+,correct
+oracle,2ebe6c92,temporal-reasoning,'The Nightingale' by Kristin Hannah,The Nightingale,correct
+oracle,0bc8ad92,temporal-reasoning,5,5 months,correct
+oracle,gpt4_ec93e27f,temporal-reasoning,train,Train,correct
+oracle,2a1811e2,temporal-reasoning,21 days. 22 days (including the last day) is also acceptable.,23 days,wrong
+oracle,08f4fc43,temporal-reasoning,30 days. 31 days (including the last day) is also acceptable.,30 days,correct
+oracle,gpt4_7ca326fa,temporal-reasoning,"Emma graduated first, followed by Rachel and then Alex.","1. Emma, 2. Rachel, 3. Alex",correct
+oracle,gpt4_74aed68e,temporal-reasoning,29 days. 30 days (including the last day) is also acceptable.,39 days,wrong
+oracle,0bb5a684,temporal-reasoning,7 days. 8 days (including the last day) is also acceptable.,7,correct
+oracle,gpt4_7ddcf75f,temporal-reasoning,3 days ago. 4 days (including the last day) is also acceptable.,3 days ago,correct
+oracle,gpt4_65aabe59,temporal-reasoning,Smart thermostat,The mesh network system.,wrong
+oracle,gpt4_45189cb4,temporal-reasoning,"First, I attended a NBA game at the Staples Center, then I watched the College Football National Championship game, and finally, I watched the NFL playoffs.","1. Lakers vs. Chicago Bulls, 2. College Football National Championship (Georgia vs. Alabama), 3. NFL Divisional Round (Kansas City Chiefs vs. Buffalo Bills).",correct
+oracle,gpt4_385a5000,temporal-reasoning,Tomatoes,Tomatoes,correct
+oracle,gpt4_18c2b244,temporal-reasoning,"First, I used a Buy One Get One Free coupon on Luvs diapers at Walmart. Then, I redeemed $12 cashback for a $10 Amazon gift card from Ibotta. Finally, I signed up for the rewards program at ShopRite.","1. I used a Buy One Get One Free coupon on Luvs diapers at Walmart, 2. I redeemed $12 cashback for a $10 Amazon gift card from Ibotta, 3. I signed up for the rewards program at ShopRite.",correct
+oracle,gpt4_f420262c,temporal-reasoning,"JetBlue, Delta, United, American Airlines","JetBlue, Delta, American Airlines, United Airlines, American Airlines.",wrong
+oracle,gpt4_d31cdae3,temporal-reasoning,The family road trip across the American Southwest,The family road trip across the American Southwest.,correct
+oracle,0db4c65d,temporal-reasoning,18 days. 19 days (including the last day) is also acceptable.,18 days,correct
+oracle,e4e14d04,temporal-reasoning,Two weeks,About two weeks.,correct
+oracle,gpt4_4ef30696,temporal-reasoning,1 day. 2 days (including the last day) is also acceptable.,1 day,correct
+oracle,f0853d11,temporal-reasoning,14 days. 8 days (including the last day) is also acceptable.,14 days,correct
+oracle,c8090214,temporal-reasoning,7 days. 8 days (including the last day) is also acceptable.,unknown,abstained
+oracle,gpt4_a1b77f9c,temporal-reasoning,"2 weeks for 'The Nightingale', 4 weeks for 'Sapiens: A Brief History of Humankind', and 2 weeks for 'The Power', so a total of 8 weeks.",unknown,abstained
+oracle,bcbe585f,temporal-reasoning,4,4 weeks,correct
+oracle,d01c6aa8,temporal-reasoning,27,unknown,abstained
+oracle,9a707b81,temporal-reasoning,21 days. 22 days (including the last day) is also acceptable.,35 days ago,wrong
+oracle,gpt4_98f46fc6,temporal-reasoning,I participated in the charity bake sale first.,The charity bake sale.,correct
+oracle,gpt4_2312f94c,temporal-reasoning,Samsung Galaxy S22,Dell XPS 13,wrong
+oracle,a3838d2b,temporal-reasoning,4,3,wrong
+oracle,dcfa8644,temporal-reasoning,14 days. 15 days (including the last day) is also acceptable.,14 days,correct
+oracle,b29f3365,temporal-reasoning,Four weeks,unknown,abstained
+oracle,gpt4_468eb064,temporal-reasoning,Emma,Emma,correct
+oracle,gpt4_21adecb5,temporal-reasoning,6 months,6 months,correct
+oracle,gpt4_61e13b3c,temporal-reasoning,3 weeks,3 weeks,correct
+oracle,gpt4_70e84552,temporal-reasoning,Fixing the fence,Fixing the fence,correct
+oracle,gpt4_fe651585,temporal-reasoning,Alex,Alex,correct
+oracle,gpt4_8279ba03,temporal-reasoning,a smoker,A smoker,correct
+oracle,bbf86515,temporal-reasoning,4 days.,4 days,correct
+oracle,gpt4_213fd887,temporal-reasoning,volleyball league,The charity 5K run.,wrong
+oracle,gpt4_4929293a,temporal-reasoning,Michael's engagement party,Michael's engagement party,correct
+oracle,gpt4_f49edff3,temporal-reasoning,"First, I helped my friend prepare the nursery, then I helped my cousin pick out stuff for her baby shower, and lastly, I ordered a customized phone case for my friend's birthday.","1. The day I helped my friend prepare the nursery, 2. The day I helped my cousin pick out stuff for her baby shower, 3. The day I ordered a customized phone case for my friend's birthday.",correct
+oracle,gpt4_e072b769,temporal-reasoning,3 weeks ago,3 weeks ago,correct
+oracle,gpt4_0a05b494,temporal-reasoning,the woman selling jam at the farmer's market,The tourist from Australia.,wrong
+oracle,gpt4_59149c77,temporal-reasoning,7 days. 8 days (including the last day) is also acceptable.,7 days,correct
+oracle,gpt4_b4a80587,temporal-reasoning,The arrival of the new prime lens,The arrival of the new prime lens.,correct
+oracle,gpt4_d6585ce8,temporal-reasoning,"The order of the concerts I attended is: 1. Billie Eilish concert at the Wells Fargo Center in Philly, 2. Free outdoor concert series in the park, 3. Music festival in Brooklyn, 4. Jazz night at a local bar, 5. Queen + Adam Lambert concert at the Prudential Center in Newark, NJ.","1. Billie Eilish concert at the Wells Fargo Center in Philly (March 18)
+2. Free outdoor concert series in the park (March 25)
+3. Music festival in Brooklyn (April 1)
+4. Jazz night at a local bar (April 8)
+5. Queen with Adam Lambert at the Prudential Center in Newark, NJ (April 15)",correct
+oracle,gpt4_7bc6cf22,temporal-reasoning,12 days ago. 13 days (including the last day) is also acceptable.,17 days ago,wrong
+oracle,982b5123,temporal-reasoning,Five months ago,Three months,wrong
+oracle,gpt4_468eb063,temporal-reasoning,9 days ago. 10 days (including the last day) is also acceptable.,39 days ago,wrong
+oracle,gpt4_6dc9b45b,temporal-reasoning,4 months ago,4 months,correct
+oracle,gpt4_a2d1d1f6,temporal-reasoning,3 days ago. 4 days (including the last day) is also acceptable.,3 days ago,correct
+oracle,gpt4_7a0daae1,temporal-reasoning,1 week,1 week,correct
+oracle,gpt4_4edbafa2,temporal-reasoning,June 3rd,3rd of June,correct
+oracle,gpt4_fa19884c,temporal-reasoning,6 days. 7 days (including the last day) is also acceptable.,6 days,correct
+oracle,cc6d1ec1,temporal-reasoning,Two months,Unknown,abstained
+oracle,a3045048,temporal-reasoning,7 days. 8 days (including the last day) is also acceptable.,7 days,correct
+oracle,gpt4_7f6b06db,temporal-reasoning,"I went on a day hike to Muir Woods National Monument with my family, then I went on a road trip with friends to Big Sur and Monterey, and finally I started my solo camping trip to Yosemite National Park.","1. Muir Woods National Monument
+2. Big Sur and Monterey
+3. Yosemite National Park",correct
+oracle,gpt4_b5700ca0,temporal-reasoning,the Episcopal Church,The Episcopal Church,correct
+oracle,gpt4_2c50253f,temporal-reasoning,6:45 AM,6:45 AM,correct
+oracle,6e984301,temporal-reasoning,3,3 weeks,correct
