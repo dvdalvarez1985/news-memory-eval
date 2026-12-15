@@ -282,12 +282,22 @@ def main():
     print("Valor p de la permutación con Holm:")
     print_holm(main_names, pvalues)
 
+    print("\n=== Fallos ===")
     # Reparto de fallos con las 193 preguntas 
     # quitando las 11 que fueron respondidas correctamente sin memoria
     print("\nReparto de los fallos:")
     for condition in news:
         labels = Counter(news[condition][i]["label"] for i in news_ids)
         print(f"- {condition}: desactualizada {labels['stale']}, errónea {labels['wrong']}, abstención {labels['abstained']}")
+
+    print("\nFallos según si el nombre llegó al lector:")
+    for condition in ["rag", "mem0", "mem0_add"]:
+        rows = news[condition]
+        failures = []
+        for i in news_ids:
+            if rows[i]["label"] != "correct":
+                failures.append(rows[i]["name_in_context"])
+        print(f"- {condition}: no llegó {failures.count('0')}, llegó y falló {failures.count('1')}, no aplica {failures.count('-1')}")
 
 
     print("\n=== Desglose por tipo de preguntas ===")
