@@ -53,6 +53,12 @@ _Activación del entorno virtual (opcional - depende del paso anterior)_
 .venv\Scripts\activate
 ```
 
+_Instalación de dependencias._
+
+```
+pip install -r requirements.txt
+```
+
 ### Estructura
 
 La estructura del proyecto es por carpeta y el contenido de cada uno es el siguiente:
@@ -89,6 +95,12 @@ python -m download.longmemeval
 
 Generación de preguntas (_Opcional_):
 
+_IMPORTANTE: python -m build.evidence utiliza un modelo de Ollama. Para las pruebas se utilizó "gpt-oss:20b" con razonamiento bajo. Puede que ejecutarlo nuevamente no de los mismos resultados exactos_
+
+_IMPORTANTE: los archivos manual_removals.json, role_holders_reviewed.json y evidence_reviewed.json se deben crear revisar y modificar a partir de las versiones generadas en pasos anteriores. Para facilitarlo se usan los scripts names_draft y roles_draft_
+
+_IMPORTANTE: para la reproducción exacta se deben dejar las preguntas originales ya que la creación de las preguntas no es un proceso determinista_
+
 ```
 python -m build.corpus
 python -m build.role_holders
@@ -105,6 +117,8 @@ python -m build.lme
 Ejecución y evaluación del banco de pruebas sobre las noticias:
 
 _Las estrategias que se pueden evaluar en esta ejecución del banco de pruebas son no_memory, oracle, rag, mem0 y mem0_add_
+
+_IMPORTANTE: para ejecutar score se deben tener todas las estrategias ya procesadas._
 
 ```
 python -m eval.run <condición>
@@ -123,6 +137,8 @@ python -m eval.score final_end
 Ejecución y evaluación del banco de pruebas sobre un subconjunto de preguntas de LongMemEval:
 
 _Las estrategias que se pueden evaluar en esta ejecución del banco de pruebas son no_memory, oracle, rag, mem0 y mem0_add_
+
+_IMPORTANTE: eval.judge_lme ejecuta un llm para decidir si la respuesta es correcta o no_
 
 ```
 python -m eval.run_lme <condición>
