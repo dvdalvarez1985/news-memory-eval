@@ -1,4 +1,5 @@
 import csv
+import json
 from collections import Counter
 
 from statsmodels.stats.proportion import proportion_confint
@@ -8,7 +9,7 @@ import scipy.stats as stats
 import numpy as np
 
 from eval.score import read_jsonl
-from paths import RESULTS_DIR
+from paths import RESULTS_DIR, EVIDENCE_DIR
 
 
 MAIN_TEST_PAIRS = [("recent", "rag"), ("recent", "mem0"), ("rag", "mem0")]
@@ -210,7 +211,7 @@ def print_cost(run: str):
     '''
     Imprime el coste de escribir la memoria (total) y de responder (mediana por pregunta).
     '''
-    for condition in ["recent", "rag", "mem0", "mem0_add"]:
+    for condition in ["recent", "rag", "mem0", "mem0_add", "oracle"]:
         answers = read_jsonl(RESULTS_DIR / run / f"{condition}.jsonl")
         if run == "final":
             # en noticias la memoria se escribe por días, en un fichero aparte
@@ -225,11 +226,42 @@ def print_cost(run: str):
         events = {event: sum(cost.get(event, 0) for cost in writes) for event in ["ADD", "UPDATE", "DELETE", "NONE"]}
         read = np.median([row["memory_cost"]["latency"] for row in answers])
         reader = np.median([row["latency"] for row in answers])
+        # segundos de buscar en la memoria y responder, sumando todas las preguntas
+        answer_seconds = sum(row["memory_cost"]["latency"] + row["latency"] for row in answers)
+        total = hours + answer_seconds / 3600
 
         print(f"- {condition}:")
         print(f"  escritura: {hours:.1f} h, {calls} llamadas")
         print(f"  eventos: ADD {events['ADD']}, UPDATE {events['UPDATE']}, DELETE {events['DELETE']}, NONE {events['NONE']}")
         print(f"  lectura de la memoria: {read:.2f} s, lector: {reader:.1f} s")
+        print(f"  tiempo total: {total:.1f} h")
+
+
+def print_checker_cost():
+    '''
+    Imprime el tiempo de las llamadas al comprobador de evidencias y al juez de LongMemEval.
+    '''
+    tries = json.loads((EVIDENCE_DIR / "final" / "tries.json").read_text(encoding="utf-8"))
+    judged = []
+    for path in (RESULTS_DIR / "final_lme").glob("*_judge.jsonl"):
+        # las abstenciones no llaman al juez
+        judged += [row for row in read_jsonl(path) if row["judge_output"]]
+
+    for name, rows in [("comprobador de evidencias", tries), ("juez de LongMemEval", judged)]:
+        minutes = sum(row["latency"] for row in rows) / 60
+        print(f"- {name}: {minutes:.1f} min, {len(rows)} llamadas")
+
+
+def print_end_cost():
+    '''
+    Imprime el coste de responder al final del periodo. La memoria es la ya escrita en noticias.
+    '''
+    for condition in ["rag", "mem0", "mem0_equal"]:
+        answers = read_jsonl(RESULTS_DIR / "final_end" / f"{condition}.jsonl")
+        read = [row["memory_cost"]["latency"] for row in answers]
+        reader = [row["latency"] for row in answers]
+        minutes = (sum(read) + sum(reader)) / 60
+        print(f"- {condition}: lectura de la memoria {np.median(read):.2f} s, lector {np.median(reader):.1f} s, total {minutes:.1f} min")
 
 
 def main():
@@ -340,6 +372,13 @@ def main():
     for name, run in [("Noticias", "final"), ("LongMemEval", "final_lme")]:
         print(f"\n{name}:")
         print_cost(run)
+
+    print("\nComprobador y juez:")
+    print_checker_cost()
+
+    print("\nFinal del periodo:")
+    print_end_cost()
+
 
 
 if __name__ == "__main__":

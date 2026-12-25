@@ -41,6 +41,7 @@ def main():
 
     with out_path.open("a", encoding="utf-8") as out:
         for n, row in enumerate(rows, 1):
+            latency = 0.0
             if row["question_id"] in done:
                 continue
             if words(row["llm_response"]).strip() == "unknown":
@@ -49,14 +50,17 @@ def main():
             else:
                 prompt = templates[row["question_type"]].format(
                     question=row["question"], answer=row["answer"], response=row["llm_response"])
-                judge_output = judge.chat([{"role": "user", "content": prompt}])["content"]
+                reply = judge.chat([{"role": "user", "content": prompt}])
+                judge_output = reply["content"]
+                latency = reply["latency"]
 
                 # https://github.com/xiaowu0162/LongMemEval/blob/9e0b455f4ef0e2ab8f2e582289761153549043fc/src/evaluation/evaluate_qa.py#L113
                 label = "correct" if "yes" in judge_output.lower() else "wrong"
             out.write(json.dumps({"question_id": row["question_id"], "condition": condition,
                                   "question_type": row["question_type"], "label": label,
                                   "judge_model": CHECKER_MODEL, "judge_output": judge_output,
-                                  "answer": row["answer"], "llm_response": row["llm_response"]},
+                                  "latency": round(latency, 3),"answer": row["answer"],
+                                  "llm_response": row["llm_response"]},
                                  ensure_ascii=False) + "\n")
             out.flush()
             print(f"{n}/{len(rows)} {row['question_id']} {label}")
