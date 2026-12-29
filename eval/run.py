@@ -26,6 +26,11 @@ STRATEGIES = {NoMemory.name: NoMemory, Oracle.name: Oracle,
               RecentMemory.name: RecentMemory, RagMemory.name: RagMemory,
               Mem0Memory.name: Mem0Memory, Mem0AddMemory.name: Mem0AddMemory}
 
+VARIANTS = {
+    Mem0Memory.name: 4320,
+    Mem0AddMemory.name: 4320,
+}
+
 ANSWER_FORMAT = {
     "novelty": 'Reply with only "yes" or "no".',
     "current_state": "Reply with only the person's full name.",
@@ -116,7 +121,7 @@ def main():
             for question in day_questions:
                 if question["question_id"] in done:
                     continue   # respondida antes del corte, con la misma memoria
-                response = memory.read(question["question"], question["question_id"], MEMORY_LIMIT)
+                response = memory.read(question["question"], question["question_id"], VARIANTS.get(condition, MEMORY_LIMIT))
                 # creo el prompt con la fecha, el contexto y la pregunta
                 prompt = template.format(
                     date=long_date(question["question_date"]),
