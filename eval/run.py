@@ -31,6 +31,9 @@ VARIANTS = {
     Mem0AddMemory.name: 4320,
 }
 
+# El límite se cuenta como caracteres / 4. Los recuerdos de mem0 ocupan más tokens
+# reales por carácter que los fragmentos de rag, y con 6000 entregaban al lector
+# alrededor de un 35 % más de tokens.
 ANSWER_FORMAT = {
     "novelty": 'Reply with only "yes" or "no".',
     "current_state": "Reply with only the person's full name.",

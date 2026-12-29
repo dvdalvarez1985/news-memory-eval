@@ -1,6 +1,5 @@
 """
 python -m eval.score            # results/final, preguntas de questions/final.jsonl
-python -m eval.score final_end  # results/final_end, preguntas de questions/final_end.jsonl
 """
 import csv
 import json
@@ -10,7 +9,7 @@ from eval.classify import classify, mentions
 from paths import RESULTS_DIR, QUESTIONS_DIR
 from settings import RUN
 
-CONDITIONS = ["no_memory", "recent", "rag", "mem0", "mem0_add", "oracle", "mem0_equal"]
+CONDITIONS = ["no_memory", "recent", "rag", "mem0", "mem0_add", "oracle"]
 
 def read_jsonl(path) -> list[dict]:
     with path.open(encoding="utf-8") as f:

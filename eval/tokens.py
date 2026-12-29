@@ -12,7 +12,6 @@ from settings import RUN, RUN_LME
 LOADS = {
     RUN: ["recent", "rag", "mem0", "mem0_add", "oracle", "no_memory"],
     RUN_LME: ["recent", "rag", "mem0", "mem0_add", "oracle", "no_memory"],
-    f"{RUN}_end": ["rag", "mem0", "mem0_equal", "no_memory"],
 }
 
 

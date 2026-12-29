@@ -14,7 +14,6 @@ from paths import RESULTS_DIR, EVIDENCE_DIR
 
 MAIN_TEST_PAIRS = [("recent", "rag"), ("recent", "mem0"), ("rag", "mem0")]
 ABLATION_PAIRS = [("mem0", "mem0_add"), ("rag", "mem0_add")]
-END_PAIRS = [("rag", "mem0"), ("rag", "mem0_equal"), ("mem0", "mem0_equal")]
 
 
 def read_scores(run: str) -> dict[str, dict[str, dict]]:
@@ -252,18 +251,6 @@ def print_checker_cost():
         print(f"- {name}: {minutes:.1f} min, {len(rows)} llamadas")
 
 
-def print_end_cost():
-    '''
-    Imprime el coste de responder al final del periodo. La memoria es la ya escrita en noticias.
-    '''
-    for condition in ["rag", "mem0", "mem0_equal"]:
-        answers = read_jsonl(RESULTS_DIR / "final_end" / f"{condition}.jsonl")
-        read = [row["memory_cost"]["latency"] for row in answers]
-        reader = [row["latency"] for row in answers]
-        minutes = (sum(read) + sum(reader)) / 60
-        print(f"- {condition}: lectura de la memoria {np.median(read):.2f} s, lector {np.median(reader):.1f} s, total {minutes:.1f} min")
-
-
 def main():
     news = read_scores("final")
     reference = news["no_memory"]
@@ -349,22 +336,9 @@ def main():
         print(f"- {condition}: {stale}")
 
 
-    print("\n=== Final del periodo ===")
-    end_names = [f"{a} y {b}" for a, b in END_PAIRS]
-    end = read_scores("final_end")
-    end_ids = sorted(end["no_memory"])
-    end_tests = calc_conditions(end, end_ids)
-    for question_type in ["novelty", "chronology"]:
-        print(f"\nFinal del periodo, {question_type}:")
-        calc_conditions(end, [i for i in end_ids if end["no_memory"][i]["question_type"] == question_type])
-    end_facts = [end["no_memory"][i]["fact_id"] for i in end_ids]
-    p_end = compare_by_fact(end_tests, END_PAIRS, end_facts)
-    
-    print("\nValor p con Holm:")
-    print_holm(end_names, p_end)
 
     print("\n=== Tokens y caracteres que recibe el lector ===")
-    for name, run in [("Noticias", "final"), ("LongMemEval", "final_lme"), ("Final del periodo", "final_end")]:
+    for name, run in [("Noticias", "final"), ("LongMemEval", "final_lme")]:
         print(f"\n{name}:")
         print_tokens(run)
 
@@ -374,11 +348,7 @@ def main():
         print_cost(run)
 
     print("\nComprobador y juez:")
-    print_checker_cost()
-
-    print("\nFinal del periodo:")
-    print_end_cost()
-
+    print_checker_cost()    
 
 
 if __name__ == "__main__":

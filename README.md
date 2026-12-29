@@ -68,7 +68,7 @@ La estructura del proyecto es por carpeta y el contenido de cada uno es el sigui
 - harness/: Interfaces comunes con Ollama para llamar a los modelos embeddings y llm desde diferentes partes del sistema
 - build/: Construcción de las preguntas
 - dataset/: Salidas de cada paso de la construcción
-- questions/: Preguntas (`final.jsonl`, `final_end.jsonl`, `final_lme.jsonl`)
+- questions/: Preguntas (`final.jsonl`, `final_lme.jsonl`)
 - eval/: Implementación de banco de pruebas, puntuación y estadística
 - eval/memory/: Implementación de las estrategias de memorias propuestas
 - prompts/: Prompts del lector, de mem0, del comprobador y del juez
@@ -110,7 +110,6 @@ python -m build.roles_draft
 python -m build.registry
 python -m build.plan
 python -m build.questions
-python -m build.end_questions
 python -m build.lme
 ```
 
@@ -123,15 +122,6 @@ _IMPORTANTE: para ejecutar score se deben tener todas las estrategias ya procesa
 ```
 python -m eval.run <condición>
 python -m eval.score
-```
-
-Ejecución y evaluación del banco de pruebas sobre las noticias al final del período:
-
-_Las estrategias que se pueden evaluar en esta ejecución del banco de pruebas son no_memory, rag, mem0 y mem0_equal (es la misma estrategia que mem0 pero con un límite de caracteres menor a la entrada del lector)_
-
-```
-python -m eval.run_end <condición>
-python -m eval.score final_end
 ```
 
 Ejecución y evaluación del banco de pruebas sobre un subconjunto de preguntas de LongMemEval:
@@ -168,8 +158,8 @@ Es importante tener en cuenta que hay estrategias que demoran varios días en es
 
 | Estrategia | Noticias | LongMemEval |
 |---|---|---|
-| `mem0` | 116 h | 43 h |
-| `mem0_add` | 35 h | 14 h |
+| `mem0` | 126 h | 43 h |
+| `mem0_add` | 36 h | 14 h |
 | `rag` | 2 h | 3 h |
 | Resto | Minutos | Minutos |
 
